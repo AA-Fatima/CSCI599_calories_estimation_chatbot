@@ -29,7 +29,13 @@ class Settings(BaseSettings):
     openai_api_key: str = ""
     openai_model: str = "gpt-4o"
 
+    # DeepSeek (OpenAI-compatible API, used for comparison)
+    deepseek_api_key: str = ""
+    deepseek_model: str = "deepseek-chat"
+    deepseek_base_url: str = "https://api.deepseek.com/v1"
+
     # LLM call behaviour (shared by all providers)
+    llm_provider: str = "openai"  # provider used by the chat pipeline: openai | deepseek
     llm_temperature: float = 0.0
     llm_timeout_seconds: float = 30.0
     llm_max_retries: int = 2

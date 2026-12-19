@@ -12,7 +12,7 @@ from app.models.schemas import (
     IngredientBase,
     GPTAnalysisResponse,
 )
-from app.ai.gpt_client import gpt_client
+from app.ai.llm import get_llm_client
 from app.ai.prompts import build_food_analysis_prompt
 from app.repositories.dishes import DishesRepository
 from app.repositories.usda import USDARepository
@@ -75,7 +75,7 @@ class ChatService:
                 conversation_history=conversation_history
             )
             logger.debug(f"Prompt sent to GPT (first 200 chars): {prompt[:200]}...")
-            gpt_response = await gpt_client.analyze_food_query(prompt)
+            gpt_response = await get_llm_client().analyze_food_query(prompt)
             
             if gpt_response:
                 logger.info("GPT Response received:")
