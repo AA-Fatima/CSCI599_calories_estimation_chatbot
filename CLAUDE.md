@@ -58,6 +58,11 @@ Status as of 20 Dec 2026: Stage 0 mostly done; Stage 1 is next.
 
 - Hybrid dish matching with aliases and retrieve-then-select, portions, several foods per message, evaluation set.
 
+**Scope (decided 20 Dec 2026): Lebanon only for now.** Assume the user's country is always Lebanon; other countries come later.
+- Other countries' dishes stay in the DB and stay searchable (Lebanese users eat koshari, kabsa...). The country is a score boost, never a filter, and the code stays country-generic.
+- Eval set: only `country = Lebanon` cases in `matching_eval.json`; non-Lebanese cases are kept in `matching_eval_other_countries.json` for later. Real Lebanese queries are few, so the user writes Lebanese queries in `backend/data/eval/my_queries.csv` (query, expected in their words, notes); Claude turns each row into a JSON case with targets and the user confirms.
+- Review files cover what matters to a Lebanese user: `dish_families.csv` (Lebanese variants, plus non-Lebanese dishes whose name overlaps the family name; kcal range and ask-first computed over the Lebanese variants) and `possible_duplicates.csv` (pairs with at least one Lebanese dish). `country_labels.csv` is postponed.
+
 **Matching layer design (approved 20 Dec 2026).** New module `app/matching/`, one step per file: parse → link → portion → modify → compute → respond.
 - Root causes found: query embedded with GPT's casing ("Shawarma") vs lowercased dish names in the seed; user country used as a hard first pass with a fixed threshold (fesenjan 0.667 beat exact "shawarma" in Egypt); only top-1 checked; the embedding model ranks partial names poorly (no "chicken shawarma wrap" in the top 6 for "shawarma"); USDA vector search has no notion of the plain form (red tomato 170457 not in the top 5 for "tomato").
 - **Parse:** LLM returns a list of items (user text, normalized English name, quantity, unit, preparation, modifications, meal). Never USDA names. OpenAI can use strict json_schema; DeepSeek only supports json_object, so the parse is **validated with Pydantic for both providers**.
@@ -76,7 +81,9 @@ Status as of 20 Dec 2026: Stage 0 mostly done; Stage 1 is next.
 
 ### Stage 2 — User features
 
-Accounts (JWT with argon2-hashed passwords; needed for per-user logs), profile, daily meal log with edit/delete, dashboard, end-of-day advice and recommendations. Built as new modules with new Alembic migrations. Design of the prediction / end-of-day advice part (for the paper), in order:
+**Order (decided 20 Dec 2026):** right after Stage 1, start with (a) profile → BMI, daily kcal and macro targets, (b) meal detection (keywords, then Logistic Regression), (c) end-of-day gap. Only the minimal user identity and meal log these need are built with them. Then (d) the recommender. After that: account polish (JWT with argon2-hashed passwords, full account features), daily meal log edit/delete UI, dashboard. Built as new modules with new Alembic migrations.
+
+Design of the prediction / end-of-day advice part (for the paper), in order (1–3 = a–c above, 4 = d):
 
 1. **User profile screen**: weight, height, age, gender, activity level → BMI and daily calorie target (Mifflin-St Jeor × activity), plus protein/carbs/fat targets.
 2. **Meal logging + meal detection**: each food assigned to breakfast / lunch / dinner / snack.
