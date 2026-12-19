@@ -1,0 +1,12 @@
+dish_name,country_in_db,likely_origin (my guess; please check),seen_in_real_query_from,decision (correct country),notes
+kabsa,Lebanon,Saudi Arabia / Gulf,Saudi Arabia,,
+mansaf,Lebanon,Jordan,,,
+biryani,Lebanon,Iraq (Baghdadi) / South Asia,Iraq,,
+fesenjan,Lebanon,Iraq / Iran,Iraq,,
+lahm bil-basal,Lebanon,Iraq,Iraq,,
+rashi bil-burghul,Lebanon,Iraq,Iraq,,
+shimmya,Tunisia,Iraq,Iraq,,
+zubaidi,Kuwait,Kuwait / Iraq (both),Iraq,,
+hanith,Lebanon,Yemen / Saudi Arabia,,,
+shuwa,Lebanon,Oman / Gulf,,,
+shuwaa,Lebanon,Oman / Gulf,,,"also a possible duplicate of shuwa"
