@@ -20,9 +20,8 @@ Research motivation (already done by the user):
 ## This is the correct version
 
 `E:\THESIS\CSCI599_ARABCAL_chatbot\599_chatbot_calories_estimation`
-- Git remote: `AA-Fatima/599_chatbot_calories_estimation`, current branch `copilot/refactor-backend-architecture` (the latest work, includes the admin panel). `main` stopped on 11 Jan 2026.
+- Git remote: `AA-Fatima/CSCI599_calories_estimation_chatbot`. Active branch `refactor/foundation` (refactor work). Tag `thesis-v1` on `copilot/refactor-backend-architecture` marks the version behind the paper results (includes the admin panel). `main` stopped on 11 Jan 2026.
 - Older folders in `E:\THESIS` (`599`, `5990`, `599_thesis`, `mini-gpt`, `599_calories_chatbot_leb`, `599_calories_estimation_chatbot`) are earlier prototypes. Do not use them.
-- There are uncommitted changes from Jan 2026 (chat_service, prompts, GPT/DeepSeek clients, chatbot component, dishes.xlsx). Review `git status` before committing.
 - Never commit `backend/.env` (API keys, DB password). `backend/data/USDA_sr_legacy.json` is ~210 MB; do not commit it without Git LFS.
 
 ## Stack
