@@ -1,5 +1,6 @@
 """Chat API routes."""
 from fastapi import APIRouter, HTTPException, Depends
+from loguru import logger
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.models.schemas import ChatRequest, ChatResponse
 from app.services.chat_service import chat_service
@@ -26,8 +27,13 @@ async def send_message(
     try:
         response = await chat_service.process_message(request, db)
         return response
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+    except Exception:
+        # Log the full error server-side; never send internal details to the client.
+        logger.exception("Failed to process chat message")
+        raise HTTPException(
+            status_code=500,
+            detail="Sorry, something went wrong while processing your message. Please try again.",
+        )
 
 
 @router.get("/history/{session_id}")
