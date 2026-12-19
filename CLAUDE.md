@@ -17,20 +17,82 @@ Research motivation (already done by the user):
 2. An evaluation showing ChatGPT and DeepSeek are inaccurate on complex Lebanese dishes (kebbe, kousa mehshi, ...) compared to USDA-based values.
 3. This system fixes that: the LLM only understands the text; calories come from a database (USDA + a custom Arabic dishes table).
 
-## Product goal and roadmap
+## Plan: product goal, how we work, ordered stages
 
-The goal is a production-ready app that real users can use daily, not a prototype. Every decision should fit this goal.
+**Goal:** a production-ready app that real users can use daily, not a prototype. Every decision should fit this goal.
 
-How we work: step by step, one thing at a time: plan → build → test → measure → commit. Explain the plan before building anything big.
+**How we work:** step by step, one thing at a time: plan → build → test → measure → commit. Explain the plan before building anything big.
 
-Roadmap:
-1. **Core correctness:** hybrid dish matching with aliases and retrieve-then-select, portions, several foods per message, evaluation set.
-2. **User features:** accounts, profile, daily meal log with edit/delete, dashboard, end-of-day advice and recommendations.
-3. **UX:** mobile-first PWA, Arabic (RTL) and English.
-4. **Security and privacy:** argon2 passwords, HTTPS, user data deletion, rate limits, medical disclaimer.
-5. **Deployment:** cloud hosting, HTTPS domain, automated database backups, error monitoring.
-6. **Cost:** LLM response caching and per-user limits.
-7. **Beta test** with 10–20 real users before launch.
+**Principles:** the paper has not been written yet, so any step (data, evaluation) can be redone. Priority is a clean, professional base, not patches. Keep the parts that are sound (FastAPI layers: api → services → repositories → models; PostgreSQL + pgvector; Angular) and rebuild everything around them properly. Rewrite any module that is easier to redo than to fix. Work on feature branches; `thesis-v1` marks the version behind the paper results.
+
+Status as of 20 Dec 2026: Stage 0 mostly done; Stage 1 is next.
+
+### Stage 0 — Foundation (refactor)
+
+**Safety** ✅
+- Commit current work (never `.env`), tag it `thesis-v1` (the version behind the paper results), then branch `refactor/foundation`.
+
+**Environment and tooling**
+- ✅ `uv` with `pyproject.toml` + `uv.lock`, pinned dependencies, unused ones removed (python-jose/passlib dropped until auth is added; the old `backend/venv` is gone).
+- ✅ ruff (lint + format), pytest, pre-commit. ✅ `frontend/package-lock.json` tracked.
+- ✅ `.env.example` aligned with `config.py` (one embedding model everywhere: multilingual `paraphrase-multilingual-MiniLM-L12-v2`).
+- ✅ Duplicate settings removed (`cors_origins` vs `allowed_origins`, `environment` vs `app_env`).
+- ✅ Everything runs with Docker Compose (WSL2, hardware virtualization enabled).
+- To do: GitHub Actions CI (lint + tests on every push), type checker (pyright or mypy), ESLint + Prettier for the frontend, Angular upgrade to latest stable.
+
+**Database** ✅
+- Alembic migrations instead of `create_all` (the DB was lost once and rebuilding was painful).
+- One idempotent seed command (`python -m app.seed`) that loads USDA JSON → Postgres directly (no SQLite `usda.db` step), dishes.xlsx, missing_dishes.json, and builds embeddings.
+- HNSW indexes (no training needed, fine for ~8k rows) instead of ivfflat.
+- Timezone-aware timestamps (`datetime.now(UTC)`), not `datetime.utcnow`.
+- SQL echo off in normal runs (separate `DB_ECHO` setting).
+
+**Backend code quality**
+- ✅ Async OpenAI client (`AsyncOpenAI`) with timeouts and retries; model names read from config; temperature 0; JSON output (`json_object` mode; a strict JSON schema is part of Stage 1 parsing).
+- ✅ One LLM provider interface for OpenAI and DeepSeek.
+- ✅ One `calculate_totals` (the duplicate in `core/calorie_calculator.py` is gone; kept in `services/nutrition.py`).
+- ✅ `api/routes/chat.py` logs errors and returns a generic message instead of `str(e)`.
+- To do (done as part of Stage 1): split `chat_service.process_message` into clear steps: parse → match (dish / USDA) → compute → respond; unit tests for the calculator, recipe modifier and parsing; integration test for `/api/chat`.
+
+### Stage 1 — Core correctness
+
+- Hybrid dish matching with aliases and retrieve-then-select, portions, several foods per message, evaluation set.
+- Fix the chat-pipeline bugs and infrastructure issues listed in "Code review findings" (items 4–19).
+- **Reproducible evaluation:** one script that runs the test set against this system, GPT and DeepSeek, and writes MAE / RMSE / MAPE to CSV for the paper.
+
+### Stage 2 — User features
+
+Accounts (JWT with argon2-hashed passwords; needed for per-user logs), profile, daily meal log with edit/delete, dashboard, end-of-day advice and recommendations. Built as new modules with new Alembic migrations. Design of the prediction / end-of-day advice part (for the paper), in order:
+
+1. **User profile screen**: weight, height, age, gender, activity level → BMI and daily calorie target (Mifflin-St Jeor × activity), plus protein/carbs/fat targets.
+2. **Meal logging + meal detection**: each food assigned to breakfast / lunch / dinner / snack.
+   - Explicit keywords in the text win (tghaddet, terwi2a, for dinner, ...).
+   - Otherwise a Logistic Regression classifier (scikit-learn): TF-IDF char n-grams of the food name (handles Arabizi spelling variants), circular time features (sin/cos of hour), calories, weekend flag, and the user's usual time for each meal (personalization).
+   - Low confidence → ask the user; their answer becomes a new label.
+   - Evaluate vs a time-only rule baseline and Random Forest / LightGBM (accuracy, macro-F1, split by user).
+3. **Gap**: at end of day, `gap = target − eaten` for kcal and macros; missing meals only after their time window has passed; also flag meals that are much smaller than expected. Over-eating: no food suggestion that day, optional activity suggestion (kcal = MET × kg × hours), gentle adjustment for the next days, and multi-day pattern detection (which meals/foods cause the excess). Keep the tone free of guilt (ethics section in the paper).
+4. **Recommender**:
+   - Content-based filtering on the user's history (ingredients/categories they like).
+   - Contextual bandit (LinUCB) learning from accept/reject.
+   - **Extension (the paper's contribution):** reward = α·accepted + (1−α)·gap_closure, where gap_closure ∈ [0,1] measures how well the food fills the calorie/macro gap without exceeding remaining calories. The allowed options change daily based on what was eaten. α can be dynamic (more weight on nutrition after several over-target days).
+   - Integer Linear Programming (PuLP) to build 2–3 item meal combinations under calorie/macro constraints.
+   - Baselines: random, popularity, nutrition-only, content-based, plain LinUCB (reward = acceptance only), LLM-only suggestions.
+   - Start simple (data is small), keep models behind a common fit/predict interface, store all logs and accept/reject feedback as the future dataset.
+
+### Stage 3 — UX
+Mobile-first PWA, Arabic (RTL) and English.
+
+### Stage 4 — Security and privacy
+argon2 passwords, HTTPS, user data deletion, rate limits, medical disclaimer.
+
+### Stage 5 — Deployment
+Cloud hosting, HTTPS domain, automated database backups, error monitoring.
+
+### Stage 6 — Cost
+LLM response caching and per-user limits.
+
+### Stage 7 — Beta test
+10–20 real users before launch.
 
 ## This is the correct version
 
@@ -77,60 +139,6 @@ Fixes made to `backend/scripts/migrate_data.py`:
 - Each step skips a table that already has rows, so the script can be re-run without duplicates.
 
 Lost in the rebuild: old chat history, and any admin-panel dish edits that were not exported to `dishes.xlsx`.
-
-## Next: the "prediction" / end-of-day advice part (for the paper)
-
-Not implemented yet. Planned stages, in order:
-1. **User profile screen**: weight, height, age, gender, activity level → BMI and daily calorie target (Mifflin-St Jeor × activity), plus protein/carbs/fat targets.
-2. **Meal logging + meal detection**: each food assigned to breakfast / lunch / dinner / snack.
-   - Explicit keywords in the text win (tghaddet, terwi2a, for dinner, ...).
-   - Otherwise a Logistic Regression classifier (scikit-learn): TF-IDF char n-grams of the food name (handles Arabizi spelling variants), circular time features (sin/cos of hour), calories, weekend flag, and the user's usual time for each meal (personalization).
-   - Low confidence → ask the user; their answer becomes a new label.
-   - Evaluate vs a time-only rule baseline and Random Forest / LightGBM (accuracy, macro-F1, split by user).
-3. **Gap**: at end of day, `gap = target − eaten` for kcal and macros; missing meals only after their time window has passed; also flag meals that are much smaller than expected. Over-eating: no food suggestion that day, optional activity suggestion (kcal = MET × kg × hours), gentle adjustment for the next days, and multi-day pattern detection (which meals/foods cause the excess). Keep the tone free of guilt (ethics section in the paper).
-4. **Recommender**:
-   - Content-based filtering on the user's history (ingredients/categories they like).
-   - Contextual bandit (LinUCB) learning from accept/reject.
-   - **Extension (the paper's contribution):** reward = α·accepted + (1−α)·gap_closure, where gap_closure ∈ [0,1] measures how well the food fills the calorie/macro gap without exceeding remaining calories. The allowed options change daily based on what was eaten. α can be dynamic (more weight on nutrition after several over-target days).
-   - Integer Linear Programming (PuLP) to build 2–3 item meal combinations under calorie/macro constraints.
-   - Baselines: random, popularity, nutrition-only, content-based, plain LinUCB (reward = acceptance only), LLM-only suggestions.
-   - Start simple (data is small), keep models behind a common fit/predict interface, store all logs and accept/reject feedback as the future dataset.
-
-## Refactor plan
-
-The paper has not been written yet, so any step (data, evaluation) can be redone. Priority: a clean, professional base, not patches. Keep the parts that are sound (FastAPI layers: api → services → repositories → models; PostgreSQL + pgvector; Angular) and rebuild everything around them properly. Rewrite any module that is easier to redo than to fix. Work on a new branch; tag the current state first.
-
-### Phase 0 — Safety
-- Commit current work (never `.env`), tag it `thesis-v1` (the version behind the paper results), then branch `refactor/foundation`.
-
-### Phase 1 — Environment and tooling
-- Recreate `backend/venv` (or use `uv`), pin dependencies, remove unused ones (python-jose/passlib unless auth is added).
-- Add ruff (lint + format), pytest, pre-commit. Commit `frontend/package-lock.json` (currently ignored in `.gitignore`; it should be tracked).
-- Align `.env.example` with `config.py`: it still says `EMBEDDING_MODEL=all-MiniLM-L6-v2` (English-only) while config uses the multilingual `paraphrase-multilingual-MiniLM-L12-v2`. Embeddings must use one model everywhere.
-- Remove duplicate settings (`cors_origins` vs `allowed_origins`, `environment` vs `app_env`).
-- Run everything with Docker Compose (see Tooling decisions). Requires hardware virtualization enabled in the BIOS and WSL2.
-
-### Phase 2 — Database
-- Add Alembic migrations instead of `create_all` (the DB was lost once and rebuilding was painful).
-- One idempotent seed command that loads USDA JSON → Postgres directly (drop the intermediate SQLite `usda.db` step), dishes.xlsx, missing_dishes.json, and builds embeddings.
-- Use HNSW indexes (no training needed, fine for ~8k rows) instead of ivfflat.
-- Use timezone-aware timestamps (`datetime.now(timezone.utc)`), not `datetime.utcnow`.
-- Turn off SQL echo in normal runs (`echo=settings.debug` prints full vectors).
-
-### Phase 3 — Backend code quality
-- `gpt_client` uses the sync OpenAI client inside async handlers (blocks the event loop): switch to `AsyncOpenAI`, add timeouts and retries.
-- Model name is hardcoded (`gpt-4o`) and ignores `settings.openai_model`; read it from config. Use temperature 0 and structured JSON output for reproducible parsing.
-- One LLM provider interface for OpenAI and DeepSeek.
-- `core/calorie_calculator.py` and `services/nutrition.py` duplicate `calculate_totals`; keep one.
-- Split `chat_service.process_message` into clear steps: parse → match (dish / USDA) → compute → respond.
-- `api/routes/chat.py` returns `str(e)` to the client on errors; log the error and return a generic message.
-- Add unit tests for the calculator, recipe modifier, and parsing; integration test for `/api/chat`.
-
-### Phase 4 — Reproducible evaluation
-- One script that runs the test set against this system, GPT and DeepSeek, and writes MAE / RMSE / MAPE to CSV for the paper.
-
-### Phase 5 — New features (the prediction part)
-- Users and auth (needed for per-user logs), profile, meal logs, meal classifier, gap, recommender — as new modules and new Alembic migrations, following the plan above.
 
 ## Tooling decisions (use these)
 
