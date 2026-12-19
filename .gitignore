@@ -32,8 +32,15 @@ Thumbs.db
 .env
 .env.local
 
-# Data - Keep only required samples
+# Database - PostgreSQL data volumes
+postgres_data/
+
+# Data - Keep only required samples for migration
 backend/data/*.xlsx
 !backend/data/dishes.xlsx
 !backend/data/test_queries.xlsx
 backend/data/missing_dishes.json
+
+# Large / generated data (over GitHub's 100 MB limit or rebuilt by scripts)
+backend/data/USDA_sr_legacy.json
+backend/data/usda.db
