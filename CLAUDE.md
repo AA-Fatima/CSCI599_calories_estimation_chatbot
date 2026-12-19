@@ -31,7 +31,7 @@ Research motivation (already done by the user):
 - Database: PostgreSQL 15 (local Windows install, DB name `nutriarab`) with pgvector 0.8.0 and pg_trgm.
 - Embeddings: sentence-transformers `paraphrase-multilingual-MiniLM-L12-v2` (384 dims), cached in `C:\Users\hp\.cache\huggingface`.
 - LLM: OpenAI GPT (intent detection, dish standardization, ingredient breakdown) and DeepSeek (comparison).
-- Data: `backend/data/dishes.xlsx`, `USDA_foundation.json`, `USDA_sr_legacy.json`, `missing_dishes.json`, `usda.db` (SQLite built from the JSON files).
+- Data: `backend/data/dishes.xlsx`, `USDA_foundation.json`, `USDA_sr_legacy.json`, `missing_dishes.json` (the seed loads the USDA JSON straight into Postgres; the old `usda.db` SQLite step is gone).
 
 ## How to run (WSL2 + Docker, since 20 Dec 2026)
 
