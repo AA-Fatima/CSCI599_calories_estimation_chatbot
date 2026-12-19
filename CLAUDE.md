@@ -131,3 +131,32 @@ The paper has not been written yet, so any step (data, evaluation) can be redone
 - **Git:** GitHub, feature branches, small commits, GitHub Actions CI running lint + tests on every push.
 - **Large data:** keep USDA JSON out of git; a script downloads it (or Git LFS).
 - **ML experiments:** scikit-learn, fixed random seeds, experiments as scripts that write results to CSV.
+
+## Code review findings (19 Dec 2026) — fix these before new features
+
+Ordered by priority. Each was verified by reading the code or the data.
+
+### Critical: wrong nutrition data
+1. **Fat values are wrong for ~37% of USDA foods.** `scripts/create_usda_db.py → extract_nutrition` matches fat with `'lipid' in name or 'fat' in name` and keeps the *last* match, which is usually a fatty-acid subtype. Examples in `data/usda.db`: olive oil 13.8 g fat (should be 100), ghee 4.0 (≈99.5), egg 0.012 (≈9.5), almonds 0.012 (≈49.9). 3052 of 8133 rows have macros inconsistent with calories. Fix by matching USDA nutrient **numbers**, not names: energy kcal 1008 (Foundation foods often only have 2047/2048 Atwater energy — use those when 1008 is missing), protein 1003, total lipid (fat) 1004, carbohydrate by difference 1005. 78 foods have 0 calories for the same reason.
+2. **`dishes.xlsx` inherits the bug:** 266 of 1608 ingredient rows have wrong fat (e.g. "Oil, olive, salad or cooking" 15 g → fat 2.1 g, 124 rows). Calories are correct. After fixing USDA, recompute every ingredient's macros from its `usda_fdc_id` × weight (2 ingredients have no fdc_id).
+3. The seed should load USDA JSON → Postgres directly (drop the SQLite step) and include a validation check: flag foods where |4C + 4P + 9F − kcal| > 25%.
+
+### Bugs in the chat pipeline (`services/chat_service.py`)
+4. `_fallback_search` (used when the LLM fails or there is no API key) calls `search_with_country_priority(..., query_text=..., threshold=..., min_confidence=...)` and unpacks a tuple, but the repository takes `(query_embedding, user_country, threshold, enable_backoff)` and returns a `SearchResult` dataclass → TypeError, so the fallback never works.
+5. In `_process_dish`, the word-overlap safety check rejects correct semantic matches with different spellings (e.g. "Kibbeh" vs "Kebbe", "Mjadra" vs "Mujaddara"), sending known dishes to the LLM-estimate path.
+6. When a dish is found in the database, the user's quantity is ignored ("2 kebbe", "half a shawarma" return the default portion). The LLM output has no field for servings/quantity.
+7. Only one dish per message: "man2oushe jebne w 2 laymoun hamed" returns one item. The LLM schema should return a list of food items, each with quantity and optional meal.
+8. Ingredients the USDA search cannot find are silently skipped → calories are under-estimated with no warning to the user.
+9. `USDARepository.search` keeps lowering the threshold down to 0.4 and `search_with_fallback` then accepts any text "contains one word" match with a fake 0.5 similarity → wrong foods can be used. Use a single clear threshold and return "not found" below it.
+10. `RecipeModifier._ingredients_match` is too loose (substring of the first word): "remove pepper" removes both black pepper and bell pepper; "salt" matches "unsalted". Errors in modifications are re-raised → HTTP 500.
+11. Missing dishes are logged with `query_text = gpt dish_name` instead of the user's original message.
+12. Error responses use `dish_name="Error"` and `source="dataset"`; return a proper error type/status.
+13. `_process_single_ingredient` and `_fallback_search` don't update session context / history consistently with `_process_dish`.
+
+### Infrastructure
+14. The embedding model is loaded at import time and `encode()` is synchronous CPU work inside async handlers (blocks the event loop). Load it in the app lifespan and run encode in a thread pool (`asyncio.to_thread`) or batch.
+15. Rate limiting is not active: `main.py` creates a slowapi `Limiter` but never adds `SlowAPIMiddleware` or decorators.
+16. Admin auth is one shared password sent in a header and kept in the browser's sessionStorage. Replace with real users + JWT when auth is added.
+17. `debug=True` by default turns on SQL echo (prints full vectors). `secret_key` has a default value.
+18. `app/evaluation/metrics.py` is not used by anything; `scripts/evaluate_system.py` is separate. No tests exist.
+19. The LLM prompt asks the model to output exact USDA names, which it cannot know; keep it asking for plain ingredient names + grams and let the embedding search map them to USDA.
