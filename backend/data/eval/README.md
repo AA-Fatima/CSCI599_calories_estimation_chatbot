@@ -1,5 +1,8 @@
 # Matching evaluation set
 
+Scope: **Lebanon only for now** (every case has `"country": "Lebanon"`). Non-Lebanese cases
+are kept in `matching_eval_other_countries.json` for later.
+
 `matching_eval.json` checks that a user message is linked to the right food: dish,
 USDA food, family, or "not in the database".
 
@@ -38,16 +41,23 @@ USDA food, family, or "not in the database".
 
 ## Adding your own queries
 
-Copy a case, set `"source": "user"`, a new `id`, and a `group`. A query whose target dish
-already has a group goes in that group's split; a new group goes in whichever split has
-fewer cases of that kind (tag).
+Write them in `my_queries.csv` (one row per query); Claude turns each row into a JSON case
+with the exact targets, and you confirm it.
 
-What the real queries do not cover yet (please add these):
+| column | what to write |
+|---|---|
+| query | exactly what a user would type |
+| expected | what you meant, in your own words (e.g. "2 pieces of fried kibbeh") |
+| notes | anything else (optional) |
+
+Example row: `"man2oushe jebne w 2 laymoun hamed","one cheese manoushe and 2 lemons",""`
+
+What the real Lebanese queries do not cover yet:
 
 - Arabic script (e.g. كبة، شاورما دجاج، منقوشة زعتر)
 - Arabizi with numbers (man2oushe, 3arayes, ka3ke, mloukhiye)
 - Quantities and units (2 kebbe, nos sandwich shawarma, 3 ma3la2it zeit)
-- Several foods joined with "w" / "and" (man2oushe jebne w 2 laymoun hamed)
+- Several foods joined with "w" / "and"
 - Modifications (without fries, bala toum, extra chicken)
 - Typos in common Lebanese dishes (tabouli, fatoush, hommos)
 - Plain ingredients (tomato, 1 egg, labneh)
