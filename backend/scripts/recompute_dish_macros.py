@@ -114,8 +114,20 @@ def main() -> None:
         if old_total is None or abs(float(old_total) - new_total) > 0.05:
             n_dishes_changed += 1
             report_rows.append(
-                [dish_name, "== DISH TOTAL ==", "", ws.cell(row, col["weight (g)"]).value,
-                 old_total, "", "", "", new_total, "", "", ""]
+                [
+                    dish_name,
+                    "== DISH TOTAL ==",
+                    "",
+                    ws.cell(row, col["weight (g)"]).value,
+                    old_total,
+                    "",
+                    "",
+                    "",
+                    new_total,
+                    "",
+                    "",
+                    "",
+                ]
             )
 
         weight = ws.cell(row, col["weight (g)"]).value

@@ -92,31 +92,29 @@ No additional text, just the JSON."""
 
 
 def build_food_analysis_prompt(
-    user_message: str,
-    selected_country: str = None,
-    conversation_history: list = None
+    user_message: str, selected_country: str = None, conversation_history: list = None
 ) -> str:
     """Build the food analysis prompt."""
     history_str = "None"
-    
+
     if conversation_history:
         history_parts = []
         # Handle different history formats
         for h in conversation_history[-3:]:  # Last 3 exchanges
             if isinstance(h, dict):
-                query = h.get('query', h.get('message', ''))
-                response = h.get('response', h.get('reply', ''))
+                query = h.get("query", h.get("message", ""))
+                response = h.get("response", h.get("reply", ""))
                 history_parts.append(f"User:  {query}\nBot: {response}")
             elif isinstance(h, str):
                 history_parts.append(h)
-        
-        if history_parts: 
+
+        if history_parts:
             history_str = "\n".join(history_parts)
-    
+
     return FOOD_ANALYSIS_PROMPT.format(
         user_message=user_message,
         selected_country=selected_country or "Not specified",
-        conversation_history=history_str
+        conversation_history=history_str,
     )
 
 

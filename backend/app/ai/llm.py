@@ -4,9 +4,10 @@ OpenAI and DeepSeek both expose the OpenAI chat completions API, so a single
 async implementation serves both; they differ only in API key, model and base URL.
 All calls use the shared settings: temperature, timeout, retries and JSON output.
 """
+
 import json
 from functools import lru_cache
-from typing import Any, Literal, Optional, Protocol
+from typing import Any, Literal, Protocol
 
 from loguru import logger
 from openai import AsyncOpenAI, OpenAIError
@@ -27,7 +28,9 @@ class LLMProvider(Protocol):
     name: str
     model: str
 
-    async def complete_json(self, system: str, prompt: str, max_tokens: int) -> Optional[dict[str, Any]]:
+    async def complete_json(
+        self, system: str, prompt: str, max_tokens: int
+    ) -> dict[str, Any] | None:
         """Return the model's JSON answer, or None if the provider is unavailable or fails."""
         ...
 
@@ -35,7 +38,7 @@ class LLMProvider(Protocol):
 class OpenAICompatibleProvider:
     """Provider for any API that implements OpenAI chat completions."""
 
-    def __init__(self, name: str, api_key: str, model: str, base_url: Optional[str] = None):
+    def __init__(self, name: str, api_key: str, model: str, base_url: str | None = None):
         self.name = name
         self.model = model
         self._client = (
@@ -49,7 +52,9 @@ class OpenAICompatibleProvider:
             else None
         )
 
-    async def complete_json(self, system: str, prompt: str, max_tokens: int) -> Optional[dict[str, Any]]:
+    async def complete_json(
+        self, system: str, prompt: str, max_tokens: int
+    ) -> dict[str, Any] | None:
         if self._client is None:
             logger.warning(f"{self.name}: no API key configured")
             return None
@@ -76,18 +81,18 @@ class LLMClient:
     def __init__(self, provider: LLMProvider):
         self.provider = provider
 
-    async def analyze_food_query(self, prompt: str) -> Optional[GPTAnalysisResponse]:
+    async def analyze_food_query(self, prompt: str) -> GPTAnalysisResponse | None:
         """Understand a food message: dish name, intent, modifications, ingredients."""
         data = await self.provider.complete_json(FOOD_ANALYSIS_SYSTEM, prompt, max_tokens=1000)
         return _validate(data, GPTAnalysisResponse, self.provider.name)
 
-    async def estimate_calories(self, prompt: str) -> Optional[NutritionTotals]:
+    async def estimate_calories(self, prompt: str) -> NutritionTotals | None:
         """Ask the model for calories directly (LLM-only baseline for comparison)."""
         data = await self.provider.complete_json(CALORIE_ESTIMATE_SYSTEM, prompt, max_tokens=200)
         return _validate(data, NutritionTotals, self.provider.name)
 
 
-def _validate(data: Optional[dict[str, Any]], schema, provider_name: str):
+def _validate(data: dict[str, Any] | None, schema, provider_name: str):
     if data is None:
         return None
     try:
@@ -103,12 +108,15 @@ def build_provider(name: ProviderName) -> LLMProvider:
         return OpenAICompatibleProvider("openai", settings.openai_api_key, settings.openai_model)
     if name == "deepseek":
         return OpenAICompatibleProvider(
-            "deepseek", settings.deepseek_api_key, settings.deepseek_model, settings.deepseek_base_url
+            "deepseek",
+            settings.deepseek_api_key,
+            settings.deepseek_model,
+            settings.deepseek_base_url,
         )
     raise ValueError(f"Unknown LLM provider: {name}")
 
 
-def get_llm_client(name: Optional[ProviderName] = None) -> LLMClient:
+def get_llm_client(name: ProviderName | None = None) -> LLMClient:
     """Shared client per provider; defaults to settings.llm_provider."""
     return _cached_client(name or settings.llm_provider)
 

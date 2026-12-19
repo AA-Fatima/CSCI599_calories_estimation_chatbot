@@ -1,18 +1,22 @@
 """Pydantic schemas for request/response models."""
-from pydantic import BaseModel, Field
-from typing import List, Optional, Dict, Any, Literal
+
 from datetime import datetime
+from typing import Any, Literal
+
+from pydantic import BaseModel
 
 
 class IngredientBase(BaseModel):
     """Base ingredient model."""
+
     name: str
     weight_g: float
-    
-    
+
+
 class IngredientWithNutrition(IngredientBase):
     """Ingredient with nutritional information."""
-    usda_fdc_id: Optional[int] = None
+
+    usda_fdc_id: int | None = None
     calories: float
     carbs: float
     protein: float
@@ -21,31 +25,34 @@ class IngredientWithNutrition(IngredientBase):
 
 class ModificationAction(BaseModel):
     """Ingredient modification action."""
+
     action: Literal["remove", "add", "change_quantity"]
     ingredient: str
-    new_weight_g: Optional[float] = None
+    new_weight_g: float | None = None
 
 
 class GPTAnalysisResponse(BaseModel):
     """Response from GPT analysis."""
+
     dish_name: str
-    dish_name_arabic: Optional[str] = None
+    dish_name_arabic: str | None = None
     is_single_ingredient: bool
-    country_variant: Optional[str] = None
+    country_variant: str | None = None
     user_intent: Literal[
         "query_calories",
         "modify_dish",
         "add_ingredient",
         "remove_ingredient",
         "change_quantity",
-        "unknown_dish"
+        "unknown_dish",
     ]
-    modifications: List[ModificationAction] = []
-    ingredients_breakdown: List[IngredientBase] = []
+    modifications: list[ModificationAction] = []
+    ingredients_breakdown: list[IngredientBase] = []
 
 
 class NutritionTotals(BaseModel):
     """Nutritional totals."""
+
     calories: float
     carbs: float
     protein: float
@@ -54,17 +61,19 @@ class NutritionTotals(BaseModel):
 
 class ChatRequest(BaseModel):
     """Chat message request."""
+
     message: str
-    session_id: Optional[str] = None
-    country: Optional[str] = None
+    session_id: str | None = None
+    country: str | None = None
 
 
 class ChatResponse(BaseModel):
     """Chat message response."""
+
     session_id: str
     dish_name: str
-    dish_name_arabic: Optional[str] = None
-    ingredients: List[IngredientWithNutrition]
+    dish_name_arabic: str | None = None
+    ingredients: list[IngredientWithNutrition]
     totals: NutritionTotals
     source: Literal["dataset", "ai_estimated"]
     message: str
@@ -72,37 +81,42 @@ class ChatResponse(BaseModel):
 
 class DishBase(BaseModel):
     """Base dish model."""
+
     dish_name: str
     weight_g: float
     country: str
-    ingredients: List[IngredientWithNutrition]
+    ingredients: list[IngredientWithNutrition]
 
 
 class DishCreate(DishBase):
     """Create dish model."""
+
     pass
 
 
 class DishUpdate(DishBase):
     """Update dish model."""
-    dish_id: Optional[int] = None
+
+    dish_id: int | None = None
 
 
 class Dish(DishBase):
     """Dish model with ID."""
+
     dish_id: int
     calories: float
-    date_accessed: Optional[str] = None
+    date_accessed: str | None = None
 
 
 class MissingDish(BaseModel):
     """Missing dish tracking."""
+
     dish_name: str
-    dish_name_arabic: Optional[str] = None
+    dish_name_arabic: str | None = None
     country: str
     query_text: str
-    gpt_response: Dict[str, Any]
-    ingredients: List[IngredientBase]
+    gpt_response: dict[str, Any]
+    ingredients: list[IngredientBase]
     query_count: int = 1
     first_queried: datetime
     last_queried: datetime
@@ -110,21 +124,23 @@ class MissingDish(BaseModel):
 
 class CountryResponse(BaseModel):
     """Country list response."""
-    countries: List[str]
+
+    countries: list[str]
 
 
 class TestQuery(BaseModel):
     query: str
     country: str
     expected_calories: float
-    expected_carbs: Optional[float] = None
-    expected_protein: Optional[float] = None
-    expected_fat: Optional[float] = None
+    expected_carbs: float | None = None
+    expected_protein: float | None = None
+    expected_fat: float | None = None
 
 
 class AdminStatsResponse(BaseModel):
     """Admin dashboard statistics."""
+
     total_dishes: int
     missing_dishes_count: int
     queries_today: int
-    countries: List[str]
+    countries: list[str]

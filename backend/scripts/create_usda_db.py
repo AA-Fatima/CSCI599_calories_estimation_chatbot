@@ -84,14 +84,24 @@ def create_database() -> None:
         )
         for f in sorted(warnings, key=lambda f: f.fdc_id):
             writer.writerow(
-                [f.fdc_id, f.source, f.description, f.calories, round(f.atwater_kcal, 1),
-                 f.protein, f.carbs, f.fat]
+                [
+                    f.fdc_id,
+                    f.source,
+                    f.description,
+                    f.calories,
+                    round(f.atwater_kcal, 1),
+                    f.protein,
+                    f.carbs,
+                    f.fat,
+                ]
             )
 
     print(f"Inserted {len(foods)} foods into {DB_PATH}")
     print(f"Skipped {len(skipped)} foods with missing nutrients -> {SKIPPED_PATH.name}")
-    print(f"Atwater check: {len(warnings)} foods where 4P+4C+9F differs from kcal "
-          f"by >25% -> {ATWATER_PATH.name}")
+    print(
+        f"Atwater check: {len(warnings)} foods where 4P+4C+9F differs from kcal "
+        f"by >25% -> {ATWATER_PATH.name}"
+    )
 
 
 if __name__ == "__main__":
