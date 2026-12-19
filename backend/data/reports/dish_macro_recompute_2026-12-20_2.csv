@@ -1,0 +1,5 @@
+dish,ingredient,usda_fdc_id,weight_g,old_calories,old_protein,old_carbs,old_fat,new_calories,new_protein,new_carbs,new_fat
+snickers ice cream bar,"Candies, caramels",167974,20.0,0.0,0.0,0.0,0.0,76.4,0.9,15.4,1.6
+snickers ice cream bar,== DISH TOTAL ==,,140,457.2,,,,533.6,,,
+zucchini soup,"Squash, summer, green, zucchini, includes skin, raw",2685568,150.0,0.0,0.0,0.0,0.0,24.0,1.5,4.9,0.3
+zucchini soup,== DISH TOTAL ==,,245,233.2,,,,257.2,,,

@@ -29,7 +29,7 @@ from app.core.usda_nutrients import load_usda  # noqa: E402
 
 DATA_DIR = BACKEND_DIR / "data"
 DISHES_PATH = DATA_DIR / "dishes.xlsx"
-REPORT_PATH = DATA_DIR / "reports" / f"dish_macro_recompute_{date.today().isoformat()}.csv"
+REPORTS_DIR = DATA_DIR / "reports"
 
 MACROS = ("calories", "protein", "carbs", "fat")
 
@@ -37,6 +37,12 @@ MACROS = ("calories", "protein", "carbs", "fat")
 # is missing) are moved to an equivalent complete food: fdc_id -> (fdc_id, name).
 # 748608 "Oil, olive, extra virgin" (Foundation) has no total-fat value.
 REPLACEMENTS = {748608: (171413, "Oil, olive, salad or cooking")}
+
+# Ingredients that had no usda_fdc_id, linked by name (chosen 20 Dec 2026).
+LINKS = {
+    "Zucchini, raw": (2685568, "Squash, summer, green, zucchini, includes skin, raw"),
+    "Caramel, soft": (167974, "Candies, caramels"),
+}
 
 
 def _round(value: float) -> float:
@@ -69,6 +75,12 @@ def main() -> None:
         for ing in ingredients:
             n_ingredients += 1
             fdc_id = ing.get("usda_fdc_id")
+            if not fdc_id and ing.get("name") in LINKS:
+                new_id, new_name = LINKS[ing["name"]]
+                problems.append(
+                    f"{dish_name}: {ing.get('name')!r} linked to {new_name!r} ({new_id})"
+                )
+                fdc_id, ing["usda_fdc_id"], ing["name"] = new_id, new_id, new_name
             if fdc_id and int(fdc_id) in REPLACEMENTS:
                 new_id, new_name = REPLACEMENTS[int(fdc_id)]
                 problems.append(
@@ -117,16 +129,15 @@ def main() -> None:
             ws.cell(row, col["ingredients"]).value = json.dumps(ingredients, ensure_ascii=False)
             ws.cell(row, col["calories"]).value = new_total
 
-    if report_rows:
-        _write_report(report_rows)
+    report_path = _write_report(report_rows) if report_rows else None
 
     if not args.dry_run:
         wb.save(DISHES_PATH)
 
     print(f"Ingredients: {n_ingredients}, changed: {n_changed}")
     print(f"Dishes whose total calories changed: {n_dishes_changed}")
-    if report_rows:
-        print(f"Report: {REPORT_PATH.relative_to(BACKEND_DIR)}")
+    if report_path:
+        print(f"Report: {report_path.relative_to(BACKEND_DIR)}")
     print(f"Notes ({len(problems)}):")
     for p in problems:
         print("  -", p)
@@ -134,9 +145,21 @@ def main() -> None:
         print("Dry run: dishes.xlsx not modified")
 
 
-def _write_report(report_rows: list[list]) -> None:
-    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    with open(REPORT_PATH, "w", newline="", encoding="utf-8") as fh:
+def _new_report_path() -> Path:
+    """Dated path that never overwrites an earlier report (adds _2, _3, ...)."""
+    stem = f"dish_macro_recompute_{date.today().isoformat()}"
+    path = REPORTS_DIR / f"{stem}.csv"
+    n = 2
+    while path.exists():
+        path = REPORTS_DIR / f"{stem}_{n}.csv"
+        n += 1
+    return path
+
+
+def _write_report(report_rows: list[list]) -> Path:
+    REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+    path = _new_report_path()
+    with open(path, "w", newline="", encoding="utf-8") as fh:
         writer = csv.writer(fh)
         writer.writerow(
             ["dish", "ingredient", "usda_fdc_id", "weight_g"]
@@ -144,6 +167,7 @@ def _write_report(report_rows: list[list]) -> None:
             + [f"new_{k}" for k in MACROS]
         )
         writer.writerows(report_rows)
+    return path
 
 
 if __name__ == "__main__":
