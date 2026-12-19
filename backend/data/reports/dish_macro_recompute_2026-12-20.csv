@@ -1,0 +1,790 @@
+dish,ingredient,usda_fdc_id,weight_g,old_calories,old_protein,old_carbs,old_fat,new_calories,new_protein,new_carbs,new_fat
+labneh,"Yogurt, plain, whole milk",2259793,130.0,100.7,4.8,7.5,5.6,100.5,5.0,7.2,5.8
+labneh,"Oil, olive, salad or cooking",171413,20.0,176.7,0.0,0.0,20.0,176.8,0.0,0.0,20.0
+labneh,== DISH TOTAL ==,,150,277.4,,,,277.3,,,
+manakish zaatar,"Spices, thyme, dried",170938,8.0,22.2,0.8,5.0,0.7,22.1,0.7,5.1,0.6
+manakish zaatar,"Seeds, sesame seeds, whole, dried",170150,5.0,28.6,0.9,1.1,2.5,28.7,0.9,1.2,2.5
+manakish cheese,"Oil, olive, salad or cooking",171413,5.0,44.2,0.0,0.0,0.7,44.2,0.0,0.0,5.0
+tabbouleh,"Lemon juice, raw",167747,20.0,4.2,0.0,1.7,0.0,4.4,0.1,1.4,0.0
+tabbouleh,== DISH TOTAL ==,,224.5,204.7,,,,204.9,,,
+fattoush,"Parsley, fresh",170416,25.0,9.0,0.8,1.6,0.1,9.0,0.7,1.6,0.2
+fattoush,"Lemon juice, raw",167747,10.0,2.3,0.1,0.5,0.0,2.2,0.0,0.7,0.0
+fattoush,"Spearmint, fresh",173475,5.0,9.2,0.2,0.4,0.0,2.2,0.2,0.4,0.0
+fattoush,== DISH TOTAL ==,,253.5,178.3,,,,171.2,,,
+hummus,"Lemon juice, raw",167747,13.0,2.9,0.1,0.8,0.0,2.9,0.0,0.9,0.0
+fatteh with chickpeas,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",173756,15.0,56.7,3.1,9.5,0.9,56.7,3.1,9.4,0.9
+shish tawook,"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, grilled",171534,150.0,226.5,45.8,0.0,4.7,226.5,45.8,0.0,4.8
+shish tawook,"Tomato, paste, canned, without salt added",2685580,10.0,8.9,0.4,2.0,0.1,8.8,0.4,2.0,0.1
+shish tawook,== DISH TOTAL ==,,187,260.9,,,,260.8,,,
+chicken fajita wrap,"Bread, pita, white, enriched",174915,64.0,176.0,5.7,35.2,1.0,176.0,5.8,35.6,0.8
+chicken fajita wrap,"Peppers, sweet, green, raw",170427,40.0,8.0,0.5,2.0,0.2,8.0,0.3,1.9,0.1
+chicken fajita wrap,"Mushrooms, morel, raw",168423,15.0,4.6,0.5,0.8,0.0,4.6,0.5,0.8,0.1
+chicken shawarma wrap,"Oil, olive, salad or cooking",171413,30.0,264.6,0.0,0.0,30.0,265.2,0.0,0.0,30.0
+chicken shawarma wrap,== DISH TOTAL ==,,344,914.4,,,,915.0,,,
+kibbeh nayyeh,"Onions, raw",170000,20.0,8.0,0.3,1.9,0.1,8.0,0.2,1.9,0.0
+kibbeh nayyeh,"Beef, ground, 90% lean meat / 10% fat, raw",2514743,180.0,342.0,33.0,0.0,22.7,342.0,32.8,0.0,23.0
+kibbeh bil sanieh,"Beef, ground, 80% lean meat / 20% fat, crumbles, cooked, pan-browned",171799,110.0,299.4,29.4,0.0,18.9,299.2,29.7,0.0,19.1
+kibbeh bil sanieh,"Bulgur, dry",170688,50.0,171.2,6.4,37.5,0.8,171.0,6.2,38.0,0.7
+kibbeh bil sanieh,"Onions, raw",170000,20.0,8.0,0.3,1.9,0.1,8.0,0.2,1.9,0.0
+kibbeh bil sanieh,"Nuts, pine nuts, dried",170591,10.0,67.5,1.5,1.5,6.5,67.3,1.4,1.3,6.8
+kibbeh bil sanieh,"Oil, olive, salad or cooking",171413,13.5,119.4,0.0,0.0,13.5,119.3,0.0,0.0,13.5
+kibbeh bil sanieh,== DISH TOTAL ==,,203.5,665.4999999999999,,,,664.8,,,
+batata harra,"Garlic, raw",1104647,7.0,10.1,0.4,1.9,0.0,10.0,0.5,2.0,0.0
+batata harra,"Coriander (cilantro) leaves, raw",169997,15.0,3.5,0.3,0.6,0.1,3.4,0.3,0.6,0.1
+batata harra,== DISH TOTAL ==,,202,418.3,,,,418.1,,,
+kunafa,"Wheat flour, white, all-purpose, enriched, bleached",168894,60.0,218.4,6.1,45.8,0.6,218.4,6.2,45.8,0.6
+kunafa,"Sugars, granulated",746784,40.0,154.0,0.0,39.8,0.2,154.0,0.0,39.8,0.1
+kunafa,"Butter, Clarified butter (ghee)",171314,30.0,270.0,0.0,0.0,1.2,270.0,0.0,0.0,30.0
+areeka,"Dates, medjool",168191,100.0,277.0,1.8,75.0,0.2,277.0,1.8,75.0,0.1
+mugalgal,"Oil, vegetable, soybean, refined",172370,13.5,119.4,0.0,0.0,13.5,119.3,0.0,0.0,13.5
+mugalgal,== DISH TOTAL ==,,428.5,1001,,,,1000.9,,,
+baklava,Phyllo dough,172791,33.0,98.6,2.2,17.6,1.7,98.7,2.3,17.4,2.0
+baklava,"Nuts, pistachio nuts, raw",2515379,13.0,73.0,2.7,3.5,5.9,72.9,2.7,3.6,5.9
+baklava,"Sugars, granulated",746784,15.0,57.8,0.0,14.9,0.1,57.8,0.0,14.9,0.0
+baklava,"Butter, Clarified butter (ghee)",171314,30.0,270.0,0.0,0.0,1.2,270.0,0.0,0.0,30.0
+riz bi haleeb,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,150.0,90.0,4.9,7.0,4.8,90.0,4.9,6.9,4.8
+riz bi haleeb,"Sugars, granulated",746784,15.0,57.8,0.0,15.0,0.1,57.8,0.0,14.9,0.0
+chicken shawarma plate,"Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted",173625,180.0,417.6,42.0,0.0,26.4,417.6,41.9,0.0,26.5
+chicken shawarma plate,"Oil, olive, salad or cooking",171413,20.0,177.0,0.0,0.0,20.0,176.8,0.0,0.0,20.0
+chicken shawarma plate,"Salad dressing, mayonnaise, light",173594,15.0,35.7,0.1,1.4,0.0,35.7,0.1,1.4,3.3
+chicken shawarma plate,== DISH TOTAL ==,,281,826.1000000000001,,,,825.9,,,
+hummus with meat,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,80.0,198.4,14.0,0.0,5.5,198.4,14.0,0.0,15.5
+koshari,"Macaroni, vegetable, enriched, cooked",168904,40.0,51.2,1.8,10.6,0.1,51.2,1.8,10.6,0.0
+koshari,"Tomatoes, crushed, canned",2685581,15.0,4.9,0.2,1.0,0.1,4.8,0.2,1.1,0.1
+koshari,"Onions, raw",170000,20.0,8.0,0.3,1.9,0.1,8.0,0.2,1.9,0.0
+koshari,"Lentils, mature seeds, cooked, boiled, with salt",175254,90.0,102.6,8.1,17.6,0.4,102.6,8.1,17.6,0.3
+koshari,== DISH TOTAL ==,,280,432.6999999999999,,,,432.6,,,
+white toast with peanut butter,"Bread, white, commercially prepared, toasted",174925,50.0,145.0,4.5,27.3,2.0,145.0,4.5,27.2,2.0
+quinoa salad,"Cucumber, with peel, raw",2346406,40.0,6.3,0.3,1.2,0.1,5.6,0.2,1.2,0.1
+quinoa salad,"Parsley, fresh",170416,15.0,5.4,0.5,1.0,0.1,5.4,0.4,0.9,0.1
+quinoa salad,"Onions, spring or scallions (includes tops and bulb), raw",170005,15.0,4.8,0.3,1.2,0.0,4.8,0.3,1.1,0.0
+quinoa salad,== DISH TOTAL ==,,285,475.7,,,,475.0,,,
+greek salad,"Cucumber, with peel, raw",2346406,100.0,15.9,0.6,3.0,0.2,13.9,0.6,3.0,0.2
+greek salad,== DISH TOTAL ==,,370,424.1,,,,422.1,,,
+tuna salad,"Fish, tuna, light, canned in oil, drained solids",173708,120.0,237.6,35.0,0.0,9.8,237.6,34.9,0.0,9.9
+tuna salad,"Tomatoes, red, ripe, raw, year round average",170457,60.0,10.4,0.7,3.0,0.2,10.8,0.5,2.3,0.1
+tuna salad,"Onions, raw",170000,20.0,8.0,0.3,1.8,0.0,8.0,0.2,1.9,0.0
+tuna salad,"Salad dressing, mayonnaise, regular",171009,15.0,102.0,0.2,0.1,11.3,102.0,0.1,0.1,11.2
+tuna salad,== DISH TOTAL ==,,225,364.4,,,,364.8,,,
+cooked brown rice,"Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",169704,100.0,123.0,2.8,25.6,1.0,123.0,2.7,25.6,1.0
+baked potato,"Potatoes, baked, flesh and skin, without salt",170093,100.0,93.0,2.5,21.2,0.2,93.0,2.5,21.2,0.1
+baked potato with cheese,"Cheese, mozzarella, whole milk",170845,40.0,119.6,8.9,1.0,8.9,119.6,8.9,1.0,8.8
+pasta alfredo,"Cream, fluid, heavy whipping",170859,30.0,102.0,1.2,1.2,10.5,102.0,0.9,0.9,10.8
+pasta alfredo,"Cheese, parmesan, grated",325036,15.0,63.2,4.4,2.0,4.1,63.1,4.4,1.9,4.2
+pasta alfredo,"Butter, salted",173410,14.0,100.4,0.1,0.0,11.3,100.4,0.1,0.0,11.4
+pasta alfredo,== DISH TOTAL ==,,304,615.4,,,,615.3,,,
+bamia with beef,"Tomato, paste, canned, without salt added",2685580,30.0,31.2,1.3,6.1,0.2,26.6,1.3,6.1,0.2
+bamia with beef,== DISH TOTAL ==,,365,279.5,,,,274.9,,,
+mexican chicken,"Peppers, sweet, red, raw",170108,50.0,13.0,0.5,3.0,0.2,13.0,0.5,3.0,0.1
+tuna sandwich,"Avocado, Hass, peeled, raw",2710824,30.0,66.9,0.5,2.5,6.1,61.8,0.5,2.5,6.1
+tuna sandwich,== DISH TOTAL ==,,300,631.6999999999999,,,,626.6,,,
+sabanekh bi lahmeh,"Beef, ground, 85% lean meat / 15% fat, crumbles, cooked, pan-browned",174034,150.0,384.0,41.6,0.0,23.0,384.0,41.5,0.0,23.0
+pasta with vegetables,"Tomatoes, red, ripe, raw, year round average",170457,40.0,7.2,0.3,1.5,0.1,7.2,0.4,1.6,0.1
+tawook with rice,"Yogurt, plain, whole milk",2259793,30.0,23.4,1.1,1.7,1.3,23.2,1.1,1.7,1.3
+tawook with rice,== DISH TOTAL ==,,458,842.4,,,,842.2,,,
+zaatar and labneh wrap,"Spices, thyme, dried",170938,5.0,13.8,0.4,3.3,0.3,13.8,0.5,3.2,0.4
+zaatar and labneh wrap,"Cucumber, with peel, raw",2346406,40.0,6.4,0.3,1.2,0.1,5.6,0.2,1.2,0.1
+zaatar and labneh wrap,"Yogurt, Greek, plain, whole milk",2259794,100.0,93.7,8.8,4.8,4.4,94.5,8.8,4.8,4.4
+loubieh bi zeit,"Tomato, paste, canned, without salt added",2685580,10.0,8.9,0.4,2.0,0.1,8.8,0.4,2.0,0.1
+loubieh bi zeit,== DISH TOTAL ==,,435,318.4,,,,318.3,,,
+cheese pasta,"Cheese, mozzarella, whole milk",170845,40.0,119.6,8.9,0.9,8.9,119.6,8.9,1.0,8.8
+cheese pasta,"Cream, fluid, heavy whipping",170859,40.0,136.0,1.1,1.1,14.5,136.0,1.1,1.1,14.4
+pasta with meat,"Tomatoes, crushed, canned",2685581,100.0,37.9,1.4,7.1,0.4,32.3,1.4,7.1,0.4
+pasta with meat,"Tomato, paste, canned, without salt added",2685580,14.0,14.6,0.6,2.8,0.1,12.4,0.6,2.8,0.1
+pasta with meat,== DISH TOTAL ==,,443,730.1999999999999,,,,722.4,,,
+margoog,"Wheat flour, white, all-purpose, enriched, bleached",168894,150.0,546.0,15.5,114.5,1.5,546.0,15.5,114.4,1.5
+jalamah,"Lamb, shoulder, whole (arm and blade), separable lean only, trimmed to 1/4"" fat, choice, cooked, braised",174327,180.0,509.4,59.0,0.0,28.7,509.4,59.0,0.0,28.6
+jalamah,"Onions, raw",170000,40.0,16.0,0.5,3.7,0.1,16.0,0.4,3.7,0.0
+jalamah,"Butter, Clarified butter (ghee)",171314,10.0,90.0,0.0,0.0,0.4,90.0,0.0,0.0,10.0
+qursan,"Wheat flour, white, all-purpose, enriched, bleached",168894,80.0,291.2,8.3,61.1,0.8,291.2,8.2,61.0,0.8
+qursan,"Lamb, shoulder, arm, separable lean only, trimmed to 1/4"" fat, choice, cooked, braised",174331,120.0,334.8,42.6,0.0,17.0,334.8,42.6,0.0,16.9
+qursan,"Onions, raw",170000,40.0,16.0,0.5,3.8,0.1,16.0,0.4,3.7,0.0
+quzi,"Garlic, raw",1104647,5.0,7.1,0.3,1.4,0.0,7.2,0.3,1.4,0.0
+quzi,== DISH TOTAL ==,,310,696.7,,,,696.8,,,
+dolma,"Lamb, ground, raw",2727570,50.0,121.0,8.8,-0.1,9.3,121.0,8.8,0.0,9.3
+dolma,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,50.0,124.0,8.8,0.0,3.4,124.0,8.8,0.0,9.7
+tashreeb,"Tomato, paste, canned, without salt added",2685580,10.0,8.9,0.4,2.0,0.1,8.8,0.4,2.0,0.1
+tashreeb,== DISH TOTAL ==,,492,1036.1,,,,1036.0,,,
+bamia,"Okra, cooked, boiled, drained, without salt",169261,100.0,22.0,2.0,5.0,0.0,22.0,1.9,4.5,0.2
+bamia,"Tomatoes, red, ripe, raw, year round average",170457,80.0,14.4,0.7,3.1,0.1,14.4,0.7,3.1,0.2
+bamia,"Onions, raw",170000,30.0,12.0,0.4,2.8,0.1,12.0,0.3,2.8,0.0
+bamia,"Tomato, paste, canned, without salt added",2685580,30.0,31.2,1.3,6.1,0.2,26.6,1.3,6.1,0.2
+bamia,== DISH TOTAL ==,,373,591,,,,586.4,,,
+margat batinjan,"Eggplant, cooked, boiled, drained, without salt",169229,150.0,52.5,1.3,13.1,0.4,52.5,1.2,13.1,0.3
+margat batinjan,"Lamb, shoulder, arm, separable lean only, trimmed to 1/4"" fat, choice, cooked, braised",174331,120.0,334.8,42.6,0.0,17.0,334.8,42.6,0.0,16.9
+margat batinjan,"Onions, raw",170000,40.0,16.0,0.5,3.8,0.1,16.0,0.4,3.7,0.0
+margat batinjan,"Tomato, paste, canned, without salt added",2685580,30.0,31.2,1.3,6.1,0.2,26.6,1.3,6.1,0.2
+margat batinjan,== DISH TOTAL ==,,468,640.7,,,,636.1,,,
+kubba halabiya,"Beef, ground, 85% lean meat / 15% fat, crumbles, cooked, pan-browned",174034,80.0,204.8,22.1,0.0,12.3,204.8,22.2,0.0,12.2
+kubba halabiya,"Onions, raw",170000,30.0,12.0,0.4,2.8,0.1,12.0,0.3,2.8,0.0
+kubba halabiya,"Nuts, pine nuts, dried",170591,5.0,33.7,0.7,0.7,3.4,33.6,0.7,0.7,3.4
+kubba halabiya,"Butter, Clarified butter (ghee)",171314,20.0,180.0,0.0,0.0,0.8,180.0,0.0,0.0,20.0
+kubba halabiya,== DISH TOTAL ==,,255,949.3,,,,949.2,,,
+kubba mosuliya,"Rice flour, white, unenriched",169714,120.0,439.2,7.1,96.2,1.7,439.2,7.1,96.1,1.7
+kubba mosuliya,"Onions, raw",170000,30.0,12.0,0.4,2.8,0.1,12.0,0.3,2.8,0.0
+kubba mosuliya,"Butter, salted",173410,14.0,100.4,0.1,0.0,11.3,100.4,0.1,0.0,11.4
+kubba mosuliya,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,100.0,248.0,17.5,0.0,6.8,248.0,17.5,0.0,19.4
+warak enab,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,100.0,130.0,4.0,27.3,0.4,130.0,2.7,28.2,0.3
+warak enab,"Onions, raw",170000,40.0,16.0,0.5,3.8,0.1,16.0,0.4,3.7,0.0
+warak enab,"Lamb, ground, raw",2727570,100.0,237.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+warak enab,"Tomato, paste, canned, without salt added",2685580,10.0,8.9,0.4,2.0,0.1,8.8,0.4,2.0,0.1
+warak enab,== DISH TOTAL ==,,440,660.5,,,,665.4,,,
+shish tawook plate,"Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, grilled",171534,250.0,377.5,76.3,0.0,7.9,377.5,76.2,0.0,7.9
+shish tawook plate,"Yogurt, plain, whole milk",2259793,40.0,31.2,1.5,2.2,1.8,30.9,1.5,2.2,1.8
+shish tawook plate,"Salad dressing, mayonnaise, light",173594,10.0,23.8,0.0,0.9,0.0,23.8,0.0,0.9,2.2
+shish tawook plate,== DISH TOTAL ==,,584,1018.8,,,,1018.5,,,
+kafta plate,"Onions, raw",170000,30.0,12.0,0.4,2.8,0.1,12.0,0.3,2.8,0.0
+kafta plate,"Parsley, fresh",170416,20.0,7.2,0.6,1.3,0.1,7.2,0.6,1.3,0.2
+arayes,"Parsley, fresh",170416,10.0,3.6,0.3,0.7,0.1,3.6,0.3,0.6,0.1
+arayes,"Tomatoes, red, ripe, raw, year round average",170457,20.0,3.6,0.2,0.8,0.1,3.6,0.2,0.8,0.0
+arayes,"Lamb, ground, raw",2727570,60.0,142.2,10.6,-0.2,11.2,145.2,10.5,0.0,11.2
+arayes,== DISH TOTAL ==,,283,668.9,,,,671.9,,,
+moussaka,"Eggplant, cooked, boiled, drained, without salt",169229,150.0,52.5,1.3,13.1,0.4,52.5,1.2,13.1,0.3
+moussaka,"Onions, raw",170000,30.0,12.0,0.4,2.8,0.1,12.0,0.3,2.8,0.0
+moussaka,"Garlic, raw",1104647,5.0,7.1,0.3,1.4,0.0,7.2,0.3,1.4,0.0
+moussaka,"Tomato, paste, canned, without salt added",2685580,15.0,15.6,0.6,3.0,0.1,13.3,0.6,3.0,0.1
+moussaka,"Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",169292,20.0,3.0,0.2,0.5,0.0,3.0,0.2,0.5,0.1
+moussaka,== DISH TOTAL ==,,354,272.8,,,,270.6,,,
+fatayer bi sabanekh,"Nuts, pine nuts, dried",170591,3.0,20.2,0.4,0.4,2.0,20.2,0.4,0.4,2.1
+fatayer bi lahmeh,"Nuts, pine nuts, dried",170591,5.0,33.7,0.7,0.7,3.4,33.6,0.7,0.7,3.4
+fatayer bi lahmeh,"Tomatoes, red, ripe, raw, year round average",170457,20.0,3.6,0.2,0.8,0.1,3.6,0.2,0.8,0.0
+fatayer bi lahmeh,"Lamb, ground, raw",2727570,60.0,142.2,10.5,-0.2,11.2,145.2,10.5,0.0,11.2
+fatayer bi lahmeh,== DISH TOTAL ==,,149,420.5,,,,423.4,,,
+makloubeh,"Eggplant, cooked, boiled, drained, without salt",169229,80.0,28.0,0.6,7.0,0.2,28.0,0.7,7.0,0.2
+makloubeh,"Cauliflower, cooked, boiled, drained, without salt",170397,50.0,11.5,0.9,2.1,0.3,11.5,0.9,2.1,0.2
+makloubeh,"Onions, raw",170000,30.0,12.0,0.4,2.8,0.1,12.0,0.3,2.8,0.0
+makloubeh,"Nuts, pine nuts, dried",170591,5.0,33.7,0.7,0.7,3.4,33.6,0.7,0.7,3.4
+makloubeh,== DISH TOTAL ==,,540,777,,,,776.9,,,
+kousa mahshi,"Tomato, paste, canned, without salt added",2685580,20.0,20.8,0.8,4.0,0.1,17.7,0.8,4.0,0.1
+kousa mahshi,"Lamb, ground, raw",2727570,100.0,237.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+kousa mahshi,== DISH TOTAL ==,,509,570.3,,,,572.2,,,
+kousa mahshi b khodra,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,70.0,91.0,1.8,19.7,0.1,91.0,1.9,19.7,0.2
+kousa mahshi b khodra,"Tomatoes, red, ripe, raw, year round average",170457,50.0,9.0,0.5,2.0,0.1,9.0,0.4,1.9,0.1
+kousa mahshi b khodra,"Parsley, fresh",170416,10.0,3.6,0.3,0.7,0.1,3.6,0.3,0.6,0.1
+kousa mahshi b khodra,"Spearmint, fresh",173475,5.0,2.2,0.2,0.4,0.1,2.2,0.2,0.4,0.0
+chicken liver with pomegranate,"Chicken, liver, all classes, cooked, pan-fried",174491,100.0,172.0,25.8,1.1,6.5,172.0,25.8,1.1,6.4
+chicken liver with pomegranate,"Onions, raw",170000,30.0,12.0,0.4,2.8,0.1,12.0,0.3,2.8,0.0
+halloumi cheese plate,"Cheese, pasteurized process, swiss",170855,150.0,501.0,37.1,3.2,37.5,501.0,37.0,3.2,37.5
+halloumi cheese plate,"Cucumber, with peel, raw",2346406,60.0,9.5,0.4,1.8,0.1,8.3,0.4,1.8,0.1
+halloumi cheese plate,"Oil, olive, salad or cooking",171413,15.0,0.0,0.0,0.0,0.0,132.6,0.0,0.0,15.0
+halloumi cheese plate,"Bread, pita, white, enriched",174915,64.0,176.0,5.9,35.6,0.7,176.0,5.8,35.6,0.8
+halloumi cheese plate,== DISH TOTAL ==,,384,734.3,,,,865.7,,,
+sambousek bi lahmeh,"Wheat flour, white, all-purpose, enriched, bleached",168894,50.0,182.0,5.2,38.2,0.5,182.0,5.2,38.1,0.5
+sambousek bi lahmeh,"Nuts, pine nuts, dried",170591,5.0,33.7,0.7,0.7,3.4,33.6,0.7,0.7,3.4
+sambousek bi lahmeh,"Lamb, ground, raw",2727570,60.0,142.2,10.5,-0.2,11.2,145.2,10.5,0.0,11.2
+sambousek bi lahmeh,== DISH TOTAL ==,,155,542.7,,,,545.6,,,
+sfiha,"Wheat flour, white, all-purpose, enriched, bleached",168894,50.0,182.0,5.2,38.2,0.5,182.0,5.2,38.1,0.5
+sfiha,"Tomatoes, red, ripe, raw, year round average",170457,20.0,3.6,0.2,0.8,0.1,3.6,0.2,0.8,0.0
+sfiha,"Nuts, pine nuts, dried",170591,5.0,33.7,0.7,0.7,3.4,33.6,0.7,0.7,3.4
+sfiha,"Yogurt, plain, whole milk",2259793,20.0,15.6,0.8,1.1,0.9,15.5,0.8,1.1,0.9
+sfiha,"Lamb, ground, raw",2727570,60.0,142.2,10.5,-0.2,11.2,145.2,10.5,0.0,11.2
+sfiha,== DISH TOTAL ==,,189,508.9,,,,511.7,,,
+hawawshi,"Beef, ground, 85% lean meat / 15% fat, crumbles, cooked, pan-browned",174034,120.0,307.2,33.3,0.0,18.4,307.2,33.2,0.0,18.4
+hawawshi,"Peppers, sweet, green, raw",170427,30.0,6.0,0.2,1.4,0.1,6.0,0.3,1.4,0.1
+molokhia with rice,"Garlic, raw",1104647,15.0,21.5,1.0,4.2,0.1,21.4,1.0,4.2,0.1
+molokhia with rice,"Butter, Clarified butter (ghee)",171314,25.0,225.0,0.0,0.0,1.0,225.0,0.0,0.0,25.0
+molokhia with rice,== DISH TOTAL ==,,480,864.3,,,,864.2,,,
+shawarma,"Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",170189,25.0,148.8,4.3,5.3,13.5,148.8,4.2,5.3,13.4
+fattah,"Tomato, paste, canned, without salt added",2685580,30.0,31.2,1.3,6.1,0.2,26.6,1.3,6.1,0.2
+fattah,== DISH TOTAL ==,,500,1232.8,,,,1228.2,,,
+sayadiya,"Nuts, pine nuts, dried",170591,5.0,33.7,0.7,0.7,3.4,33.6,0.7,0.7,3.4
+sayadiya,== DISH TOTAL ==,,269,431.5,,,,431.4,,,
+hamam mahshi,"Onions, raw",170000,30.0,12.0,0.4,2.8,0.1,12.0,0.3,2.8,0.0
+hamam mahshi,"Nuts, pine nuts, dried",170591,10.0,67.3,1.4,1.3,6.9,67.3,1.4,1.3,6.8
+umm ali,"Sugars, granulated",746784,40.0,154.0,0.0,39.8,0.2,154.0,0.0,39.8,0.1
+umm ali,"Nuts, almonds",170567,15.0,86.8,3.2,3.3,7.5,86.8,3.2,3.2,7.5
+umm ali,"Nuts, pistachio nuts, raw",2515379,10.0,59.7,2.1,2.7,4.5,56.1,2.1,2.8,4.5
+umm ali,"Raisins, golden, seedless",168164,15.0,45.2,0.7,12.0,0.0,45.1,0.5,12.0,0.0
+umm ali,"Nuts, coconut meat, dried (desiccated), sweetened, shredded",168586,10.0,50.1,0.4,4.7,3.5,50.1,0.3,4.8,3.6
+umm ali,== DISH TOTAL ==,,460,925.1,,,,921.4,,,
+jareesh,"Bulgur, dry, raw",2710820,200.0,744.0,23.6,151.8,4.8,698.0,23.6,151.8,4.8
+jareesh,"Yogurt, plain, whole milk",2259793,100.0,78.0,3.8,5.6,4.5,77.3,3.8,5.6,4.5
+jareesh,== DISH TOTAL ==,,605,1437.6,,,,1390.9,,,
+matazeez,"Squash, winter, butternut, cooked, baked, without salt",169296,50.0,20.0,0.5,5.3,0.1,20.0,0.5,5.2,0.0
+matazeez,"Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",169292,50.0,7.5,0.6,1.4,0.2,7.5,0.6,1.3,0.2
+matazeez,"Carrots, cooked, boiled, drained, without salt",170394,30.0,10.5,0.3,2.5,0.1,10.5,0.2,2.5,0.1
+matazeez,"Potatoes, boiled, cooked without skin, flesh, without salt",170440,40.0,34.4,0.7,8.0,0.1,34.4,0.7,8.0,0.0
+matazeez,"Tomatoes, red, ripe, raw, year round average",170457,50.0,9.0,0.5,2.0,0.1,9.0,0.4,1.9,0.1
+matazeez,"Tomato, paste, canned, without salt added",2685580,14.0,14.6,0.6,2.8,0.1,12.4,0.6,2.8,0.1
+matazeez,== DISH TOTAL ==,,493,933.8,,,,931.6,,,
+harees,"Butter, Clarified butter (ghee)",171314,20.0,180.0,0.0,0.0,0.8,180.0,0.0,0.0,20.0
+thareed,"Lamb, shoulder, arm, separable lean only, trimmed to 1/4"" fat, choice, cooked, braised",174331,150.0,418.5,53.3,0.0,21.2,418.5,53.2,0.0,21.1
+thareed,"Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",169292,50.0,7.5,0.6,1.4,0.2,7.5,0.6,1.3,0.2
+thareed,"Onions, raw",170000,25.0,10.0,0.3,2.4,0.1,10.0,0.3,2.3,0.0
+thareed,"Tomato, paste, canned, without salt added",2685580,14.0,14.6,0.6,2.8,0.1,12.4,0.6,2.8,0.1
+thareed,== DISH TOTAL ==,,548,940.6000000000001,,,,938.4,,,
+makanek,"Lamb, ground, raw",2727570,100.0,237.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+makanek,== DISH TOTAL ==,,242,762.8,,,,767.8,,,
+kousa bi laban,"Yogurt, plain, whole milk",2259793,150.0,117.0,5.7,8.3,6.8,115.9,5.7,8.4,6.7
+kousa bi laban,"Garlic, raw",1104647,5.0,7.1,0.3,1.4,0.0,7.2,0.3,1.4,0.0
+kousa bi laban,"Lamb, ground, raw",2727570,80.0,189.6,14.0,-0.2,14.9,193.6,14.0,0.0,14.9
+kousa bi laban,== DISH TOTAL ==,,506,619.6999999999999,,,,622.7,,,
+dates with almonds,"Dates, medjool",168191,100.0,277.0,1.8,75.0,0.2,277.0,1.8,75.0,0.1
+grilled halloumi wrap,"Cucumber, with peel, raw",2346406,40.0,6.4,0.3,1.2,0.1,5.6,0.2,1.2,0.1
+grilled halloumi wrap,== DISH TOTAL ==,,290,659,,,,658.2,,,
+turkey with cheddar,"Cheese, cheddar",328637,60.0,244.8,14.0,1.4,20.4,244.8,14.0,1.5,20.4
+turkey with cheddar,"Lettuce, iceberg, raw",2346388,30.0,5.1,0.2,1.0,0.0,4.3,0.2,1.0,0.0
+turkey with cheddar,== DISH TOTAL ==,,288,632.1,,,,631.3,,,
+egg with cheddar and oatmeal bread,"Cheese, cheddar",328637,30.0,122.4,7.0,0.8,10.2,122.4,7.0,0.7,10.2
+egg with cheddar and oatmeal bread,"Bread, oatmeal",172678,64.0,172.2,5.3,31.0,2.8,172.2,5.4,31.0,2.8
+boiled eggs with bread,"Bread, pita, white, enriched",174915,64.0,176.0,5.8,35.7,0.8,176.0,5.8,35.6,0.8
+oatmeal bread with thyme,"Bread, oatmeal",172678,50.0,134.5,4.2,24.3,2.2,134.5,4.2,24.2,2.2
+white toast with mozzarella,"Bread, white, commercially prepared, toasted",174925,50.0,145.0,4.5,27.3,2.0,145.0,4.5,27.2,2.0
+kibbeh in yogurt sauce,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,150.0,372.0,26.3,0.0,10.3,372.0,26.2,0.0,29.1
+kibbeh in yogurt sauce,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+rice with vermicelli,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+rice with vermicelli,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+rice and meat,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+rice and meat,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+rice and meat,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+mandi,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+mandi,"Chicken, broilers or fryers, meat and skin, cooked, roasted",171450,100.0,239.0,27.3,0.0,3.8,239.0,27.3,0.0,13.6
+mandi,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+madfoon,"Lamb, ground, raw",2727570,150.0,363.0,26.3,-0.4,27.9,363.0,26.2,0.0,27.9
+madfoon,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,120.0,156.0,3.2,33.8,0.1,156.0,3.2,33.8,0.3
+madfoon,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+bagila bil-dihin,"Beans, french, mature seeds, cooked, boiled, without salt",173739,150.0,193.5,10.6,36.0,0.1,193.5,10.6,36.0,1.1
+bagila bil-dihin,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+bagila bil-dihin,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,20.0,118.4,3.5,4.3,1.5,118.4,3.5,4.3,10.6
+halawet el jibn,"Cheese, mozzarella, low moisture, part-skim",329370,100.0,298.0,23.7,4.4,17.8,298.0,23.7,4.4,20.4
+halawet el jibn,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+layali lubnan,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,200.0,120.0,6.5,9.3,5.5,120.0,6.5,9.3,6.4
+layali lubnan,"Semolina, unenriched",168933,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+layali lubnan,"Cream, fluid, heavy whipping",170859,30.0,102.0,0.9,0.9,6.9,102.0,0.9,0.9,10.8
+layali lubnan,"Milk, canned, condensed, sweetened",171275,15.0,48.2,1.2,8.2,0.8,48.1,1.2,8.2,1.3
+layali lubnan,== DISH TOTAL ==,,345,677.9000000000001,,,,677.8,,,
+masoob,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+masoob,"Cream, fluid, heavy whipping",170859,50.0,170.0,1.4,1.4,11.5,170.0,1.4,1.4,18.1
+masoob,"Butter, Clarified butter (ghee)",171314,20.0,180.0,0.0,0.0,0.8,180.0,0.0,0.0,20.0
+kafta sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+kafta sandwich,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,30.0,177.6,5.2,6.5,2.2,177.6,5.2,6.5,15.9
+liver sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+liver sandwich,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+liver sandwich,"Lamb, variety meats and by-products, liver, raw",172531,100.0,139.0,20.4,1.8,1.9,139.0,20.4,1.8,5.0
+znoud el sit,"Cream, fluid, heavy whipping",170859,50.0,170.0,1.4,1.4,11.5,170.0,1.4,1.4,18.1
+znoud el sit,"Pastry, Pastelitos de Guava (guava pastries)",167528,60.0,227.4,3.3,28.7,1.4,227.4,3.3,28.7,11.1
+znoud el sit,"Butter, Clarified butter (ghee)",171314,10.0,90.0,0.0,0.0,0.4,90.0,0.0,0.0,10.0
+maamoul with dates,"Wheat flour, white, all-purpose, enriched, bleached",168894,50.0,182.0,5.2,38.2,0.2,182.0,5.2,38.1,0.5
+maamoul with dates,"Dates, medjool",168191,80.0,221.6,1.4,60.0,0.0,221.6,1.4,60.0,0.1
+maamoul with dates,"Nuts, almonds",170567,20.0,115.8,4.2,4.3,0.0,115.8,4.2,4.3,10.0
+maamoul with dates,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+maamoul with dates,"Butter, Clarified butter (ghee)",171314,25.0,225.0,0.0,0.0,1.0,225.0,0.0,0.0,25.0
+maamoul with walnuts,"Wheat flour, white, all-purpose, unenriched",169761,50.0,182.0,5.2,38.2,0.1,182.0,5.2,38.1,0.5
+maamoul with walnuts,"Nuts, walnuts, english",170187,50.0,327.0,7.6,6.9,32.6,327.0,7.6,6.8,32.6
+maamoul with walnuts,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+maamoul with walnuts,"Butter, Clarified butter (ghee)",171314,25.0,225.0,0.0,0.0,1.0,225.0,0.0,0.0,25.0
+kleicha,"Butter, salted",173410,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+kleicha,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,30.0,18.0,1.0,1.4,0.8,18.0,1.0,1.4,1.0
+kleicha,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+kleicha,"Spices, cardamom",170919,2.0,6.2,0.2,1.4,0.0,6.2,0.2,1.4,0.1
+kleicha,== DISH TOTAL ==,,267,1014.5,,,,1014.4,,,
+musakhan,"Chicken, ground, raw",171116,200.0,286.0,34.8,0.1,4.6,286.0,34.8,0.1,16.2
+musakhan,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+musakhan,"Onions, raw",170000,100.0,40.0,1.1,9.3,0.0,40.0,1.1,9.3,0.1
+musakhan,"Oil, olive, salad or cooking",171413,30.0,265.2,0.0,0.0,4.1,265.2,0.0,0.0,30.0
+mansaf,"Lamb, ground, raw",2727570,200.0,484.0,35.0,-0.5,37.2,484.0,35.0,0.0,37.2
+mansaf,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+mansaf,"Nuts, pine nuts, dried",170591,20.0,134.6,2.7,2.6,6.8,134.6,2.7,2.6,13.7
+mansaf,"Butter, Clarified butter (ghee)",171314,15.0,135.0,0.0,0.0,0.6,135.0,0.0,0.0,15.0
+galayet bandora,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+balaleet,"Pasta, cooked, enriched, without added salt",169737,100.0,158.0,5.8,30.9,0.2,158.0,5.8,30.9,0.9
+balaleet,"Butter, Clarified butter (ghee)",171314,20.0,180.0,0.0,0.0,0.8,180.0,0.0,0.0,20.0
+luqaimat,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,60.0,36.0,2.0,2.8,1.7,36.0,2.0,2.8,1.9
+luqaimat,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+luqaimat,"Oil, olive, salad or cooking",171413,30.0,265.2,0.0,0.0,4.1,265.2,0.0,0.0,30.0
+luqaimat,== DISH TOTAL ==,,273,946.1999999999999,,,,946.1,,,
+khanfaroosh,"Egg, whole, raw, fresh",171287,50.0,71.5,6.3,0.4,0.0,71.5,6.3,0.4,4.8
+khanfaroosh,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,60.0,36.0,2.0,2.8,1.7,36.0,2.0,2.8,1.9
+khanfaroosh,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+khanfaroosh,"Spices, cardamom",170919,5.0,15.6,0.5,3.4,0.0,15.6,0.5,3.4,0.3
+couscous,"Couscous, cooked",169700,150.0,168.0,5.7,34.8,0.0,168.0,5.7,34.8,0.2
+couscous,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+couscous,"Parsley, fresh",170416,20.0,7.2,0.6,1.3,0.0,7.2,0.6,1.3,0.2
+couscous,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt",173799,20.0,32.8,1.8,5.5,0.1,32.8,1.8,5.5,0.5
+couscous,"Nuts, almonds",170567,10.0,57.9,2.1,2.2,0.0,57.9,2.1,2.2,5.0
+tagine,"Oil, olive, salad or cooking",171413,25.0,221.0,0.0,0.0,3.5,221.0,0.0,0.0,25.0
+tagine,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+brik,"Egg, whole, raw, fresh",171287,50.0,71.5,6.3,0.4,0.0,71.5,6.3,0.4,4.8
+brik,"Pastry, Pastelitos de Guava (guava pastries)",167528,50.0,189.5,2.7,23.9,1.2,189.5,2.7,23.9,9.2
+brik,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+brik,"Parsley, fresh",170416,10.0,3.6,0.3,0.6,0.0,3.6,0.3,0.6,0.1
+brik,"Fish, tuna, white, canned in oil, drained solids",175157,50.0,93.0,13.3,0.0,4.0,93.0,13.2,0.0,4.0
+shakshouka,"Egg, whole, cooked, poached",172186,120.0,171.6,15.0,0.9,3.7,171.6,15.0,0.9,11.4
+shakshouka,"Peppers, sweet, green, raw",170427,50.0,10.0,0.4,2.3,0.0,10.0,0.4,2.3,0.1
+shakshouka,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+msemen,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+msemen,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+msemen,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+baghrir,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+baghrir,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+baghrir,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+baghrir,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+baghrir,== DISH TOTAL ==,,175,680.2,,,,680.1,,,
+basbousa,"Semolina, enriched",169715,150.0,540.0,19.0,109.2,0.6,540.0,19.0,109.2,1.6
+basbousa,"Nuts, almonds",170567,20.0,115.8,4.2,4.3,0.0,115.8,4.2,4.3,10.0
+basbousa,"Butter, Clarified butter (ghee)",171314,20.0,180.0,0.0,0.0,0.8,180.0,0.0,0.0,20.0
+makrout,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+makrout,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+makrout,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+saltah,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+aseed,"Butter, without salt",173430,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+aseed,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+white toast and honey,"Bread, white, commercially prepared, toasted",174925,28.0,81.2,2.5,15.3,0.2,81.2,2.5,15.3,1.1
+nutella crepe with banana,"Pancakes, plain, prepared from recipe",175009,100.0,227.0,6.4,28.3,4.5,227.0,6.4,28.3,9.7
+nutella crepe with banana,Chocolate-flavored hazelnut spread,168000,30.0,161.7,1.6,18.7,0.0,161.7,1.6,18.7,8.9
+greek yogurt with blueberries,"Yogurt, Greek, plain, lowfat",170903,150.0,109.5,14.9,5.9,0.1,109.5,14.9,5.9,2.9
+white toast and apricot jam,"Bread, white, commercially prepared, toasted",174925,28.0,81.2,2.5,15.3,0.2,81.2,2.5,15.3,1.1
+white toast and apricot jam,"Apricots, raw",171697,30.0,14.4,0.4,3.3,0.0,14.4,0.4,3.3,0.1
+garlic sauce,"Oil, olive, salad or cooking",171413,50.0,442.0,0.0,0.0,6.9,442.0,0.0,0.0,50.0
+garlic sauce,"Salad dressing, mayonnaise, light",173594,40.0,95.2,0.1,3.7,0.0,95.2,0.1,3.7,8.9
+pesto sauce,"Cheese, parmesan, grated",325036,20.0,84.2,5.9,2.5,4.8,84.2,5.9,2.5,5.6
+pesto sauce,"Nuts, pine nuts, dried",170591,15.0,101.0,2.1,2.0,5.1,101.0,2.1,2.0,10.3
+pesto sauce,"Oil, olive, salad or cooking",171413,30.0,265.2,0.0,0.0,4.1,265.2,0.0,0.0,30.0
+cheese roll,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+cheese roll,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+eggplant dip,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+eggplant dip,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,30.0,177.6,5.2,6.5,2.2,177.6,5.2,6.5,15.9
+kafta mishwiye,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,160.0,396.8,28.0,0.0,10.9,396.8,28.0,0.0,31.0
+kafta mishwiye,"Parsley, fresh",170416,20.0,7.2,0.6,1.3,0.0,7.2,0.6,1.3,0.2
+burghul bi banadoura,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+burghul bi banadoura,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+mjadara hamra,"Lentils, raw",172420,100.0,352.0,24.6,63.4,0.0,352.0,24.6,63.4,1.1
+mjadara hamra,"Rice, white, long-grain, regular, raw, unenriched",169756,50.0,182.5,3.6,40.0,0.1,182.5,3.6,40.0,0.3
+mjadara hamra,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+feseekh,"Oil, olive, salad or cooking",171413,25.0,221.0,0.0,0.0,3.5,221.0,0.0,0.0,25.0
+feseekh,"Fish, cod, Atlantic, dried and salted",174190,100.0,290.0,62.8,0.0,0.5,290.0,62.8,0.0,2.4
+fattet batinjan,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+fattet batinjan,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+fattet batinjan,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,30.0,177.6,5.2,6.5,2.2,177.6,5.2,6.5,15.9
+fattet batinjan,"Nuts, pine nuts, dried",170591,10.0,67.3,1.4,1.3,3.4,67.3,1.4,1.3,6.8
+avocado mutabbal,"Avocados, raw, all commercial varieties",171705,100.0,160.0,2.0,8.5,1.8,160.0,2.0,8.5,14.7
+avocado mutabbal,"Yogurt, plain, whole milk",2259793,50.0,38.7,1.9,2.8,2.2,38.6,1.9,2.8,2.2
+avocado mutabbal,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+avocado mutabbal,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,15.0,88.8,2.6,3.2,1.1,88.8,2.6,3.2,7.9
+avocado mutabbal,== DISH TOTAL ==,,190,385.3,,,,385.2,,,
+shanklish with olive oil,"Cheese, feta",173420,100.0,265.0,14.2,3.9,0.6,265.0,14.2,3.9,21.5
+shanklish with olive oil,"Oil, olive, salad or cooking",171413,15.0,132.6,0.0,0.0,2.1,132.6,0.0,0.0,15.0
+akkawi cheese pan-fried,"Cheese, caraway",173413,100.0,376.0,25.2,3.1,0.8,376.0,25.2,3.1,29.2
+akkawi cheese pan-fried,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+french fries sandwich,"Potatoes, raw, skin",170032,150.0,87.0,3.9,18.6,0.1,87.0,3.9,18.6,0.2
+french fries sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+french fries sandwich,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+french fries sandwich,"Salad dressing, coleslaw",169056,80.0,323.2,0.7,17.9,0.0,323.2,0.7,17.9,27.6
+hindbeh,"Chicory greens, raw",169992,150.0,34.5,2.6,7.1,0.5,34.5,2.5,7.1,0.4
+hindbeh,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+roca salad,"Arugula, raw",169387,100.0,25.0,2.6,3.7,0.7,25.0,2.6,3.6,0.7
+roca salad,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+roca salad,"Cheese, parmesan, grated",325036,10.0,42.1,3.0,1.2,2.4,42.1,3.0,1.2,2.8
+roca salad,"Nuts, pine nuts, raw",2346392,15.0,96.4,2.4,2.8,9.1,96.5,2.4,2.8,9.2
+roca salad,"Pomegranates, raw",169134,20.0,16.6,0.3,3.7,0.0,16.6,0.3,3.7,0.2
+roca salad,== DISH TOTAL ==,,250,292.2,,,,292.3,,,
+tepsi baytinijan,"Eggplant, cooked, boiled, drained, without salt",169229,150.0,52.5,1.2,13.1,0.1,52.5,1.2,13.1,0.3
+tepsi baytinijan,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+tepsi baytinijan,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+tepsi baytinijan,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+bint al sahn,"Butter, salted",173410,50.0,358.5,0.5,0.1,40.6,358.5,0.4,0.0,40.5
+bint al sahn,"Egg, whole, raw, fresh",171287,50.0,71.5,6.3,0.4,0.0,71.5,6.3,0.4,4.8
+bint al sahn,Honey,169640,50.0,152.0,0.2,41.2,0.0,152.0,0.1,41.2,0.0
+bint al sahn,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+bint al sahn,== DISH TOTAL ==,,355,1323.3,,,,1323.2,,,
+gursan,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+gursan,"Carrots, cooked, boiled, drained, without salt",170394,30.0,10.5,0.2,2.5,0.0,10.5,0.2,2.5,0.1
+gursan,"Peppers, sweet, green, raw",170427,30.0,6.0,0.3,1.4,0.0,6.0,0.3,1.4,0.1
+kleeja,"Butter, Clarified butter (ghee)",171314,20.0,180.0,0.0,0.0,0.8,180.0,0.0,0.0,20.0
+kleeja,"Egg, whole, raw, fresh",171287,50.0,71.5,6.3,0.4,0.0,71.5,6.3,0.4,4.8
+kleeja,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+kleeja,== DISH TOTAL ==,,225,845.5,,,,845.4,,,
+murtabak,"Egg, whole, cooked, omelet",172185,50.0,77.0,5.3,0.3,1.4,77.0,5.3,0.3,5.8
+murtabak,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+murtabak,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+chickpeas with olives and cucumber,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",173757,100.0,164.0,8.9,27.4,0.3,164.0,8.9,27.4,2.6
+chickpeas with olives and cucumber,"Olives, ripe, canned (small-extra large)",169094,50.0,58.0,0.4,3.0,0.3,58.0,0.4,3.0,5.5
+rice with chicken and salad,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+rice with chicken and salad,"Chicken, ground, raw",171116,150.0,214.5,26.1,0.1,3.5,214.5,26.1,0.1,12.1
+rice with chicken and salad,"Lettuce, cos or romaine, raw",746769,50.0,8.5,0.6,1.5,0.1,8.5,0.6,1.6,0.1
+rice with chicken and salad,"Oil, olive, salad or cooking",171413,30.0,265.2,0.0,0.0,4.2,265.2,0.0,0.0,30.0
+hanith,"Lamb, ground, raw",2727570,200.0,484.0,35.0,-0.5,37.2,484.0,35.0,0.0,37.2
+hanith,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+hanith,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+guss,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+guss,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,30.0,177.6,5.2,6.5,2.2,177.6,5.2,6.5,15.9
+guss,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+biryani,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+biryani,"Chicken, ground, raw",171116,100.0,143.0,17.4,0.0,2.3,143.0,17.4,0.0,8.1
+biryani,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+biryani,"Yogurt, plain, whole milk",2259793,50.0,38.7,1.9,2.8,2.2,38.6,1.9,2.8,2.2
+biryani,== DISH TOTAL ==,,375,492.4,,,,492.3,,,
+lahm bil-basal,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,150.0,372.0,26.3,0.0,10.3,372.0,26.2,0.0,29.1
+lahm bil-basal,"Onions, raw",170000,100.0,40.0,1.1,9.3,0.0,40.0,1.1,9.3,0.1
+lahm bil-basal,"Oil, olive, salad or cooking",171413,15.0,132.6,0.0,0.0,2.1,132.6,0.0,0.0,15.0
+stuffed zucchini,"Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",171796,150.0,322.5,27.9,0.0,1.3,322.5,27.9,0.0,22.5
+stuffed zucchini,"Rice, white, long-grain, regular, raw, unenriched",169756,100.0,365.0,7.1,80.0,0.2,365.0,7.1,80.0,0.7
+stuffed zucchini,"Tomato products, canned, puree, without salt added",170460,100.0,38.0,1.7,9.0,0.2,38.0,1.6,9.0,0.2
+stuffed zucchini,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+stuffed zucchini,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+vegetarian stuffed zucchini,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,100.0,130.0,2.7,28.2,0.1,130.0,2.7,28.2,0.3
+vegetarian stuffed zucchini,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+vegetarian stuffed zucchini,"Parsley, fresh",170416,10.0,3.6,0.3,0.6,0.0,3.6,0.3,0.6,0.1
+fesenjan,"Chicken, broilers or fryers, meat only, cooked, roasted",171054,150.0,285.0,43.3,0.0,3.1,285.0,43.3,0.0,11.1
+fesenjan,"Nuts, walnuts, english",170187,50.0,327.0,7.6,6.9,32.6,327.0,7.6,6.8,32.6
+fesenjan,"Pomegranate juice, bottled",167787,100.0,54.0,0.2,13.1,0.0,54.0,0.1,13.1,0.3
+fesenjan,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+rashi bil-burghul,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+kahi,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,30.0,18.0,1.0,1.4,0.8,18.0,1.0,1.4,1.0
+kahi,"Butter, Clarified butter (ghee)",171314,30.0,270.0,0.0,0.0,1.2,270.0,0.0,0.0,30.0
+zubaidi,"Fish, butterfish, raw",171951,200.0,292.0,34.6,0.0,1.2,292.0,34.6,0.0,16.0
+zubaidi,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+zubaidi,"Lemons, raw, without peel",167746,30.0,8.7,0.3,2.8,0.0,8.7,0.3,2.8,0.1
+zubaidi,"Rice, white, long grain, unenriched, raw",2512381,150.0,555.0,10.6,120.5,1.5,555.0,10.6,120.4,1.5
+amba,"Mangos, raw",169910,100.0,60.0,0.8,15.0,0.1,60.0,0.8,15.0,0.4
+amba,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+waffle with nutella and banana,"Waffles, plain, prepared from recipe",175039,70.0,203.7,5.5,23.0,4.7,203.7,5.5,23.0,9.9
+waffle with nutella and banana,Chocolate-flavored hazelnut spread,168000,50.0,269.5,2.7,31.2,0.0,269.5,2.7,31.2,14.8
+zaatar croissant,"Wheat flour, white, all-purpose, enriched, bleached",168894,60.0,218.4,6.2,45.8,0.2,218.4,6.2,45.8,0.6
+zaatar croissant,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+zaatar croissant,"Spices, thyme, dried",170938,5.0,13.8,0.5,3.2,0.0,13.8,0.5,3.2,0.4
+zaatar croissant,"Oil, olive, salad or cooking",171413,5.0,44.2,0.0,0.0,0.7,44.2,0.0,0.0,5.0
+zaatar croissant,"Seeds, sesame seeds, whole, dried",170150,3.0,17.2,0.5,0.7,0.7,17.2,0.5,0.7,1.5
+zaatar croissant,== DISH TOTAL ==,,98,446.3,,,,446.2,,,
+"croissant, plain",Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+"croissant, plain",== DISH TOTAL ==,,135,499.8,,,,499.7,,,
+cheese croissant,"Croissants, butter",174987,60.0,243.6,4.9,27.5,7.0,243.6,4.9,27.5,12.6
+cheese croissant,"Cheese, cheddar",328637,30.0,122.4,7.0,0.7,8.7,122.4,7.0,0.7,10.2
+butter and zaatar croissant,"Spices, thyme, dried",170938,5.0,13.8,0.5,3.2,0.0,13.8,0.5,3.2,0.4
+chocolate frosted donut,"Wheat flour, white, all-purpose, enriched, bleached",168894,50.0,182.0,5.2,38.2,0.2,182.0,5.2,38.1,0.5
+chocolate frosted donut,"Cocoa, dry powder, unsweetened",169593,10.0,22.8,2.0,5.8,0.0,22.8,2.0,5.8,1.4
+chocolate frosted donut,"Egg, whole, raw, fresh",171287,30.0,42.9,3.8,0.2,0.0,42.9,3.8,0.2,2.9
+chocolate frosted donut,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+chocolate frosted donut,"Oil, olive, salad or cooking",171413,15.0,132.6,0.0,0.0,2.1,132.6,0.0,0.0,15.0
+chocolate frosted donut,== DISH TOTAL ==,,150,478.6,,,,478.5,,,
+dunkin donuts bismarck,"Doughnuts, yeast-leavened, with jelly filling",172759,85.0,289.0,5.0,33.2,4.1,289.0,5.0,33.1,15.9
+boston kreme donut,"Doughnuts, yeast-leavened, with creme filling",172757,85.0,306.8,5.4,25.5,2.6,306.8,5.4,25.5,20.8
+snickers ice cream bar,"Ice creams, vanilla",167575,60.0,124.2,2.1,14.2,4.1,124.2,2.1,14.2,6.6
+snickers ice cream bar,Chocolate-flavored hazelnut spread,168000,40.0,215.6,2.2,25.0,0.0,215.6,2.2,25.0,11.9
+oreo ice cream bar,"Ice creams, vanilla",167575,60.0,124.2,2.1,14.2,4.1,124.2,2.1,14.2,6.6
+oreo ice cream bar,"Cookies, chocolate sandwich, with creme filling, regular",172718,40.0,185.6,2.1,28.4,0.0,185.6,2.1,28.4,7.6
+oreo ice cream bar,"Chocolate, dark, 70-85% cacao solids",170273,20.0,119.6,1.6,9.2,0.0,119.6,1.6,9.2,8.5
+sfouf,"Oil, olive, salad or cooking",171413,50.0,442.0,0.0,0.0,6.9,442.0,0.0,0.0,50.0
+sfouf,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,120.0,72.0,3.9,5.6,3.3,72.0,3.9,5.6,3.8
+sfouf,"Nuts, pine nuts, dried",170591,20.0,134.6,2.7,2.6,6.8,134.6,2.7,2.6,13.7
+sfouf,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+mafroukeh,"Semolina, enriched",169715,100.0,360.0,12.7,72.8,0.4,360.0,12.7,72.8,1.1
+mafroukeh,"Butter, without salt",173430,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+aish al saraya,"Bread, white, commercially prepared, toasted",174925,80.0,232.0,7.2,43.6,0.6,232.0,7.2,43.6,3.2
+aish al saraya,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,200.0,120.0,6.5,9.3,5.5,120.0,6.5,9.3,6.4
+aish al saraya,"Cream, fluid, heavy whipping",170859,50.0,170.0,1.4,1.4,11.5,170.0,1.4,1.4,18.1
+ranch sauce,"Mayonnaise, made with tofu",167695,60.0,193.2,3.6,1.8,0.1,193.2,3.6,1.8,19.1
+ranch sauce,"Sour cream, light",173443,30.0,40.8,1.1,2.1,2.0,40.8,1.1,2.1,3.2
+bbq sauce,"Tomato products, canned, sauce",170054,60.0,14.4,0.7,3.2,0.0,14.4,0.7,3.2,0.2
+bbq sauce,"Oil, olive, salad or cooking",171413,5.0,44.2,0.0,0.0,0.7,44.2,0.0,0.0,5.0
+saj bread,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+pita bread,"Bread, pita, white, enriched",174915,60.0,165.0,5.5,33.4,0.1,165.0,5.5,33.4,0.7
+mozzarella sticks,"Cheese, mozzarella, part skim milk",170847,120.0,304.8,29.2,3.3,0.6,304.8,29.2,3.3,19.1
+mozzarella sticks,"Bread, crumbs, dry, grated, plain",174928,40.0,158.0,5.4,28.8,0.5,158.0,5.4,28.8,2.1
+mozzarella sticks,"Egg, whole, raw, fresh",171287,50.0,71.5,6.3,0.4,0.0,71.5,6.3,0.4,4.8
+mozzarella sticks,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+garlic bread,"Bread, white, commercially prepared, toasted",174925,60.0,174.0,5.4,32.7,0.5,174.0,5.4,32.7,2.4
+garlic bread,"Cheese, parmesan, grated",325036,22.0,92.7,6.6,2.5,5.0,92.6,6.5,2.7,6.2
+garlic bread,== DISH TOTAL ==,,97,345.6,,,,345.5,,,
+fried cheese sambousek,"Cheese, mozzarella, low moisture, part-skim",329370,50.0,149.0,11.9,2.2,8.9,149.0,11.8,2.2,10.2
+fried cheese sambousek,"Doughnuts, french crullers, glazed",172756,60.0,247.2,1.9,35.7,2.8,247.2,1.9,35.7,11.0
+fried cheese sambousek,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+fried meat sambousek,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+fried meat sambousek,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+balila,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",173757,150.0,246.0,13.3,41.1,0.4,246.0,13.3,41.1,3.9
+balila,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+kebbeh labanieh,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+kebbeh labanieh,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+fatteh djaj,"Chicken, ground, raw",171116,150.0,214.5,26.1,0.1,3.5,214.5,26.1,0.1,12.1
+fatteh djaj,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+fatteh djaj,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,30.0,177.6,5.2,6.5,2.2,177.6,5.2,6.5,15.9
+fatteh djaj,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+fatteh djaj,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",173757,50.0,82.0,4.4,13.7,0.1,82.0,4.4,13.7,1.3
+fatteh djaj,"Nuts, pine nuts, dried",170591,10.0,67.3,1.4,1.3,3.4,67.3,1.4,1.3,6.8
+mutabbal,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,30.0,177.6,5.2,6.5,2.2,177.6,5.2,6.5,15.9
+mutabbal,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+sfeeha baalbak,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,160.0,396.8,28.0,0.0,10.9,396.8,28.0,0.0,31.0
+sfeeha baalbak,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+sfeeha baalbak,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+sfeeha,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,160.0,396.8,28.0,0.0,10.9,396.8,28.0,0.0,31.0
+sfeeha,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+sfeeha,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+zaatar manoushe,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+zaatar manoushe,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+zaatar manoushe,"Spices, thyme, dried",170938,40.0,110.4,3.6,25.6,0.0,110.4,3.6,25.6,3.0
+cheese manoushe,"Bread, pita, white, enriched",174915,100.0,275.0,9.1,55.7,0.2,275.0,9.1,55.7,1.2
+cheese manoushe,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+shuwa,"Lamb, ground, raw",2727570,200.0,484.0,35.0,-0.5,37.2,484.0,35.0,0.0,37.2
+shuwa,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+shawarma pizza,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+shawarma pizza,"Cheese, mozzarella, part skim milk",170847,50.0,127.0,12.2,1.4,0.2,127.0,12.2,1.4,8.0
+shawarma pizza,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+shawarma pizza,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+falafel burger,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+falafel burger,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,20.0,118.4,3.5,4.3,1.5,118.4,3.5,4.3,10.6
+jallab,"Nuts, pine nuts, dried",170591,10.0,67.3,1.4,1.3,3.4,67.3,1.4,1.3,6.8
+jallab,"Grape juice, canned or bottled, unsweetened, without added ascorbic acid",173042,200.0,120.0,0.7,29.6,0.0,120.0,0.7,29.6,0.3
+tamarind drink,"Tamarinds, raw",167763,50.0,119.5,1.4,31.3,0.0,119.5,1.4,31.2,0.3
+sahlab,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,240.0,144.0,7.8,11.1,6.6,144.0,7.8,11.1,7.7
+sahlab,"Nuts, almonds",170567,10.0,57.9,2.1,2.2,0.0,57.9,2.1,2.2,5.0
+awarma manoushe,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+awarma manoushe,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+awarma manoushe,"Beef, ground, 80% lean meat / 20% fat, crumbles, cooked, pan-browned",171799,150.0,408.0,40.5,0.0,9.8,408.0,40.5,0.0,26.1
+kaak bi halib,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,240.0,144.0,7.8,11.1,6.6,144.0,7.8,11.1,7.7
+kaak bi halib,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+kaak bi halib,== DISH TOTAL ==,,405,849.9,,,,849.8,,,
+lentil soup with lemon,"Lentils, raw",172420,100.0,352.0,24.6,63.4,0.0,352.0,24.6,63.4,1.1
+lentil soup with lemon,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+lentil soup with lemon,"Lemons, raw, without peel",167746,20.0,5.8,0.2,1.9,0.0,5.8,0.2,1.9,0.1
+lentil soup with lemon,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+freekeh soup,"Chicken, ground, raw",171116,100.0,143.0,17.4,0.0,2.3,143.0,17.4,0.0,8.1
+freekeh soup,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+freekeh soup,"Wheat, durum",169721,100.0,339.0,13.7,71.1,1.0,339.0,13.7,71.1,2.5
+rice pudding,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,240.0,144.0,7.8,11.1,6.6,144.0,7.8,11.1,7.7
+rice pudding,"Rice, white, medium-grain, cooked, unenriched",168930,150.0,195.0,3.6,42.9,0.1,195.0,3.6,42.9,0.3
+maqluba,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+maqluba,"Chicken, ground, raw",171116,100.0,143.0,17.4,0.0,2.3,143.0,17.4,0.0,8.1
+maqluba,"Eggplant, cooked, boiled, drained, without salt",169229,80.0,28.0,0.7,7.0,0.1,28.0,0.7,7.0,0.2
+maqluba,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+ma'amoul,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+ma'amoul,"Butter, salted",173410,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+muhammara,"Bread, pita, white, enriched",174915,50.0,137.5,4.6,27.9,0.1,137.5,4.5,27.9,0.6
+muhammara,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+zucchini soup,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+zucchini soup,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+zucchini soup,"Cheese, parmesan, hard",170848,30.0,117.6,10.7,1.0,0.2,117.6,10.7,1.0,7.5
+okra stew with olive oil,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+okra stew with olive oil,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+okra stew with meat,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+okra stew with meat,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+green bean stew,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,100.0,248.0,17.5,0.0,6.8,248.0,17.5,0.0,19.4
+green bean stew,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+green bean stew,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+molokhia with chicken,"Chicken, broilers or fryers, meat and skin, cooked, stewed",171051,200.0,438.0,49.4,0.0,5.5,438.0,49.4,0.0,25.2
+molokhia with chicken,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,100.0,130.0,2.7,28.2,0.1,130.0,2.7,28.2,0.3
+molokhia with chicken,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+molokhia with chicken,"Garlic, raw",1104647,20.0,28.8,1.2,5.6,0.0,28.6,1.3,5.6,0.1
+molokhia with chicken,"Butter, Clarified butter (ghee)",171314,15.0,135.0,0.0,0.0,0.6,135.0,0.0,0.0,15.0
+molokhia with chicken,"Spinach, raw",168462,200.0,46.0,5.7,7.3,0.1,46.0,5.7,7.3,0.8
+molokhia with chicken,== DISH TOTAL ==,,550,867.4,,,,867.2,,,
+pea stew with rice,"Peas, green, raw",170419,100.0,81.0,5.4,14.4,0.0,81.0,5.4,14.4,0.4
+pea stew with rice,"Rice, white, medium-grain, cooked, unenriched",168930,200.0,260.0,4.8,57.2,0.1,260.0,4.8,57.2,0.4
+pea stew with rice,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+pea stew with rice,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+pea stew with rice,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+spinach stew,"Spinach, raw",168462,100.0,23.0,2.9,3.6,0.1,23.0,2.9,3.6,0.4
+spinach stew,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,150.0,372.0,26.3,0.0,10.3,372.0,26.2,0.0,29.1
+spinach stew,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+spinach stew,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+shish barak,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,100.0,248.0,17.5,0.0,6.8,248.0,17.5,0.0,19.4
+shish barak,"Yogurt, plain, whole milk",2259793,150.0,116.0,5.7,8.4,6.7,115.9,5.7,8.4,6.7
+shish barak,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+shish barak,"Butter, Clarified butter (ghee)",171314,10.0,90.0,0.0,0.0,0.4,90.0,0.0,0.0,10.0
+shish barak,== DISH TOTAL ==,,405,983,,,,982.9,,,
+daoud basha,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,200.0,496.0,35.0,0.0,13.7,496.0,35.0,0.0,38.8
+daoud basha,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+daoud basha,"Tomato products, canned, puree, without salt added",170460,100.0,38.0,1.7,9.0,0.2,38.0,1.6,9.0,0.2
+daoud basha,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+daoud basha,"Parsley, fresh",170416,10.0,3.6,0.3,0.6,0.0,3.6,0.3,0.6,0.1
+fried kibbeh,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,180.0,446.4,31.5,0.0,12.3,446.4,31.5,0.0,34.9
+fried kibbeh,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+fried kibbeh,"Oil, olive, salad or cooking",171413,30.0,265.2,0.0,0.0,4.1,265.2,0.0,0.0,30.0
+samke harra,"Fish, salmon, Atlantic, wild, cooked, dry heat",171998,150.0,273.0,38.1,0.0,4.9,273.0,38.1,0.0,12.2
+samke harra,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+samke harra,"Lemon juice, raw",167747,30.0,6.6,0.2,2.0,0.0,6.6,0.1,2.1,0.1
+samke harra,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,20.0,118.4,3.5,4.3,1.5,118.4,3.5,4.3,10.6
+riz bi dfeen,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+riz bi dfeen,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,100.0,248.0,17.5,0.0,6.8,248.0,17.5,0.0,19.4
+riz bi dfeen,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+riz bi dfeen,"Oil, olive, salad or cooking",171413,20.0,176.9,0.0,0.0,2.9,176.8,0.0,0.0,20.0
+riz bi dfeen,== DISH TOTAL ==,,363,823.4,,,,823.3,,,
+freekeh with chicken,"Chicken, ground, raw",171116,150.0,214.5,26.1,0.1,3.5,214.5,26.1,0.1,12.1
+freekeh with chicken,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+freekeh with chicken,"Wheat, durum",169721,200.0,678.0,27.4,142.2,2.0,678.0,27.4,142.2,4.9
+osmalliye,"Pasta, cooked, enriched, with added salt",169751,100.0,157.0,5.8,30.6,0.3,157.0,5.8,30.6,0.9
+osmalliye,"Cheese, cream",173418,50.0,175.0,3.1,2.8,0.1,175.0,3.1,2.8,17.2
+osmalliye,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,100.0,60.0,3.3,4.6,2.8,60.0,3.3,4.6,3.2
+osmalliye,"Butter, Clarified butter (ghee)",171314,20.0,180.0,0.0,0.0,0.8,180.0,0.0,0.0,20.0
+mhalabiye,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,200.0,120.0,6.5,9.3,5.5,120.0,6.5,9.3,6.4
+mhalabiye,"Nuts, almonds",170567,30.0,173.7,6.4,6.5,0.0,173.7,6.4,6.5,15.0
+barazek,"Butter, salted",173410,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+barazek,"Seeds, sesame seeds, whole, dried",170150,30.0,171.9,5.3,7.0,6.5,171.9,5.3,7.0,14.9
+kaak bi ajweh,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+kaak bi ajweh,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+kaak bi ajweh,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,50.0,30.0,1.6,2.3,1.4,30.0,1.6,2.3,1.6
+kaak bi ajweh,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+kaak bi ajweh,== DISH TOTAL ==,,275,963.3,,,,963.2,,,
+maamoul with pistachios,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+maamoul with pistachios,"Nuts, pistachio nuts, raw",2515379,50.0,280.5,10.3,13.9,22.5,280.5,10.2,13.8,22.5
+maamoul with pistachios,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+maamoul with pistachios,"Butter, Clarified butter (ghee)",171314,25.0,225.0,0.0,0.0,1.0,225.0,0.0,0.0,25.0
+karabij,"Butter, without salt",173430,25.0,179.3,0.2,0.0,20.3,179.2,0.2,0.0,20.3
+karabij,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+karabij,== DISH TOTAL ==,,235,1009.1,,,,1009.0,,,
+atayef asafeeri,"Flour, wheat, all-purpose, unenriched, unbleached",790018,50.0,181.0,6.0,37.3,0.9,181.0,6.0,37.3,0.8
+atayef asafeeri,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,100.0,60.0,3.3,4.6,2.8,60.0,3.3,4.6,3.2
+atayef asafeeri,"Cheese, ricotta, whole milk",746766,60.0,94.2,4.7,4.1,6.2,94.2,4.7,4.1,6.6
+ayran,"Watermelon, raw",167765,60.0,18.0,0.4,4.5,0.0,18.0,0.4,4.5,0.1
+white coffee,"Cream, fluid, light (coffee cream or table cream)",170857,20.0,39.0,0.6,0.7,0.0,39.0,0.6,0.7,3.8
+white coffee,"Beverages, coffee, instant, regular, powder",171893,10.0,35.3,1.2,7.5,0.0,35.3,1.2,7.5,0.1
+carob drink,Carob flour,173755,20.0,44.4,0.9,17.8,0.0,44.4,0.9,17.8,0.1
+kibbeh zghartawiye,"Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",171796,200.0,430.0,37.2,0.0,1.7,430.0,37.2,0.0,30.0
+kibbeh zghartawiye,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+kibbeh zghartawiye,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+zaatar crusted chicken,"Chicken, ground, raw",171116,150.0,214.5,26.1,0.1,3.5,214.5,26.1,0.1,12.1
+zaatar crusted chicken,"Spices, thyme, dried",170938,5.0,13.8,0.5,3.2,0.0,13.8,0.5,3.2,0.4
+zaatar crusted chicken,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+zaatar crusted chicken,"Seeds, sesame seeds, whole, dried",170150,5.0,28.7,0.9,1.2,1.1,28.7,0.9,1.2,2.5
+monk's kibbeh,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+potato kibbeh,"Potatoes, boiled, cooked without skin, flesh, without salt",170440,200.0,172.0,3.4,40.0,0.0,172.0,3.4,40.0,0.2
+potato kibbeh,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+baked meat kibbeh,"Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",171796,200.0,430.0,37.2,0.0,1.7,430.0,37.2,0.0,30.0
+baked meat kibbeh,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+baked meat kibbeh,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+sumac kibbeh,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,150.0,372.0,26.3,0.0,10.3,372.0,26.2,0.0,29.1
+sumac kibbeh,"Bulgur, dry",170688,100.0,342.0,12.3,75.9,0.2,342.0,12.3,75.9,1.3
+sumac kibbeh,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+sumac kibbeh,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+turnip kibbeh,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,150.0,372.0,26.3,0.0,10.3,372.0,26.2,0.0,29.1
+turnip kibbeh,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+turnip kibbeh,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+cherry kibbeh,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,150.0,372.0,26.3,0.0,10.3,372.0,26.2,0.0,29.1
+cherry kibbeh,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+chard kibbeh,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,150.0,372.0,26.3,0.0,10.3,372.0,26.2,0.0,29.1
+chard kibbeh,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+chard kibbeh,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+carrot kibbeh,"Carrots, raw",170393,100.0,41.0,0.9,9.6,0.0,41.0,0.9,9.6,0.2
+carrot kibbeh,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+fish kibbeh,"Fish, tilapia, raw",175176,150.0,144.0,30.2,0.0,0.5,144.0,30.2,0.0,2.5
+fish kibbeh,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+fish kibbeh,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+mjadara safra,"Lentils, raw",172420,100.0,352.0,24.6,63.4,0.0,352.0,24.6,63.4,1.1
+mjadara safra,"Rice, white, long-grain, regular, raw, unenriched",169756,80.0,292.0,5.7,64.0,0.1,292.0,5.7,64.0,0.5
+mjadara safra,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+mjadara safra,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+riz bi khalta,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+riz bi khalta,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+riz bi khalta,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+rice with almonds,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+rice with almonds,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+rice with green fava beans,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+rice with green fava beans,"Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",173753,100.0,110.0,7.6,19.6,0.1,110.0,7.6,19.6,0.4
+rice with green fava beans,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+rice with chicken and almonds,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+rice with chicken and almonds,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",171477,100.0,165.0,31.0,0.0,1.0,165.0,31.0,0.0,3.6
+rice with chicken and almonds,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+rice with tomato,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+rice with tomato,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+rice with tomato,"Tomato, paste, canned, without salt added",2685580,10.0,8.9,0.4,2.0,0.1,8.8,0.4,2.0,0.1
+rice with tomato,== DISH TOTAL ==,,300,322.3,,,,322.2,,,
+rice with yogurt,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+rice with yogurt,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+shish taouk sandwich,"Chicken, ground, raw",171116,150.0,214.5,26.1,0.1,3.5,214.5,26.1,0.1,12.1
+shish taouk sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+shish taouk sandwich,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+brain sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+brain sandwich,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+sujuk sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+sujuk sandwich,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+sujuk sandwich,"Pickles, cucumber, sour",169379,80.0,8.8,0.3,1.8,0.0,8.8,0.3,1.8,0.2
+raheb sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+raheb sandwich,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+awarma sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+awarma sandwich,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+jajik sandwich,"Chicken, ground, raw",171116,100.0,143.0,17.4,0.0,2.3,143.0,17.4,0.0,8.1
+jajik sandwich,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+jajik sandwich,"Yogurt, plain, whole milk",2259793,50.0,38.7,1.9,2.8,2.2,38.6,1.9,2.8,2.2
+jajik sandwich,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+jajik sandwich,== DISH TOTAL ==,,275,500.3,,,,500.2,,,
+znoud el sit with pistachio,Phyllo dough,172791,100.0,299.0,7.1,52.6,0.9,299.0,7.1,52.6,6.0
+znoud el sit with pistachio,"Nuts, pistachio nuts, raw",2515379,50.0,280.5,10.3,13.9,22.5,280.5,10.2,13.8,22.5
+znoud el sit with pistachio,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,100.0,60.0,3.3,4.6,2.8,60.0,3.3,4.6,3.2
+znoud el sit with pistachio,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+atayef with ashta,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,150.0,90.0,4.9,6.9,4.2,90.0,4.9,6.9,4.8
+atayef with ashta,"Cream, fluid, heavy whipping",170859,100.0,340.0,2.8,2.8,23.0,340.0,2.8,2.8,36.1
+atayef with ashta,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+atayef with walnuts,"Pancakes, plain, prepared from recipe",175009,100.0,227.0,6.4,28.3,4.5,227.0,6.4,28.3,9.7
+atayef with walnuts,"Nuts, walnuts, english",170187,50.0,327.0,7.6,6.9,32.6,327.0,7.6,6.8,32.6
+atayef with walnuts,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+osmalliye bil joz,Phyllo dough,172791,100.0,299.0,7.1,52.6,0.9,299.0,7.1,52.6,6.0
+osmalliye bil joz,"Butter, without salt",173430,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+mhalabiyeh with pistachios,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,240.0,144.0,7.8,11.1,6.6,144.0,7.8,11.1,7.7
+mhalabiye bil shair,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,200.0,120.0,6.5,9.3,5.5,120.0,6.5,9.3,6.4
+mhalabiye bil shair,"Barley, pearled, cooked",170285,100.0,123.0,2.3,28.2,0.2,123.0,2.3,28.2,0.4
+mhalabiye bil rumm,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,200.0,120.0,6.5,9.3,5.5,120.0,6.5,9.3,6.4
+mhalabiye bil rumm,"Pomegranate juice, bottled",167787,100.0,54.0,0.2,13.1,0.0,54.0,0.1,13.1,0.3
+osmalliye bil ashta,"Butter, salted",173410,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+osmalliye bil ashta,"Cream, fluid, heavy whipping",170859,100.0,340.0,2.8,2.8,23.0,340.0,2.8,2.8,36.1
+chicken curry,"Chicken, ground, raw",171116,150.0,214.5,26.1,0.1,3.5,214.5,26.1,0.1,12.1
+chicken curry,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+chicken curry,"Onions, raw",170000,50.0,20.0,0.6,4.7,0.0,20.0,0.6,4.7,0.1
+chicken curry,"Nuts, coconut milk, canned (liquid expressed from grated meat and water)",170173,100.0,197.0,2.0,2.8,18.9,197.0,2.0,2.8,21.3
+zarb,"Lamb, ground, raw",2727570,150.0,363.0,26.3,-0.4,27.9,363.0,26.2,0.0,27.9
+qidreh,"Lamb, ground, raw",2727570,150.0,363.0,26.3,-0.4,27.9,363.0,26.2,0.0,27.9
+qidreh,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+qidreh,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",173757,50.0,82.0,4.4,13.7,0.1,82.0,4.4,13.7,1.3
+qidreh,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+kibbeh bil laban,"Beef, ground, 80% lean meat / 20% fat, raw",2514744,100.0,248.0,17.5,0.0,6.8,248.0,17.5,0.0,19.4
+kibbeh bil laban,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+yalanji,"Grape leaves, raw",168575,50.0,46.5,2.8,8.7,0.5,46.5,2.8,8.7,1.1
+yalanji,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,100.0,130.0,2.7,28.2,0.1,130.0,2.7,28.2,0.3
+yalanji,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+yalanji,"Parsley, fresh",170416,15.0,5.4,0.4,0.9,0.0,5.4,0.4,0.9,0.1
+yalanji,"Spearmint, fresh",173475,15.0,6.6,0.5,1.3,0.0,6.6,0.5,1.3,0.1
+stuffed pigeon,"Pigeonpeas, immature seeds, raw",170025,150.0,204.0,10.8,35.8,1.3,204.0,10.8,35.8,2.5
+stuffed pigeon,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,100.0,130.0,2.7,28.2,0.1,130.0,2.7,28.2,0.3
+stuffed pigeon,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+mulukhiyah,"Jute, potherb, raw",168419,100.0,34.0,4.7,5.8,0.0,34.0,4.7,5.8,0.2
+mulukhiyah,"Chicken, broilers or fryers, meat only, cooked, stewed",171451,150.0,265.5,41.0,0.0,2.3,265.5,41.0,0.0,10.1
+mulukhiyah,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,100.0,130.0,2.7,28.2,0.1,130.0,2.7,28.2,0.3
+mulukhiyah,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+shuwaa,"Lamb, ground, raw",2727570,200.0,484.0,35.0,-0.5,37.2,484.0,35.0,0.0,37.2
+shuwaa,"Rice, white, long-grain, regular, cooked, enriched, with salt",169753,150.0,195.0,4.0,42.3,0.1,195.0,4.0,42.3,0.4
+shuwaa,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+zaatar sticks,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+zaatar sticks,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+zaatar sticks,"Spices, thyme, dried",170938,10.0,27.6,0.9,6.4,0.0,27.6,0.9,6.4,0.7
+zaatar sticks,"Seeds, sesame seeds, whole, dried",170150,5.0,28.7,0.9,1.2,1.1,28.7,0.9,1.2,2.5
+zaatar sticks,== DISH TOTAL ==,,130,520,,,,519.9,,,
+kaak bil sumsum,"Flour, wheat, all-purpose, enriched, bleached",789890,150.0,549.0,16.4,116.0,2.2,549.0,16.4,115.9,2.2
+kaak bil sumsum,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+kaak bil sumsum,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+kaak bil sumsum,"Seeds, sesame seeds, whole, dried",170150,30.0,171.9,5.3,7.0,6.5,171.9,5.3,7.0,14.9
+kaak bil sumsum,== DISH TOTAL ==,,225,934.0999999999999,,,,934.0,,,
+kaak bil mahalabia,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+kaak bil mahalabia,Yeast extract spread,167717,5.0,9.3,1.2,1.0,0.0,9.2,1.2,1.0,0.0
+kaak bil mahalabia,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,100.0,60.0,3.3,4.6,2.8,60.0,3.3,4.6,3.2
+kaak bil mahalabia,== DISH TOTAL ==,,255,727.5999999999999,,,,727.5,,,
+ghraybeh with almond,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+ghraybeh with almond,"Nuts, almonds",170567,20.0,115.8,4.2,4.3,0.0,115.8,4.2,4.3,10.0
+shortbread cookies,"Butter, salted",173410,100.0,717.0,0.9,0.1,81.1,717.0,0.8,0.1,81.1
+shortbread cookies,"Flour, wheat, all-purpose, enriched, bleached",789890,150.0,549.0,16.4,116.0,2.2,549.0,16.4,115.9,2.2
+shortbread cookies,"Nuts, almonds",170567,30.0,173.7,6.4,6.5,0.0,173.7,6.4,6.5,15.0
+barazek with pistachios,"Butter, without salt",173430,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+barazek with pistachios,"Seeds, sesame seeds, whole, dried",170150,20.0,114.6,3.5,4.7,4.4,114.6,3.5,4.7,9.9
+barazek with walnuts,"Butter, salted",173410,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+barazek with walnuts,"Seeds, sesame seeds, whole, dried",170150,20.0,114.6,3.5,4.7,4.4,114.6,3.5,4.7,9.9
+maamoul with almonds,"Nuts, almonds",170567,50.0,289.5,10.6,10.8,0.0,289.5,10.6,10.8,24.9
+maamoul with almonds,"Wheat flour, white, all-purpose, enriched, bleached",168894,100.0,364.0,10.3,76.3,0.4,364.0,10.3,76.3,1.0
+maamoul with almonds,"Butter, salted",173410,50.0,358.5,0.4,0.0,40.6,358.5,0.4,0.0,40.5
+maamoul with almonds,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+atayef with pistachios,"Pancakes, plain, prepared from recipe",175009,100.0,227.0,6.4,28.3,4.5,227.0,6.4,28.3,9.7
+atayef with pistachios,"Nuts, pistachio nuts, raw",2515379,50.0,280.5,10.3,13.9,22.5,280.5,10.2,13.8,22.5
+atayef with pistachios,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+lebanese nights with pistachios,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,200.0,120.0,6.5,9.3,5.5,120.0,6.5,9.3,6.4
+lebanese nights with pistachios,"Semolina, enriched",169715,50.0,180.0,6.4,36.4,0.2,180.0,6.3,36.4,0.5
+lebanese burger,"Bread, pita, white, enriched",174915,80.0,220.0,7.3,44.6,0.1,220.0,7.3,44.6,1.0
+lebanese burger,"Fast foods, potato, french fried in vegetable oil",170698,50.0,156.0,1.7,20.7,0.0,156.0,1.7,20.7,7.3
+lebanese burger,"Salad dressing, coleslaw",169056,30.0,121.2,0.3,6.7,0.0,121.2,0.3,6.7,10.3
+makhlama,"Egg, whole, cooked, fried",173423,100.0,196.0,13.6,0.8,3.3,196.0,13.6,0.8,14.8
+makhlama,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+makhlama,"Lamb, ground, raw",2727570,100.0,242.0,17.5,-0.3,18.6,242.0,17.5,0.0,18.6
+shimmya,"Seeds, sesame butter, tahini, type of kernels unspecified",168604,30.0,177.6,5.2,6.5,2.2,177.6,5.2,6.5,15.9
+shimmya,"Oil, olive, salad or cooking",171413,20.0,176.8,0.0,0.0,2.8,176.8,0.0,0.0,20.0
+shimmya,"Nuts, almonds",170567,15.0,86.9,3.2,3.2,0.0,86.8,3.2,3.2,7.5
+shimmya,"Milk, whole, 3.25% milkfat, with added vitamin D",746782,30.0,18.0,1.0,1.4,0.8,18.0,1.0,1.4,1.0
+shimmya,== DISH TOTAL ==,,125,574.8000000000001,,,,574.7,,,
+samboosa,"Oil, olive, salad or cooking",171413,10.0,88.4,0.0,0.0,1.4,88.4,0.0,0.0,10.0
+samboosa,"Wheat flour, white, all-purpose, unenriched",169761,100.0,364.0,10.3,76.3,0.2,364.0,10.3,76.3,1.0
+samboosa,"Peas, green, raw",170419,20.0,16.2,1.1,2.9,0.0,16.2,1.1,2.9,0.1
+makmor batinjan,"Oil, olive, salad or cooking",171413,15.0,132.6,0.0,0.0,2.1,132.6,0.0,0.0,15.0

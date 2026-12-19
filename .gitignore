@@ -44,3 +44,5 @@ backend/data/missing_dishes.json
 # Large / generated data (over GitHub's 100 MB limit or rebuilt by scripts)
 backend/data/USDA_sr_legacy.json
 backend/data/usda.db
+backend/data/usda_skipped.csv
+backend/data/usda_atwater_warnings.csv
