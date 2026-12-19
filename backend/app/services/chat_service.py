@@ -159,8 +159,8 @@ class ChatService:
             query_embedding,
             country,
             query_text=dish_name,  # Pass query text for exact/prefix matching
-            threshold=0.70,  # Higher threshold even in fallback mode
-            min_confidence=0.75
+            threshold=0.60,  # Higher threshold even in fallback mode
+            min_confidence=0.65
         )
         
         if result:
@@ -234,7 +234,7 @@ class ChatService:
         # Nothing found
         return self._create_error_response(
             session_id,
-            f"Sorry, I couldn't find '{dish_name}' in my database. "
+            f"Sorry, I couldn't find '{dish_name}' in my database."
             f"Please try a different dish name or check the spelling."
         )
     
@@ -332,55 +332,55 @@ class ChatService:
         
         # Search for dish in database with country priority
         query_embedding = embedding_service.encode(gpt_response.dish_name)
-        result = await dishes_repo.search_with_country_priority(
-            query_embedding,
-            country,
-            query_text=gpt_response.dish_name,  # Pass query text for exact/prefix matching
-            threshold=0.65,  # Higher threshold to reduce false positives
-            min_confidence=0.65  # Higher minimum confidence for good matches
+        
+        # ✅ FIXED: Use correct parameters for new simplified repository
+        search_result = await dishes_repo.search_with_country_priority(
+            query_embedding=query_embedding,
+            user_country=country,
+            threshold=0.6,
         )
         
-        if result:
-            dish, similarity, is_from_user_country = result
-            logger.info(f"FOUND in dishes database! (similarity: {similarity:.3f})")
+        dish = None
+        ingredients = []
+        source = "ai_estimated"
+        actual_dish_name = gpt_response.dish_name
+        
+        if search_result:
+            # ✅ FIXED:  Unpack SearchResult dataclass
+            dish = search_result.dish
+            similarity = search_result.similarity
+            is_from_user_country = search_result.from_user_country
             
-            # Double-check it's not a different dish (additional safety check)
+            logger.info(f"FOUND in dishes database!  (similarity: {similarity:.3f})")
+            
+            # Safety check: verify word overlap
             query_lower = gpt_response.dish_name.lower().strip()
             dish_name_lower = dish.dish_name.lower().strip()
             
-            # Check word overlap - if no common meaningful words, reject
             query_words = set(query_lower.split()) - {'the', 'a', 'an', 'and', 'or', 'with', 'in', 'on', 'of'}
             dish_words = set(dish_name_lower.split()) - {'the', 'a', 'an', 'and', 'or', 'with', 'in', 'on', 'of'}
             common_words = query_words & dish_words
             
             if not common_words and len(query_words) > 0 and len(dish_words) > 0:
-                # No common words - likely different dishes
-                logger.warning(
-                    f"Rejecting match: '{gpt_response.dish_name}' -> '{dish.dish_name}' "
-                    f"- No common words, likely different dishes. Falling back to GPT breakdown..."
-                )
-                result = None
-            elif similarity < 0.65:
-                logger.warning(
-                    f"Low similarity match: '{gpt_response.dish_name}' -> '{dish.dish_name}' "
-                    f"(similarity: {similarity:.3f}). Falling back to GPT breakdown..."
-                )
-                result = None  # Force GPT breakdown path
-            
-            if result:  # Only use database result if similarity is acceptable
-                # Parse ingredients from database
-                ingredients = self._parse_dish_ingredients(dish.ingredients)
-                source = "dataset"
-                actual_dish_name = dish.dish_name
-                
-                logger.info(f"Ingredients from database:")
-                for ing in ingredients:
-                    logger.info(f"  • {ing.name}: {ing.weight_g}g = {ing.calories} cal")
+                logger.warning(f"Rejecting match: '{gpt_response.dish_name}' -> '{dish.dish_name}' - No common words")
+                dish = None
+            elif similarity < 0.6:
+                logger.warning(f"Low similarity: {similarity:.3f}, falling back to GPT breakdown")
+                dish = None
         
-        if not result:  # Either no match or similarity too low
+        if dish: 
+            # Use database result
+            ingredients = self._parse_dish_ingredients(dish.ingredients)
+            source = "dataset"
+            actual_dish_name = dish.dish_name
+            
+            logger.info(f"Ingredients from database:")
+            for ing in ingredients: 
+                logger.info(f"  • {ing.name}:  {ing.weight_g}g = {ing.calories} cal")
+        else:
+            # Use GPT breakdown
             logger.info("NOT in dishes database - using GPT breakdown")
             
-            # Dish not in dataset - use GPT's breakdown
             if not gpt_response.ingredients_breakdown:
                 logger.error("GPT provided no ingredients breakdown")
                 return self._create_error_response(
@@ -390,29 +390,22 @@ class ChatService:
             
             logger.info("Searching USDA for each GPT ingredient:")
             
-            # Calculate nutrition for each ingredient
-            ingredients = []
             for ing_base in gpt_response.ingredients_breakdown:
-                logger.info(f"  Searching: {ing_base.name} ({ing_base.weight_g}g)...")
+                logger.info(f"  Searching:  {ing_base.name} ({ing_base.weight_g}g)...")
                 
-                # Generate embedding and search with fallback
                 ing_embedding = embedding_service.encode(ing_base.name)
                 ing_result = await usda_repo.search_with_fallback(
                     query_text=ing_base.name,
                     query_embedding=ing_embedding,
-                    threshold=0.5  # More permissive threshold
+                    threshold=0.5
                 )
                 
                 if ing_result:
                     food, similarity = ing_result
-                    logger.info(f"    ✓ Found: {food.description} (similarity: {similarity:.3f})")
+                    logger.info(f"    ✓ Found:  {food.description} (similarity: {similarity:.3f})")
                     
-                    # Calculate nutrition for weight
                     nutrition = nutrition_service.calculate_nutrition_by_weight(
-                        food.calories,
-                        food.carbs,
-                        food.protein,
-                        food.fat,
+                        food.calories, food.carbs, food.protein, food.fat,
                         ing_base.weight_g
                     )
                     
@@ -429,12 +422,8 @@ class ChatService:
                 else:
                     logger.warning(f"    ✗ Not found, skipping")
             
-            source = "ai_estimated"
-            actual_dish_name = gpt_response.dish_name
-            
-            # Log as missing dish
+            # Log missing dish
             try:
-                # Standardize serialization method
                 gpt_response_dict = (
                     gpt_response.model_dump() 
                     if hasattr(gpt_response, 'model_dump') 
@@ -453,49 +442,34 @@ class ChatService:
                     ]
                 )
                 logger.info("Logged as missing dish for admin review")
-            except Exception as e:
+            except Exception as e: 
                 logger.error(f"Error logging missing dish: {e}")
         
         # Apply modifications if any
         if gpt_response.modifications:
             logger.info(f"Applying {len(gpt_response.modifications)} modifications...")
-            for mod in gpt_response.modifications:
-                logger.info(f"  - {mod.action}: {mod.ingredient}")
             try:
                 ingredients = await recipe_modifier.apply_modifications(
-                    ingredients,
-                    gpt_response.modifications,
-                    db
+                    ingredients, gpt_response.modifications, db
                 )
-                logger.info(f"Modifications applied successfully. Final ingredient count: {len(ingredients)}")
             except Exception as e:
                 logger.error(f"Error applying modifications: {e}", exc_info=True)
                 raise
         
         # Calculate totals
         totals = nutrition_service.calculate_totals(ingredients)
-        logger.info("FINAL TOTALS:")
-        logger.info(f"  - Calories: {totals.calories}")
-        logger.info(f"  - Carbs: {totals.carbs}g")
-        logger.info(f"  - Protein: {totals.protein}g")
-        logger.info(f"  - Fat: {totals.fat}g")
-        logger.info(f"  - Source: {source}")
+        logger.info(f"FINAL:  {totals.calories} cal | Source: {source}")
         
-        # Build message
+        # Build response
         source_note = " (estimated)" if source == "ai_estimated" else ""
         message_text = f"{actual_dish_name} contains {totals.calories:.0f} calories{source_note}."
         
-        # Update session
         await sessions_repo.update(
             session_id,
             last_dish=actual_dish_name,
             last_dish_ingredients=[ing.dict() for ing in ingredients]
         )
         await sessions_repo.add_to_history(session_id, actual_dish_name, message_text)
-        
-        logger.info("="*60)
-        logger.info(f"RESPONSE: {message_text}")
-        logger.info("="*60)
         
         return ChatResponse(
             session_id=session_id,

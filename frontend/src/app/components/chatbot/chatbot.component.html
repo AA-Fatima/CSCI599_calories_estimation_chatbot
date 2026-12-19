@@ -29,7 +29,7 @@
           <h4>{{ message.response.dish_name }}
             <div class="total-item">
               <span class="value">{{ message.response.totals.calories | number:'1.0-0' }} kcal</span>
-            </div></h4>
+            </div> / {{ getTotalWeight(message) }}g</h4>
           <div class="totals">
             <div class="total-item">
               <span class="label">Carbs</span>

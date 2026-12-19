@@ -112,4 +112,9 @@ export class ChatbotComponent implements OnInit {
    goHome() {
     this.router.navigate(['/']);
   }
+getTotalWeight(msg: Message): number {
+  const ingredients = msg?.response?.ingredients ?? [];
+  return ingredients.reduce((sum, ing: any) => sum + (+ing.weight_g || 0), 0);
+}
+
 }

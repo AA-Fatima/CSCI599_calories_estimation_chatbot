@@ -41,10 +41,10 @@ class Settings(BaseSettings):
     allowed_origins: str = "http://localhost:4200"
     
     # Vector Search / Embeddings
-    embedding_model: str = "all-MiniLM-L6-v2"
+    embedding_model: str = "paraphrase-multilingual-MiniLM-L12-v2"
     embedding_dimension: int = 384
-    similarity_threshold: float = 0.75  # Higher threshold for better precision
-    vector_similarity_threshold: float = 0.75  # Higher threshold
+    similarity_threshold: float = 0.5  # Higher threshold for better precision
+    vector_similarity_threshold: float = 0.5  # Higher threshold
     vector_top_k: int = 3
     
     # Admin

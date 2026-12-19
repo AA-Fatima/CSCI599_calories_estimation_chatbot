@@ -6,6 +6,7 @@ import json
 import sqlite3
 from pathlib import Path
 from typing import List, Dict
+from datetime import datetime
 
 import pandas as pd
 
@@ -13,6 +14,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from loguru import logger
+from sqlalchemy import select, func
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.database import AsyncSessionLocal, init_db, close_db
 from app.models.database import Dish, USDAFood, MissingDish
@@ -20,14 +22,32 @@ from app.services.embedding import embedding_service
 from app.config import settings
 
 
+def _parse_dt(value):
+    """Convert ISO date strings from JSON into datetime objects."""
+    if value is None or isinstance(value, datetime):
+        return value
+    try:
+        return datetime.fromisoformat(str(value))
+    except ValueError:
+        return None
+
+
+async def _table_has_rows(db: AsyncSession, model) -> bool:
+    """Return True if the table already contains data (so we skip re-inserting)."""
+    result = await db.execute(select(func.count()).select_from(model))
+    return (result.scalar() or 0) > 0
+
+
 class DataMigrator:
     """Handles data migration from files to database."""
     
     def __init__(self):
         """Initialize migrator."""
-        self.dishes_path = Path(settings.dishes_path)
-        self.usda_db_path = Path(settings.usda_db_path)
-        self.missing_dishes_path = Path(settings.missing_dishes_path)
+        from app.config import BASE_DIR
+        data_dir = BASE_DIR / "data"
+        self.dishes_path = data_dir / "dishes.xlsx"
+        self.usda_db_path = data_dir / "usda.db"
+        self.missing_dishes_path = data_dir / "missing_dishes.json"
     
     async def migrate_dishes(self, db: AsyncSession) -> int:
         """
@@ -220,8 +240,8 @@ class DataMigrator:
                     gpt_response=item.get('gpt_response'),
                     ingredients=item.get('ingredients'),
                     query_count=item.get('query_count', 1),
-                    first_queried=item.get('first_queried'),
-                    last_queried=item.get('last_queried'),
+                    first_queried=_parse_dt(item.get('first_queried')),
+                    last_queried=_parse_dt(item.get('last_queried')),
                     status='pending'
                 )
                 
@@ -256,15 +276,27 @@ async def main():
         try:
             # Migrate dishes
             logger.info("\nStep 2: Migrating dishes...")
-            dishes_count = await migrator.migrate_dishes(db)
+            if await _table_has_rows(db, Dish):
+                logger.info("Dishes table already has data - skipping")
+                dishes_count = 0
+            else:
+                dishes_count = await migrator.migrate_dishes(db)
             
             # Migrate USDA foods
             logger.info("\nStep 3: Migrating USDA foods...")
-            usda_count = await migrator.migrate_usda_foods(db)
+            if await _table_has_rows(db, USDAFood):
+                logger.info("USDA foods table already has data - skipping")
+                usda_count = 0
+            else:
+                usda_count = await migrator.migrate_usda_foods(db)
             
             # Migrate missing dishes
             logger.info("\nStep 4: Migrating missing dishes...")
-            missing_count = await migrator.migrate_missing_dishes(db)
+            if await _table_has_rows(db, MissingDish):
+                logger.info("Missing dishes table already has data - skipping")
+                missing_count = 0
+            else:
+                missing_count = await migrator.migrate_missing_dishes(db)
             
             # Summary
             logger.info("\n" + "="*60)
