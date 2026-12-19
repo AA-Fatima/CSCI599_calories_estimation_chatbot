@@ -1,19 +1,23 @@
 """Database connection and session management."""
-from typing import AsyncGenerator
-from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sessionmaker
+
+from collections.abc import AsyncGenerator
+
+from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from sqlalchemy.orm import DeclarativeBase
+
 from app.config import settings
 
 
 class Base(DeclarativeBase):
     """Base class for all models."""
+
     pass
 
 
 # Create async engine
 engine = create_async_engine(
     settings.database_url,
-    echo=settings.debug,
+    echo=settings.db_echo,
     future=True,
     pool_pre_ping=True,
 )
@@ -31,7 +35,7 @@ AsyncSessionLocal = async_sessionmaker(
 async def get_db() -> AsyncGenerator[AsyncSession, None]:
     """
     Dependency for getting async database sessions.
-    
+
     Usage:
         @app.get("/")
         async def route(db: AsyncSession = Depends(get_db)):
@@ -46,21 +50,6 @@ async def get_db() -> AsyncGenerator[AsyncSession, None]:
             raise
         finally:
             await session.close()
-
-
-async def init_db():
-    """Initialize database - create all tables."""
-    from sqlalchemy import text
-    
-    async with engine.begin() as conn:
-        # Import all models to register them
-        from app.models.database import Dish, USDAFood, ChatSession, ConversationHistory, MissingDish
-        
-        # Enable pgvector extension
-        await conn.execute(text("CREATE EXTENSION IF NOT EXISTS vector"))
-        
-        # Create all tables
-        await conn.run_sync(Base.metadata.create_all)
 
 
 async def close_db():

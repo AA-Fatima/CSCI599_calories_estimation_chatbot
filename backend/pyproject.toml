@@ -1,0 +1,67 @@
+[project]
+name = "nutriarab-backend"
+version = "0.2.0"
+description = "Calorie and macro estimation for Arabic / Lebanese dishes (CSCI599 thesis)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "asyncpg>=0.30",
+    "pgvector>=0.3.6",
+    "alembic>=1.14",
+    "openai>=1.55",
+    "sentence-transformers>=3.3",
+    "torch>=2.5",
+    "numpy>=2.0",
+    "slowapi>=0.1.9",
+    "loguru>=0.7.2",
+    "openpyxl>=3.1.5",
+    "scikit-learn>=1.5",
+]
+
+[dependency-groups]
+dev = [
+    "ruff==0.17.8", # same version as in .pre-commit-config.yaml
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "httpx>=0.28",
+    "pre-commit>=4.0",
+]
+
+# CPU-only PyTorch: the CUDA build is ~2.5 GB and there is no GPU in the containers.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["alembic/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ASYNC"]
+ignore = [
+    "B008", # FastAPI's Depends() in argument defaults is the intended pattern
+    "E501", # ruff format handles line length; long strings and log messages are allowed
+]
+
+[tool.ruff.lint.per-file-ignores]
+# scripts add backend/ to sys.path before importing app; blocking file reads are fine in a CLI
+"scripts/*" = ["E402", "ASYNC230", "ASYNC240", "ASYNC250"]
+# LLM prompt text is kept byte-for-byte (whitespace inside the strings included).
+"app/ai/prompts.py" = ["W291"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"

@@ -1,0 +1,11 @@
+# Angular dev server with live reload (used by docker-compose.yml).
+# Dockerfile (nginx) is the production build.
+
+FROM node:20-alpine
+
+ENV NG_CLI_ANALYTICS=false
+
+WORKDIR /app
+
+# node_modules lives in a named volume; install when package.json changes.
+CMD ["sh", "-c", "npm install && npx ng serve --host 0.0.0.0 --port 4200 --poll 2000"]

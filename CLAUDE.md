@@ -33,20 +33,19 @@ Research motivation (already done by the user):
 - LLM: OpenAI GPT (intent detection, dish standardization, ingredient breakdown) and DeepSeek (comparison).
 - Data: `backend/data/dishes.xlsx`, `USDA_foundation.json`, `USDA_sr_legacy.json`, `missing_dishes.json`, `usda.db` (SQLite built from the JSON files).
 
-## How to run (Windows, PowerShell)
+## How to run (WSL2 + Docker, since 20 Dec 2026)
 
-Backend (from `backend/`):
-```powershell
-python -m uvicorn app.main:app --reload
+Repo lives at `~/projects/nutriarab` in WSL (Ubuntu). From the repo root:
+```bash
+docker compose up -d                              # db (pgvector pg16), backend, frontend
+docker compose exec backend python -m app.seed    # idempotent: USDA JSON -> Postgres, dishes.xlsx, missing_dishes.json, embeddings
 ```
-- `backend/venv` is broken (it was created when the project lived at `E:\CSCI599_ARABCAL_chatbot` and was then moved). Currently the global Python 3.11 is used, which has the packages. Recreating the venv is a pending cleanup task.
-- Health check: http://localhost:8000/health
-
-Frontend (from `frontend/`):
-```powershell
-npx ng serve
-```
-- App: http://localhost:4200
+- App http://localhost:4200, API http://localhost:8000/health, Postgres on host port **5433** (5432 may be taken by the old Windows PostgreSQL).
+- Backend runs `alembic upgrade head` on start. Schema changes: edit `app/models/database.py`, then `docker compose exec backend alembic revision --autogenerate -m "..."`.
+- Python deps: `backend/pyproject.toml` + `uv.lock` (uv, Python 3.12, CPU-only torch). After changing them: `docker compose up -d --build backend`.
+- The embedding model is in the `nutriarab_hf_cache` Docker volume (copied from the Windows HF cache, so it is not downloaded again).
+- Tests: `docker compose exec backend pytest`. Lint: ruff 0.17.8 (pinned in pyproject and `.pre-commit-config.yaml`).
+- The old Windows setup (global Python 3.11, local PostgreSQL 15, `usda.db` SQLite step) is no longer used.
 
 ## What happened on 19 Dec 2026 (database rebuild)
 

@@ -42,89 +42,52 @@ This project implements an AI-powered chatbot system that calculates calories an
 ## Quick Start
 
 ### Prerequisites
-- Docker and Docker Compose
-- OpenAI API key (optional, for full functionality)
-- DeepSeek API key (optional, for comparison)
+- Docker (Docker Desktop with WSL2 on Windows; keep the repo inside the WSL filesystem)
+- The USDA JSON files in `backend/data/` (`USDA_foundation.json`, `USDA_sr_legacy.json`,
+  from https://fdc.nal.usda.gov/download-datasets; not in git, the SR Legacy file is ~210 MB)
+- OpenAI API key (DeepSeek key optional, for the comparison)
 
-### Using Docker Compose (Recommended)
+### Run
 
-1. Clone the repository:
 ```bash
-git clone https://github.com/AA-Fatima/599_chatbot_calories_estimation.git
-cd 599_chatbot_calories_estimation
-git checkout powered-by-ai
+cp backend/.env.example backend/.env     # then add your API keys
+docker compose up -d                     # db, backend, frontend (first run builds the images)
+docker compose exec backend python -m app.seed   # load USDA foods, dishes, embeddings
 ```
 
-2. Create a `.env` file in the backend directory:
+- App: http://localhost:4200
+- API: http://localhost:8000 (docs at http://localhost:8000/docs, health at /health)
+- PostgreSQL: `localhost:5433`, user/password `postgres`/`postgres` (dev only; set
+  `POSTGRES_PASSWORD` in a `.env` file next to `docker-compose.yml` to change it)
+
+The backend applies database migrations (`alembic upgrade head`) every time it starts.
+The seed command can be run any number of times: it only adds or updates what changed.
+Dishes already in the database (for example edited in the admin panel) are kept; use
+`python -m app.seed --overwrite-dishes` to replace them with `dishes.xlsx`.
+
+Backend and frontend code is mounted into the containers, so edits reload automatically.
+After changing `pyproject.toml` / `uv.lock`, rebuild with `docker compose up -d --build backend`.
+
+Useful commands:
+
 ```bash
-cp backend/.env.example backend/.env
+docker compose logs -f backend                 # backend logs
+docker compose exec backend pytest             # tests
+docker compose exec backend alembic revision --autogenerate -m "describe change"
+docker compose down                            # stop (data stays in the postgres_data volume)
 ```
 
-3. Add your API keys to `backend/.env`:
-```
-OPENAI_API_KEY=your_openai_api_key_here
-DEEPSEEK_API_KEY=your_deepseek_api_key_here
-```
+### Local Python environment (editor, linting)
 
-4. Start the application:
-```bash
-docker-compose up --build
-```
+The backend uses [uv](https://docs.astral.sh/uv/) with `backend/pyproject.toml` and
+`backend/uv.lock` (Python 3.12):
 
-5. Access the application:
-- Frontend: http://localhost:4200
-- Backend API: http://localhost:8000
-- API Documentation: http://localhost:8000/docs
-
-### Manual Setup
-
-#### Backend
-
-1. Navigate to backend directory:
 ```bash
 cd backend
+uv sync                         # creates backend/.venv
+uv run ruff check . && uv run ruff format .
+uv run pre-commit install       # run ruff and file checks on every commit
 ```
-
-2. Create and activate virtual environment:
-```bash
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-```
-
-3. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-4. Create `.env` file and add API keys:
-```bash
-cp .env.example .env
-# Edit .env with your API keys
-```
-
-5. Run the backend:
-```bash
-uvicorn app.main:app --reload
-```
-
-#### Frontend
-
-1. Navigate to frontend directory:
-```bash
-cd frontend
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Run the development server:
-```bash
-ng serve
-```
-
-4. Access the application at http://localhost:4200
 
 ## Project Structure
 
@@ -187,27 +150,22 @@ The chatbot understands various query formats:
 
 ## Data Sources
 
-- **USDA Foundation Foods**: Comprehensive nutritional database
-- **USDA SR Legacy**: Standard Reference database
-- **Custom Arabic Dishes**: 10+ sample dishes from various Arab countries (expandable)
+- **USDA FoodData Central**: Foundation Foods (2025-04-24) and SR Legacy (2018-04)
+- **Custom Arabic / Lebanese dishes**: `backend/data/dishes.xlsx` (301 dishes, ingredients
+  linked to USDA foods)
+
+How nutrients are extracted and every deviation from the raw USDA data: [DATA_SOURCES.md](DATA_SOURCES.md).
 
 ## Development
 
-### Backend Testing
+### Backend tests
 ```bash
-cd backend
-pytest
+docker compose exec backend pytest
 ```
 
-### Frontend Development
+### Building the production frontend image
 ```bash
-cd frontend
-ng serve --open
-```
-
-### Building for Production
-```bash
-docker-compose build
+docker build -t nutriarab-frontend frontend   # nginx, frontend/Dockerfile
 ```
 
 ## Notes

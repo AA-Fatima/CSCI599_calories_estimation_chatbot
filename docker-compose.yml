@@ -1,22 +1,68 @@
-version: '3.8'
+# Development stack: PostgreSQL + pgvector, FastAPI backend, Angular dev server.
+#
+#   docker compose up -d                                  # start (first run builds images)
+#   docker compose exec backend python -m app.seed        # load USDA, dishes, embeddings
+#
+# App: http://localhost:4200   API: http://localhost:8000/health
+#
+# DB credentials default to postgres/postgres (dev only, port bound to this machine).
+# To change them, create a .env file next to this one with POSTGRES_PASSWORD=...
+# API keys stay in backend/.env.
+
+name: nutriarab
 
 services:
-  postgres:
-    image:  pgvector/pgvector:pg16
-    container_name: nutriarab-postgres
+  db:
+    image: pgvector/pgvector:pg16
     environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
       POSTGRES_DB: nutriarab
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
     ports:
-      - "5432:5432"
-    volumes: 
+      # 5433 on the host so it does not clash with a local PostgreSQL on 5432.
+      - "127.0.0.1:5433:5432"
+    volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U postgres"]
-      interval:  5s
-      timeout:  5s
-      retries: 5
+      test: ["CMD-SHELL", "pg_isready -U postgres -d nutriarab"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+    env_file: ./backend/.env
+    environment:
+      # These override backend/.env so the backend talks to the db container.
+      DB_HOST: db
+      DB_PORT: "5432"
+      DB_NAME: nutriarab
+      DB_USER: postgres
+      DB_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      CORS_ORIGINS: http://localhost:4200
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./backend:/app # live code reload; also makes backend/data available
+      - hf_cache:/root/.cache/huggingface # embedding model, downloaded once
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    ports:
+      - "127.0.0.1:4200:4200"
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+    depends_on:
+      - backend
 
 volumes:
-  postgres_data: 
+  postgres_data:
+  hf_cache:
+  frontend_node_modules:

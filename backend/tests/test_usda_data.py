@@ -3,18 +3,19 @@
 The expected values are read from the raw JSON here, independently of
 app/core/usda_nutrients.py, so a bug in the extraction code cannot hide itself.
 
-Needs the USDA JSON files and the generated database in backend/data; the tests
-are skipped when they are missing (for example in CI without the data).
+Reads the usda_foods table in PostgreSQL (after `python -m app.seed`) and the USDA
+JSON files in backend/data. The tests are skipped when either is not available
+(for example in CI without the data).
 
 The sample is random but reproducible: set USDA_TEST_SEED to try another one.
 """
 
 from __future__ import annotations
 
+import asyncio
 import json
 import os
 import random
-import sqlite3
 from pathlib import Path
 
 import pytest
@@ -24,7 +25,6 @@ FILES = {
     "foundation": (DATA_DIR / "USDA_foundation.json", "FoundationFoods"),
     "sr_legacy": (DATA_DIR / "USDA_sr_legacy.json", "SRLegacyFoods"),
 }
-GENERATED_DB = DATA_DIR / "usda.db"
 DISHES = DATA_DIR / "dishes.xlsx"
 
 SAMPLE_PER_SOURCE = 300
@@ -33,10 +33,7 @@ SEED = int(os.environ.get("USDA_TEST_SEED", "599"))
 KNOWN_IDS = {171413, 171287, 170567, 171314, 2710820, 2727570}
 
 _missing = [p for p, _ in FILES.values() if not p.exists()]
-pytestmark = pytest.mark.skipif(
-    bool(_missing) or not GENERATED_DB.exists(),
-    reason="USDA JSON files or generated usda.db not available",
-)
+pytestmark = pytest.mark.skipif(bool(_missing), reason="USDA JSON files not available")
 
 
 def _raw_expected(food: dict) -> dict[str, float] | None:
@@ -69,11 +66,31 @@ def raw_foods() -> dict[int, tuple[str, dict]]:
 
 @pytest.fixture(scope="module")
 def generated() -> dict[int, dict[str, float]]:
-    conn = sqlite3.connect(GENERATED_DB)
-    rows = conn.execute(
-        "SELECT fdc_id, source, calories, protein, carbs, fat FROM foods"
-    ).fetchall()
-    conn.close()
+    asyncpg = pytest.importorskip("asyncpg")
+    from app.config import settings
+
+    async def fetch():
+        conn = await asyncpg.connect(
+            host=settings.db_host,
+            port=settings.db_port,
+            user=settings.db_user,
+            password=settings.db_password,
+            database=settings.db_name,
+            timeout=5,
+        )
+        try:
+            return await conn.fetch(
+                "SELECT fdc_id, source, calories, protein, carbs, fat FROM usda_foods"
+            )
+        finally:
+            await conn.close()
+
+    try:
+        rows = asyncio.run(fetch())
+    except (OSError, asyncpg.PostgresError) as exc:
+        pytest.skip(f"database not available: {exc}")
+    if not rows:
+        pytest.skip("usda_foods is empty: run python -m app.seed first")
     return {
         r[0]: {"source": r[1], "calories": r[2], "protein": r[3], "carbs": r[4], "fat": r[5]}
         for r in rows

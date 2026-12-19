@@ -1,0 +1,25 @@
+# Install once: cd backend && uv run pre-commit install   (hooks then run on every commit)
+# Run on everything: cd backend && uv run pre-commit run --all-files
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+        exclude: ^backend/app/ai/prompts\.py$ # prompt text is kept byte-for-byte
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: detect-private-key
+      # Keeps the USDA JSON (~210 MB) and other large data out of git.
+      - id: check-added-large-files
+        args: ["--maxkb=2000"]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.8 # same version as the dev dependency in backend/pyproject.toml
+    hooks:
+      - id: ruff
+        args: ["--fix"]
+        files: ^backend/
+      - id: ruff-format
+        files: ^backend/
