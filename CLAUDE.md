@@ -17,6 +17,21 @@ Research motivation (already done by the user):
 2. An evaluation showing ChatGPT and DeepSeek are inaccurate on complex Lebanese dishes (kebbe, kousa mehshi, ...) compared to USDA-based values.
 3. This system fixes that: the LLM only understands the text; calories come from a database (USDA + a custom Arabic dishes table).
 
+## Product goal and roadmap
+
+The goal is a production-ready app that real users can use daily, not a prototype. Every decision should fit this goal.
+
+How we work: step by step, one thing at a time: plan → build → test → measure → commit. Explain the plan before building anything big.
+
+Roadmap:
+1. **Core correctness:** hybrid dish matching with aliases and retrieve-then-select, portions, several foods per message, evaluation set.
+2. **User features:** accounts, profile, daily meal log with edit/delete, dashboard, end-of-day advice and recommendations.
+3. **UX:** mobile-first PWA, Arabic (RTL) and English.
+4. **Security and privacy:** argon2 passwords, HTTPS, user data deletion, rate limits, medical disclaimer.
+5. **Deployment:** cloud hosting, HTTPS domain, automated database backups, error monitoring.
+6. **Cost:** LLM response caching and per-user limits.
+7. **Beta test** with 10–20 real users before launch.
+
 ## This is the correct version
 
 `E:\THESIS\CSCI599_ARABCAL_chatbot\599_chatbot_calories_estimation`
