@@ -11,15 +11,15 @@
   <div class="stats-grid" *ngIf="stats">
     <div class="stat-card clickable" (click)="switchTab('dishes')">
       <h3>Total Dishes</h3>
-      <div class="value">{{ stats?.total_dishes }}</div>
+      <div class="value">{{ stats.total_dishes }}</div>
     </div>
     <div class="stat-card clickable" (click)="switchTab('missing')">
       <h3>Missing Dishes</h3>
-      <div class="value">{{ stats?.missing_dishes_count }}</div>
+      <div class="value">{{ stats.missing_dishes_count }}</div>
     </div>
     <div class="stat-card">
       <h3>Countries</h3>
-      <div class="value">{{ stats?.countries?.length }}</div>
+      <div class="value">{{ stats.countries.length }}</div>
     </div>
   </div>
 
