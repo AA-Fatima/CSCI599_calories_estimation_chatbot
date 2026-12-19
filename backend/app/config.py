@@ -27,7 +27,12 @@ class Settings(BaseSettings):
     migration_batch_size:  int = 100
     # OpenAI
     openai_api_key: str = ""
-    openai_model: str = "gpt-4"
+    openai_model: str = "gpt-4o"
+
+    # LLM call behaviour (shared by all providers)
+    llm_temperature: float = 0.0
+    llm_timeout_seconds: float = 30.0
+    llm_max_retries: int = 2
     
     # App
     environment: str = "development"

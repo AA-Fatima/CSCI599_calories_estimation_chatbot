@@ -75,7 +75,7 @@ class ChatService:
                 conversation_history=conversation_history
             )
             logger.debug(f"Prompt sent to GPT (first 200 chars): {prompt[:200]}...")
-            gpt_response = gpt_client.analyze_food_query(prompt)
+            gpt_response = await gpt_client.analyze_food_query(prompt)
             
             if gpt_response:
                 logger.info("GPT Response received:")
