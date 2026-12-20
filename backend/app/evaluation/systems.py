@@ -206,4 +206,92 @@ def _recording(rec: dict, provider: str):
         yield
 
 
-SYSTEMS = {"current": CurrentPipeline, "vector": VectorBaseline}
+class HybridBaseline:
+    """No LLM: hybrid retrieval (app/matching/link.py) on the raw query, top-1 overall.
+
+    Directly comparable with ``vector``: same input, better retrieval. One item only.
+    """
+
+    name = "hybrid"
+
+    def describe(self) -> dict:
+        from app.config import settings
+        from app.matching.link import DEFAULT_CONFIG
+
+        return {
+            "provider": "none",
+            "model": "none",
+            "embedding_model": settings.embedding_model,
+            "retrieval": DEFAULT_CONFIG.__dict__,
+        }
+
+    async def predict(self, query: str, country: str, db: AsyncSession) -> Prediction:
+        from app.matching.link import retrieve
+
+        cands = await retrieve(db, query, country, k=TOP_K)
+        items = [PredItem(kind=cands[0].kind, key=cands[0].key)] if cands else [PredItem("none")]
+        return Prediction(
+            items=items,
+            candidates=[c.key for c in cands],
+            trace={"top5": [(c.key, round(c.score, 4), c.ranks) for c in cands]},
+        )
+
+
+class LLMHybrid:
+    """The current pipeline's LLM analysis (same prompt), then hybrid retrieval on the
+    LLM's dish name (or ingredient name) and its top-1, with no thresholds.
+
+    Isolates what the retrieval adds before the new pipeline (parse + select) exists. Never
+    answers "not in the DB", so it is meant for the strict metrics.
+    """
+
+    name = "llm_hybrid"
+
+    def __init__(self, provider: str | None = None):
+        from app.config import settings
+
+        self.provider = provider or settings.llm_provider
+
+    def describe(self) -> dict:
+        info = CurrentPipeline(self.provider).describe()
+        info.update(HybridBaseline().describe() | {k: info[k] for k in ("provider", "model")})
+        return info
+
+    async def predict(self, query: str, country: str, db: AsyncSession) -> Prediction:
+        from app.ai.llm import get_llm_client
+        from app.ai.prompts import build_food_analysis_prompt
+        from app.matching.link import retrieve_dishes, retrieve_usda
+
+        prompt = build_food_analysis_prompt(
+            user_message=query, selected_country=country, conversation_history=[]
+        )
+        llm = await get_llm_client(self.provider).analyze_food_query(prompt)
+        if llm is None:
+            return Prediction(items=[PredItem(kind="error", label="no LLM answer")])
+        if llm.is_single_ingredient and llm.ingredients_breakdown:
+            name = llm.ingredients_breakdown[0].name
+            cands = await retrieve_usda(db, name, k=TOP_K)
+        else:
+            name = llm.dish_name
+            cands = await retrieve_dishes(db, name, country, k=TOP_K)
+        items = (
+            [PredItem(kind=cands[0].kind, key=cands[0].key, label=name)]
+            if cands
+            else [PredItem("none", label=name)]
+        )
+        return Prediction(
+            items=items,
+            candidates=[c.key for c in cands],
+            trace={
+                "llm": llm.model_dump(),
+                "top5": [(c.key, round(c.score, 4), c.ranks) for c in cands],
+            },
+        )
+
+
+SYSTEMS = {
+    "current": CurrentPipeline,
+    "vector": VectorBaseline,
+    "hybrid": HybridBaseline,
+    "llm_hybrid": LLMHybrid,
+}

@@ -41,6 +41,7 @@ from app.evaluation.matching import (
 )
 from app.evaluation.systems import SYSTEMS
 
+LLM_SYSTEMS = {"current", "llm_hybrid"}
 RESULTS_DIR = EVAL_DIR / "results"
 SUMMARY_PATH = RESULTS_DIR / "summary.csv"
 METRICS = [
@@ -136,7 +137,8 @@ async def run(args: argparse.Namespace) -> dict:
         cases = cases[: args.limit]
     families = load_families()
     system_cls = SYSTEMS[args.system]
-    system = system_cls(args.provider) if args.system == "current" else system_cls()
+    uses_llm = args.system in LLM_SYSTEMS
+    system = system_cls(args.provider) if uses_llm else system_cls()
     info = system.describe()
 
     scores = []
@@ -254,7 +256,7 @@ def main() -> None:
         return
     if not args.system:
         p.error("--system is required")
-    if args.system == "current":
+    if args.system in LLM_SYSTEMS:
         _check_provider(args.provider)
     if args.split == "test":
         print("Running the TEST split: final numbers only, never tune on it.", file=sys.stderr)
