@@ -1,0 +1,5247 @@
+{
+ "run": "2026-12-20_224203_vector_none_dev",
+ "date": "2026-12-20T22:42:03+00:00",
+ "git_commit": "6937b2b",
+ "system": "vector",
+ "provider": "none",
+ "model": "none",
+ "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+ "split": "dev",
+ "note": "after 0002 schema (no pipeline change)",
+ "seconds": 11.7,
+ "eval_data_sha": "29f04566fec0",
+ "summary": {
+  "overall": {
+   "cases": 108,
+   "case_accuracy_strict": 0.2065,
+   "item_accuracy_strict": 0.1919,
+   "strict_cases": 92,
+   "case_accuracy_lenient": 0.1759,
+   "item_accuracy_lenient": 0.161,
+   "estimated_cases": 16,
+   "estimated_accuracy_lenient": 0.0,
+   "estimated_rate": 0.0,
+   "item_count_accuracy": 0.9167,
+   "recall_at_5": 0.2542,
+   "recall_cases": 59,
+   "errors": 0
+  },
+  "by_tag": {
+   "family": {
+    "cases": 30,
+    "case_accuracy_strict": 0.3333,
+    "item_accuracy_strict": 0.303,
+    "strict_cases": 30,
+    "case_accuracy_lenient": 0.3333,
+    "item_accuracy_lenient": 0.303,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.9,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "generic": {
+    "cases": 30,
+    "case_accuracy_strict": 0.3333,
+    "item_accuracy_strict": 0.303,
+    "strict_cases": 30,
+    "case_accuracy_lenient": 0.3333,
+    "item_accuracy_lenient": 0.303,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.9,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "ingredient": {
+    "cases": 9,
+    "case_accuracy_strict": 0.0,
+    "item_accuracy_strict": 0.0,
+    "strict_cases": 9,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 1.0,
+    "recall_at_5": 0.1111,
+    "recall_cases": 9,
+    "errors": 0
+   },
+   "modification": {
+    "cases": 6,
+    "case_accuracy_strict": 0.2,
+    "item_accuracy_strict": 0.2,
+    "strict_cases": 5,
+    "case_accuracy_lenient": 0.1667,
+    "item_accuracy_lenient": 0.1429,
+    "estimated_cases": 1,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.8333,
+    "recall_at_5": 0.0,
+    "recall_cases": 2,
+    "errors": 0
+   },
+   "multi": {
+    "cases": 10,
+    "case_accuracy_strict": 0.0,
+    "item_accuracy_strict": 0.0,
+    "strict_cases": 7,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 3,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.1,
+    "recall_at_5": 0.0,
+    "recall_cases": 1,
+    "errors": 0
+   },
+   "not_in_db": {
+    "cases": 16,
+    "case_accuracy_strict": null,
+    "item_accuracy_strict": null,
+    "strict_cases": 0,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 16,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.8125,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "quantity": {
+    "cases": 18,
+    "case_accuracy_strict": 0.0667,
+    "item_accuracy_strict": 0.0588,
+    "strict_cases": 15,
+    "case_accuracy_lenient": 0.0556,
+    "item_accuracy_lenient": 0.0476,
+    "estimated_cases": 3,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.8333,
+    "recall_at_5": 0.1538,
+    "recall_cases": 13,
+    "errors": 0
+   },
+   "spelling": {
+    "cases": 4,
+    "case_accuracy_strict": 0.0,
+    "item_accuracy_strict": 0.0,
+    "strict_cases": 4,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 1.0,
+    "recall_at_5": 0.0,
+    "recall_cases": 4,
+    "errors": 0
+   },
+   "typo": {
+    "cases": 14,
+    "case_accuracy_strict": 0.2308,
+    "item_accuracy_strict": 0.2143,
+    "strict_cases": 13,
+    "case_accuracy_lenient": 0.2143,
+    "item_accuracy_lenient": 0.2,
+    "estimated_cases": 1,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.9286,
+    "recall_at_5": 0.4,
+    "recall_cases": 10,
+    "errors": 0
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "m001",
+   "split": "dev",
+   "tags": [
+    "spelling"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sujuk sandwich|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:falafel burger|Lebanon",
+     "dish:raheb sandwich|Lebanon",
+     "dish:kafta sandwich|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173305",
+     "usda:170724",
+     "usda:173327",
+     "usda:172733",
+     "usda:170330"
+    ],
+    "dish_dist": 0.20820904586744216,
+    "usda_dist": 0.34330556515688726,
+    "candidates": [
+     "dish:sujuk sandwich|Lebanon",
+     "usda:173305",
+     "dish:awarma sandwich|Lebanon",
+     "usda:170724",
+     "dish:falafel burger|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m002",
+   "split": "dev",
+   "tags": [
+    "spelling"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:falafel plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:falafel plate|Lebanon",
+     "dish:fattoush|Lebanon",
+     "dish:falafel burger|Lebanon",
+     "dish:falafel wrap|Lebanon",
+     "dish:sfiha|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:172455",
+     "usda:172442",
+     "usda:168106",
+     "usda:174272"
+    ],
+    "dish_dist": 0.34314827746423404,
+    "usda_dist": 0.42436348899213516,
+    "candidates": [
+     "dish:falafel plate|Lebanon",
+     "usda:172452",
+     "dish:fattoush|Lebanon",
+     "usda:172455",
+     "dish:falafel burger|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m003",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sujuk sandwich|Lebanon",
+     "dish:jajik sandwich|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:raheb sandwich|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173305",
+     "usda:170770",
+     "usda:170330",
+     "usda:170707",
+     "usda:170696"
+    ],
+    "dish_dist": 0.0066818404364660244,
+    "usda_dist": 0.1388542356777135,
+    "candidates": [
+     "dish:sujuk sandwich|Lebanon",
+     "usda:173305",
+     "dish:jajik sandwich|Lebanon",
+     "usda:170770",
+     "dish:kafta sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m004",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sujuk sandwich|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:jajik sandwich|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:raheb sandwich|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173305",
+     "usda:174983",
+     "usda:172107",
+     "usda:170330",
+     "usda:170298"
+    ],
+    "dish_dist": 0.12207950680580515,
+    "usda_dist": 0.26295040063420905,
+    "candidates": [
+     "dish:sujuk sandwich|Lebanon",
+     "usda:173305",
+     "dish:kafta sandwich|Lebanon",
+     "usda:174983",
+     "dish:jajik sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m005",
+   "split": "dev",
+   "tags": [
+    "spelling",
+    "modification"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kafta sandwich|Lebanon",
+     "dish:sujuk sandwich|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:chicken burger with potato|Lebanon",
+     "dish:jajik sandwich|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:170699",
+     "usda:167943",
+     "usda:172747",
+     "usda:171868",
+     "usda:172743"
+    ],
+    "dish_dist": 0.23875354854694952,
+    "usda_dist": 0.3029760577313483,
+    "candidates": [
+     "dish:kafta sandwich|Lebanon",
+     "usda:170699",
+     "dish:sujuk sandwich|Lebanon",
+     "usda:167943",
+     "dish:awarma sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m006",
+   "split": "dev",
+   "tags": [
+    "spelling",
+    "modification"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:french fries sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:french fries sandwich|Lebanon",
+     "dish:chicken burger with potato|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:sujuk sandwich|Lebanon",
+     "dish:chicken sandwich|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:170327",
+     "usda:170726",
+     "usda:167672",
+     "usda:170721",
+     "usda:169833"
+    ],
+    "dish_dist": 0.16812303410028429,
+    "usda_dist": 0.22663584858603625,
+    "candidates": [
+     "dish:french fries sandwich|Lebanon",
+     "usda:170327",
+     "dish:chicken burger with potato|Lebanon",
+     "usda:170726",
+     "dish:kafta sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m007",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shawarma|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shawarma|Egypt",
+     "dish:saleeg|Saudi Arabia",
+     "dish:tagine|Morocco",
+     "dish:gursan|Saudi Arabia",
+     "dish:sfiha|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:168106",
+     "usda:174272",
+     "usda:172666",
+     "usda:172452"
+    ],
+    "dish_dist": 0.0,
+    "usda_dist": 0.38019646049490374,
+    "candidates": [
+     "dish:shawarma|Egypt",
+     "usda:171372",
+     "dish:saleeg|Saudi Arabia",
+     "usda:168106",
+     "dish:tagine|Morocco"
+    ]
+   }
+  },
+  {
+   "id": "m013",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:sayadiya|Egypt",
+     "dish:qursan|Saudi Arabia",
+     "dish:kubba halabiya|Syria",
+     "dish:shuwa|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168106",
+     "usda:174272",
+     "usda:171372",
+     "usda:172442"
+    ],
+    "dish_dist": 0.16758055510706427,
+    "usda_dist": 0.2228499036795777,
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "usda:172452",
+     "dish:sayadiya|Egypt",
+     "usda:168106",
+     "dish:qursan|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "m017",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 3,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:boiled eggs with bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:boiled eggs with bread|Lebanon",
+     "dish:egg with cheddar and oatmeal bread|Lebanon",
+     "dish:turkey with cheddar|Lebanon",
+     "dish:bulgur with chicken|Lebanon",
+     "dish:egg fried with olive oil|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173424",
+     "usda:172192",
+     "usda:172187",
+     "usda:175027",
+     "usda:169904"
+    ],
+    "dish_dist": 0.19670450574980292,
+    "usda_dist": 0.20888308681833911,
+    "candidates": [
+     "dish:boiled eggs with bread|Lebanon",
+     "usda:173424",
+     "dish:egg with cheddar and oatmeal bread|Lebanon",
+     "usda:172192",
+     "dish:turkey with cheddar|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m019",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:saj bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:saj bread|Lebanon",
+     "dish:fatteh with chickpeas|Lebanon",
+     "dish:pita bread|Lebanon",
+     "dish:chickpeas with olives and cucumber|Lebanon",
+     "dish:chicken sandwich|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:170350",
+     "usda:169830",
+     "usda:170755",
+     "usda:170353",
+     "usda:170360"
+    ],
+    "dish_dist": 0.22501629235339682,
+    "usda_dist": 0.2772963516622722,
+    "candidates": [
+     "dish:saj bread|Lebanon",
+     "usda:170350",
+     "dish:fatteh with chickpeas|Lebanon",
+     "usda:169830",
+     "dish:pita bread|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m033",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shanklish with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shanklish with olive oil|Lebanon",
+     "dish:ful with olive oil and bread|Lebanon",
+     "dish:okra stew with olive oil|Lebanon",
+     "dish:egg fried with olive oil|Lebanon",
+     "dish:pasta alfredo|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171443",
+     "usda:173573",
+     "usda:171413",
+     "usda:171429",
+     "usda:171031"
+    ],
+    "dish_dist": 0.15491605751630033,
+    "usda_dist": 0.26625550215713356,
+    "candidates": [
+     "dish:shanklish with olive oil|Lebanon",
+     "usda:171443",
+     "dish:ful with olive oil and bread|Lebanon",
+     "usda:173573",
+     "dish:okra stew with olive oil|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u006",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:ma'amoul|Saudi Arabia",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:mugalgal|Saudi Arabia",
+     "dish:sayadiya|Egypt",
+     "dish:sahlab|Lebanon",
+     "dish:msemen|Morocco"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:174272",
+     "usda:171372",
+     "usda:168106",
+     "usda:170431"
+    ],
+    "dish_dist": 0.08332375427428174,
+    "usda_dist": 0.20645627838113056,
+    "candidates": [
+     "dish:ma'amoul|Saudi Arabia",
+     "usda:172452",
+     "dish:mugalgal|Saudi Arabia",
+     "usda:174272",
+     "dish:sayadiya|Egypt"
+    ]
+   }
+  },
+  {
+   "id": "u007",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:mujadara|Lebanon",
+     "dish:saleeg|Saudi Arabia",
+     "dish:zarb|Jordan",
+     "dish:sahlab|Lebanon",
+     "dish:tepsi baytinijan|Iraq"
+    ],
+    "usda_top5": [
+     "usda:168106",
+     "usda:170431",
+     "usda:172452",
+     "usda:171372",
+     "usda:174272"
+    ],
+    "dish_dist": 0.1649534683173971,
+    "usda_dist": 0.22041385513751066,
+    "candidates": [
+     "dish:mujadara|Lebanon",
+     "usda:168106",
+     "dish:saleeg|Saudi Arabia",
+     "usda:170431",
+     "dish:zarb|Jordan"
+    ]
+   }
+  },
+  {
+   "id": "u008",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:mujadara|Lebanon",
+     "dish:zarb|Jordan",
+     "dish:saleeg|Saudi Arabia",
+     "dish:sahlab|Lebanon",
+     "dish:sfiha|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:170431",
+     "usda:168106",
+     "usda:171372",
+     "usda:174272"
+    ],
+    "dish_dist": 0.02495188252237024,
+    "usda_dist": 0.09172116264747798,
+    "candidates": [
+     "dish:mujadara|Lebanon",
+     "usda:172452",
+     "dish:zarb|Jordan",
+     "usda:170431",
+     "dish:saleeg|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u012",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kubba halabiya|Syria",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kubba halabiya|Syria",
+     "dish:msemen|Morocco",
+     "dish:maqluba|Lebanon",
+     "dish:sayadiya|Egypt",
+     "dish:makhlama|Iraq"
+    ],
+    "usda_top5": [
+     "usda:169642",
+     "usda:172452",
+     "usda:171372",
+     "usda:169387",
+     "usda:168106"
+    ],
+    "dish_dist": 0.3618788657963635,
+    "usda_dist": 0.4696449983175881,
+    "candidates": [
+     "dish:kubba halabiya|Syria",
+     "usda:169642",
+     "dish:msemen|Morocco",
+     "usda:172452",
+     "dish:maqluba|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u013",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kafta mishwiye|Lebanon",
+     "dish:kubba halabiya|Syria",
+     "dish:riz bi khalta|Egypt",
+     "dish:kabsa|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168424",
+     "usda:172452",
+     "usda:175083",
+     "usda:171329",
+     "usda:169006"
+    ],
+    "dish_dist": 0.1446905578169131,
+    "usda_dist": 0.37120408550624084,
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "usda:168424",
+     "dish:kafta mishwiye|Lebanon",
+     "usda:172452",
+     "dish:kubba halabiya|Syria"
+    ]
+   }
+  },
+  {
+   "id": "u015",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:makhlama|Iraq",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:makhlama|Iraq",
+     "dish:mugalgal|Saudi Arabia",
+     "dish:qursan|Saudi Arabia",
+     "dish:musakhan|Palestine",
+     "dish:mulukhiyah|Egypt"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168106",
+     "usda:174272",
+     "usda:171372",
+     "usda:172442"
+    ],
+    "dish_dist": 0.15198452193156908,
+    "usda_dist": 0.3187151929640002,
+    "candidates": [
+     "dish:makhlama|Iraq",
+     "usda:172452",
+     "dish:mugalgal|Saudi Arabia",
+     "usda:168106",
+     "dish:qursan|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u016",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:moussaka|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:moussaka|Lebanon",
+     "dish:musakhan|Palestine",
+     "dish:makhlama|Iraq",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:mulukhiyah|Egypt"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168820",
+     "usda:168106",
+     "usda:171372",
+     "usda:174272"
+    ],
+    "dish_dist": 0.0986959253130767,
+    "usda_dist": 0.4460588620573953,
+    "candidates": [
+     "dish:moussaka|Lebanon",
+     "usda:172452",
+     "dish:musakhan|Palestine",
+     "usda:168820",
+     "dish:makhlama|Iraq"
+    ]
+   }
+  },
+  {
+   "id": "u017",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:ma'amoul|Saudi Arabia",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:luqaimat|Lebanon",
+     "dish:mugalgal|Saudi Arabia",
+     "dish:sahlab|Lebanon",
+     "dish:sayadiya|Egypt"
+    ],
+    "usda_top5": [
+     "usda:174272",
+     "usda:168106",
+     "usda:171372",
+     "usda:172452",
+     "usda:169642"
+    ],
+    "dish_dist": 0.07386860325893241,
+    "usda_dist": 0.1930048494504345,
+    "candidates": [
+     "dish:ma'amoul|Saudi Arabia",
+     "usda:174272",
+     "dish:luqaimat|Lebanon",
+     "usda:168106",
+     "dish:mugalgal|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u018",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mulukhiyah|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:mulukhiyah|Egypt",
+     "dish:makhlama|Iraq",
+     "dish:musakhan|Palestine",
+     "dish:qursan|Saudi Arabia",
+     "dish:mugalgal|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:174272",
+     "usda:168106",
+     "usda:171372",
+     "usda:170431"
+    ],
+    "dish_dist": 0.10913798173847,
+    "usda_dist": 0.33080699852594764,
+    "candidates": [
+     "dish:mulukhiyah|Egypt",
+     "usda:172452",
+     "dish:makhlama|Iraq",
+     "usda:174272",
+     "dish:musakhan|Palestine"
+    ]
+   }
+  },
+  {
+   "id": "u019",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:msemen|Morocco",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:msemen|Morocco",
+     "dish:luqaimat|Lebanon",
+     "dish:mutabbal|Lebanon",
+     "dish:mugalgal|Saudi Arabia",
+     "dish:ma'amoul|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:174272",
+     "usda:171372",
+     "usda:168106",
+     "usda:172452",
+     "usda:170340"
+    ],
+    "dish_dist": 0.4661639620261451,
+    "usda_dist": 0.5685887549053027,
+    "candidates": [
+     "dish:msemen|Morocco",
+     "usda:174272",
+     "dish:luqaimat|Lebanon",
+     "usda:171372",
+     "dish:mutabbal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u020",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:msemen|Morocco",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:msemen|Morocco",
+     "dish:luqaimat|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:mugalgal|Saudi Arabia",
+     "dish:sahlab|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:174272",
+     "usda:172452",
+     "usda:168106",
+     "usda:172442"
+    ],
+    "dish_dist": 0.4052394665580724,
+    "usda_dist": 0.5380007658926402,
+    "candidates": [
+     "dish:msemen|Morocco",
+     "usda:171372",
+     "dish:luqaimat|Lebanon",
+     "usda:174272",
+     "dish:ma'amoul|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u021",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:osmalliye bil ashta|Lebanon",
+     "dish:fatayer bi sabanekh|Lebanon",
+     "dish:mhalabiye bil shair|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:172666",
+     "usda:174272",
+     "usda:168106",
+     "usda:170281"
+    ],
+    "dish_dist": 0.16109246368083918,
+    "usda_dist": 0.25826663860830734,
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "usda:171372",
+     "dish:kaak bi ajweh|Lebanon",
+     "usda:172666",
+     "dish:osmalliye bil ashta|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u022",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:zaatar manoushe|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:zaatar manoushe|Lebanon",
+     "dish:awarma manoushe|Lebanon",
+     "dish:fattet batinjan|Lebanon",
+     "dish:tepsi baytinijan|Iraq",
+     "dish:mujadara|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:170431",
+     "usda:174272",
+     "usda:168106",
+     "usda:171726"
+    ],
+    "dish_dist": 0.20031108794731178,
+    "usda_dist": 0.29585071156545073,
+    "candidates": [
+     "dish:zaatar manoushe|Lebanon",
+     "usda:171372",
+     "dish:awarma manoushe|Lebanon",
+     "usda:170431",
+     "dish:fattet batinjan|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u023",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:riz bi dfeen|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:riz bi dfeen|Lebanon",
+     "dish:tawook with rice|Lebanon",
+     "dish:molokhia with rice|Egypt",
+     "dish:rice with green fava beans|Lebanon",
+     "dish:cooked brown rice|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:169713",
+     "usda:167966",
+     "usda:169726",
+     "usda:168897",
+     "usda:167958"
+    ],
+    "dish_dist": 0.17418925562198728,
+    "usda_dist": 0.2274389276614247,
+    "candidates": [
+     "dish:riz bi dfeen|Lebanon",
+     "usda:169713",
+     "dish:tawook with rice|Lebanon",
+     "usda:167966",
+     "dish:molokhia with rice|Egypt"
+    ]
+   }
+  },
+  {
+   "id": "u024",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:pasta alfredo|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:pasta alfredo|Lebanon",
+     "dish:atayef with ashta|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:warak enab|Lebanon",
+     "dish:msemen|Morocco"
+    ],
+    "usda_top5": [
+     "usda:169718",
+     "usda:168872",
+     "usda:169398",
+     "usda:170676",
+     "usda:169915"
+    ],
+    "dish_dist": 0.5260931207093325,
+    "usda_dist": 0.5262493999303792,
+    "candidates": [
+     "dish:pasta alfredo|Lebanon",
+     "usda:169718",
+     "dish:atayef with ashta|Lebanon",
+     "usda:168872",
+     "dish:lahm bil-basal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u025",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:warak enab|Lebanon",
+     "dish:amba|Iraq",
+     "dish:bint al sahn|Yemen",
+     "dish:brik|Tunisia"
+    ],
+    "usda_top5": [
+     "usda:172666",
+     "usda:171372",
+     "usda:172452",
+     "usda:168106",
+     "usda:170431"
+    ],
+    "dish_dist": 0.362534849507509,
+    "usda_dist": 0.4384144654488117,
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "usda:172666",
+     "dish:warak enab|Lebanon",
+     "usda:171372",
+     "dish:amba|Iraq"
+    ]
+   }
+  },
+  {
+   "id": "u026",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sahlab|Lebanon",
+     "dish:warak enab|Lebanon",
+     "dish:saleeg|Saudi Arabia",
+     "dish:sfiha|Lebanon",
+     "dish:osmalliye|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168106",
+     "usda:174272",
+     "usda:171372",
+     "usda:170431"
+    ],
+    "dish_dist": 0.13551679631427782,
+    "usda_dist": 0.1429484376108473,
+    "candidates": [
+     "dish:sahlab|Lebanon",
+     "usda:172452",
+     "dish:warak enab|Lebanon",
+     "usda:168106",
+     "dish:saleeg|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u027",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:atayef with ashta|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:atayef with ashta|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:warak enab|Lebanon",
+     "dish:msemen|Morocco",
+     "dish:tashreeb|Iraq"
+    ],
+    "usda_top5": [
+     "usda:175220",
+     "usda:172322",
+     "usda:173840",
+     "usda:168872",
+     "usda:169398"
+    ],
+    "dish_dist": 0.5343817615545072,
+    "usda_dist": 0.5704270127423003,
+    "candidates": [
+     "dish:atayef with ashta|Lebanon",
+     "usda:175220",
+     "dish:pasta alfredo|Lebanon",
+     "usda:172322",
+     "dish:warak enab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u028",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:atayef with ashta|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:atayef with ashta|Lebanon",
+     "dish:tashreeb|Iraq",
+     "dish:pasta alfredo|Lebanon",
+     "dish:mansaf|Lebanon",
+     "dish:amba|Iraq"
+    ],
+    "usda_top5": [
+     "usda:171935",
+     "usda:175220",
+     "usda:172322",
+     "usda:167759",
+     "usda:171838"
+    ],
+    "dish_dist": 0.5547966437211613,
+    "usda_dist": 0.555088146616795,
+    "candidates": [
+     "dish:atayef with ashta|Lebanon",
+     "usda:171935",
+     "dish:tashreeb|Iraq",
+     "usda:175220",
+     "dish:pasta alfredo|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u029",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:atayef with ashta|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:atayef with ashta|Lebanon",
+     "dish:aish al saraya|Lebanon",
+     "dish:warak enab|Lebanon",
+     "dish:amba|Iraq",
+     "dish:mansaf|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:174272",
+     "usda:167782",
+     "usda:169387",
+     "usda:168106"
+    ],
+    "dish_dist": 0.41291074736350053,
+    "usda_dist": 0.4868813052223777,
+    "candidates": [
+     "dish:atayef with ashta|Lebanon",
+     "usda:172452",
+     "dish:aish al saraya|Lebanon",
+     "usda:174272",
+     "dish:warak enab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u030",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:vegetarian stuffed grape leaves|Lebanon",
+     "dish:stuffed zucchini|Lebanon",
+     "dish:maamoul with almonds|Lebanon",
+     "dish:roca salad|Lebanon",
+     "dish:vegetarian stuffed zucchini|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168575",
+     "usda:169393",
+     "usda:173033",
+     "usda:174673",
+     "usda:174675"
+    ],
+    "dish_dist": 0.08630240255253141,
+    "usda_dist": 0.21665079160431266,
+    "candidates": [
+     "dish:vegetarian stuffed grape leaves|Lebanon",
+     "usda:168575",
+     "dish:stuffed zucchini|Lebanon",
+     "usda:169393",
+     "dish:maamoul with almonds|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u031",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "modification",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:171715",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:kaak bil mahalabia|Lebanon",
+     "dish:murtabak|Saudi Arabia",
+     "dish:zaatar sticks|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171715",
+     "usda:170676",
+     "usda:171724",
+     "usda:169966",
+     "usda:172666"
+    ],
+    "dish_dist": 0.49262941757321355,
+    "usda_dist": 0.43699839085199677,
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "usda:171715",
+     "dish:pasta alfredo|Lebanon",
+     "usda:170676",
+     "dish:kaak bil mahalabia|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u032",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:batata harra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:batata harra|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:kleeja|Saudi Arabia",
+     "dish:gursan|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:2512378",
+     "usda:170443",
+     "usda:172666",
+     "usda:170444",
+     "usda:2512379"
+    ],
+    "dish_dist": 0.4093181907787975,
+    "usda_dist": 0.468378495530267,
+    "candidates": [
+     "dish:batata harra|Lebanon",
+     "usda:2512378",
+     "dish:lahm bil-basal|Lebanon",
+     "usda:170443",
+     "dish:pasta alfredo|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u033",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mjadara safra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:mjadara safra|Lebanon",
+     "dish:bint al sahn|Yemen",
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:zarb|Jordan"
+    ],
+    "usda_top5": [
+     "usda:170431",
+     "usda:172452",
+     "usda:171372",
+     "usda:174272",
+     "usda:168106"
+    ],
+    "dish_dist": 0.06950293784966577,
+    "usda_dist": 0.14486041371996028,
+    "candidates": [
+     "dish:mjadara safra|Lebanon",
+     "usda:170431",
+     "dish:bint al sahn|Yemen",
+     "usda:172452",
+     "dish:kaak bi ajweh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u034",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:170676",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:warak enab|Lebanon",
+     "dish:jallab|Lebanon",
+     "dish:msemen|Morocco",
+     "dish:kubba halabiya|Syria"
+    ],
+    "usda_top5": [
+     "usda:170676",
+     "usda:171401",
+     "usda:167758",
+     "usda:173840",
+     "usda:169642"
+    ],
+    "dish_dist": 0.5177484826876986,
+    "usda_dist": 0.48982078710701427,
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "usda:170676",
+     "dish:warak enab|Lebanon",
+     "usda:171401",
+     "dish:jallab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u035",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:bint al sahn|Yemen",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:bint al sahn|Yemen",
+     "dish:mjadara safra|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:jalamah|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:170431",
+     "usda:174272",
+     "usda:168106",
+     "usda:171372"
+    ],
+    "dish_dist": 0.1092306761091999,
+    "usda_dist": 0.1449703589434832,
+    "candidates": [
+     "dish:bint al sahn|Yemen",
+     "usda:172452",
+     "dish:mjadara safra|Lebanon",
+     "usda:170431",
+     "dish:mujadara|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u036",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:msemen|Morocco",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:msemen|Morocco",
+     "dish:jallab|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:luqaimat|Lebanon",
+     "dish:riz bi khalta|Egypt"
+    ],
+    "usda_top5": [
+     "usda:170676",
+     "usda:171401",
+     "usda:168564",
+     "usda:169398",
+     "usda:167758"
+    ],
+    "dish_dist": 0.5093924625208237,
+    "usda_dist": 0.5590755295287846,
+    "candidates": [
+     "dish:msemen|Morocco",
+     "usda:170676",
+     "dish:jallab|Lebanon",
+     "usda:171401",
+     "dish:kousa mahshi b khodra|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u037",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sfeeha baalbak|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sfeeha baalbak|Lebanon",
+     "dish:murtabak|Saudi Arabia",
+     "dish:baklava|Lebanon",
+     "dish:mhalabiye|Lebanon",
+     "dish:mhalabiye bil shair|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:172666",
+     "usda:174272",
+     "usda:168106",
+     "usda:170339"
+    ],
+    "dish_dist": 0.17010129276988295,
+    "usda_dist": 0.31710025886640225,
+    "candidates": [
+     "dish:sfeeha baalbak|Lebanon",
+     "usda:171372",
+     "dish:murtabak|Saudi Arabia",
+     "usda:172666",
+     "dish:baklava|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u038",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sfeeha baalbak|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sfeeha baalbak|Lebanon",
+     "dish:kubba halabiya|Syria",
+     "dish:baklava|Lebanon",
+     "dish:kafta mishwiye|Lebanon",
+     "dish:kleicha|Iraq"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:171372",
+     "usda:169642",
+     "usda:168106",
+     "usda:174272"
+    ],
+    "dish_dist": 0.15668043632947948,
+    "usda_dist": 0.3460256712184082,
+    "candidates": [
+     "dish:sfeeha baalbak|Lebanon",
+     "usda:172452",
+     "dish:kubba halabiya|Syria",
+     "usda:171372",
+     "dish:baklava|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u050",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta mishwiye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kafta mishwiye|Lebanon",
+     "dish:shish barak|Lebanon",
+     "dish:shakshouka|Tunisia",
+     "dish:shimmya|Tunisia",
+     "dish:qursan|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168106",
+     "usda:168424",
+     "usda:169006",
+     "usda:174272"
+    ],
+    "dish_dist": 0.14128560572362614,
+    "usda_dist": 0.3861859103877595,
+    "candidates": [
+     "dish:kafta mishwiye|Lebanon",
+     "usda:172452",
+     "dish:shish barak|Lebanon",
+     "usda:168106",
+     "dish:shakshouka|Tunisia"
+    ]
+   }
+  },
+  {
+   "id": "u051",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:brik|Tunisia",
+     "dish:gursan|Saudi Arabia",
+     "dish:kleeja|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:171428",
+     "usda:170676",
+     "usda:172666",
+     "usda:168106",
+     "usda:171715"
+    ],
+    "dish_dist": 0.2376369424593322,
+    "usda_dist": 0.30605065805551046,
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "usda:171428",
+     "dish:pasta alfredo|Lebanon",
+     "usda:170676",
+     "dish:brik|Tunisia"
+    ]
+   }
+  },
+  {
+   "id": "u052",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta mishwiye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kafta mishwiye|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kousa mahshi|Lebanon",
+     "dish:makhlama|Iraq",
+     "dish:kahi|Iraq"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168424",
+     "usda:168106",
+     "usda:174272",
+     "usda:171372"
+    ],
+    "dish_dist": 0.17669556590928637,
+    "usda_dist": 0.4577489203138433,
+    "candidates": [
+     "dish:kafta mishwiye|Lebanon",
+     "usda:172452",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "usda:168424",
+     "dish:kousa mahshi|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u061",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:bulgur with chicken|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:bulgur with chicken|Lebanon",
+     "dish:molokhia with chicken|Lebanon",
+     "dish:chicken fajita wrap|Lebanon",
+     "dish:chicken curry|Saudi Arabia",
+     "dish:zaatar crusted chicken|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173564",
+     "usda:173858",
+     "usda:172927",
+     "usda:171624",
+     "usda:169886"
+    ],
+    "dish_dist": 0.21676377883213616,
+    "usda_dist": 0.21869573921446295,
+    "candidates": [
+     "dish:bulgur with chicken|Lebanon",
+     "usda:173564",
+     "dish:molokhia with chicken|Lebanon",
+     "usda:173858",
+     "dish:chicken fajita wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u062",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shawarma|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shawarma|Egypt",
+     "dish:beef shawarma wrap|Lebanon",
+     "dish:fesenjan|Lebanon",
+     "dish:tepsi baytinijan|Iraq",
+     "dish:chicken shawarma wrap|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172666",
+     "usda:171372",
+     "usda:168106",
+     "usda:173775",
+     "usda:173777"
+    ],
+    "dish_dist": 0.16535976846849076,
+    "usda_dist": 0.43096342969475154,
+    "candidates": [
+     "dish:shawarma|Egypt",
+     "usda:172666",
+     "dish:beef shawarma wrap|Lebanon",
+     "usda:171372",
+     "dish:fesenjan|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u063",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shawarma|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shawarma|Egypt",
+     "dish:tagine|Morocco",
+     "dish:guss|Iraq",
+     "dish:mhalabiye bil shair|Lebanon",
+     "dish:gursan|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:172666",
+     "usda:169023",
+     "usda:172087",
+     "usda:170404"
+    ],
+    "dish_dist": 0.2358751011692085,
+    "usda_dist": 0.3709223600822036,
+    "candidates": [
+     "dish:shawarma|Egypt",
+     "usda:171372",
+     "dish:tagine|Morocco",
+     "usda:172666",
+     "dish:guss|Iraq"
+    ]
+   }
+  },
+  {
+   "id": "u064",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sfeeha|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sfeeha|Lebanon",
+     "dish:shakshouka|Tunisia",
+     "dish:sfouf|Lebanon",
+     "dish:shuwaa|Lebanon",
+     "dish:shuwa|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168106",
+     "usda:171372",
+     "usda:169642",
+     "usda:172452",
+     "usda:172442"
+    ],
+    "dish_dist": 0.3562707728865425,
+    "usda_dist": 0.47047319236804763,
+    "candidates": [
+     "dish:sfeeha|Lebanon",
+     "usda:168106",
+     "dish:shakshouka|Tunisia",
+     "usda:171372",
+     "dish:sfouf|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u065",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mandi|Yemen",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:mandi|Yemen",
+     "dish:saltah|Yemen",
+     "dish:saleeg|Saudi Arabia",
+     "dish:gursan|Saudi Arabia",
+     "dish:biryani|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:174272",
+     "usda:170882",
+     "usda:168106",
+     "usda:169717",
+     "usda:170875"
+    ],
+    "dish_dist": 0.10732177591076164,
+    "usda_dist": 0.45803195916039197,
+    "candidates": [
+     "dish:mandi|Yemen",
+     "usda:174272",
+     "dish:saltah|Yemen",
+     "usda:170882",
+     "dish:saleeg|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u087",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shawarma|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shawarma|Egypt",
+     "dish:saleeg|Saudi Arabia",
+     "dish:sahlab|Lebanon",
+     "dish:awarma manoushe|Lebanon",
+     "dish:guss|Iraq"
+    ],
+    "usda_top5": [
+     "usda:168106",
+     "usda:171372",
+     "usda:172666",
+     "usda:174272",
+     "usda:172452"
+    ],
+    "dish_dist": 0.03186440180218364,
+    "usda_dist": 0.37142780853472446,
+    "candidates": [
+     "dish:shawarma|Egypt",
+     "usda:168106",
+     "dish:saleeg|Saudi Arabia",
+     "usda:171372",
+     "dish:sahlab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u088",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shish tawook plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shish tawook plate|Lebanon",
+     "dish:chicken shawarma plate|Lebanon",
+     "dish:halloumi cheese plate|Lebanon",
+     "dish:shawarma|Egypt",
+     "dish:shawarma pizza|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168041",
+     "usda:175029",
+     "usda:168863",
+     "usda:167559",
+     "usda:169034"
+    ],
+    "dish_dist": 0.2724314211517562,
+    "usda_dist": 0.36390723326714514,
+    "candidates": [
+     "dish:shish tawook plate|Lebanon",
+     "usda:168041",
+     "dish:chicken shawarma plate|Lebanon",
+     "usda:175029",
+     "dish:halloumi cheese plate|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u089",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:jalamah|Saudi Arabia",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:jalamah|Saudi Arabia",
+     "dish:sfeeha|Lebanon",
+     "dish:bint al sahn|Yemen",
+     "dish:sfiha|Lebanon",
+     "dish:shuwaa|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168106",
+     "usda:174272",
+     "usda:172442",
+     "usda:171372"
+    ],
+    "dish_dist": 0.18180140736697847,
+    "usda_dist": 0.23620368934563984,
+    "candidates": [
+     "dish:jalamah|Saudi Arabia",
+     "usda:172452",
+     "dish:sfeeha|Lebanon",
+     "usda:168106",
+     "dish:bint al sahn|Yemen"
+    ]
+   }
+  },
+  {
+   "id": "u090",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:171577",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lentil soup with lemon|Lebanon",
+     "dish:zucchini soup|Lebanon",
+     "dish:freekeh soup|Lebanon",
+     "dish:okra stew with meat|Lebanon",
+     "dish:spinach stew|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171577",
+     "usda:171549",
+     "usda:168984",
+     "usda:174545",
+     "usda:171578"
+    ],
+    "dish_dist": 0.15744748523376118,
+    "usda_dist": 0.12006241242549198,
+    "candidates": [
+     "dish:lentil soup with lemon|Lebanon",
+     "usda:171577",
+     "dish:zucchini soup|Lebanon",
+     "usda:171549",
+     "dish:freekeh soup|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u091",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:awarma manoushe|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:awarma manoushe|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:zarb|Jordan",
+     "dish:mujadara|Lebanon",
+     "dish:bint al sahn|Yemen"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:168106",
+     "usda:174272",
+     "usda:170431",
+     "usda:172452"
+    ],
+    "dish_dist": 0.10723901311144413,
+    "usda_dist": 0.14990147581888613,
+    "candidates": [
+     "dish:awarma manoushe|Lebanon",
+     "usda:171372",
+     "dish:mjadara safra|Lebanon",
+     "usda:168106",
+     "dish:zarb|Jordan"
+    ]
+   }
+  },
+  {
+   "id": "u092",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sahlab|Lebanon",
+     "dish:baklava|Lebanon",
+     "dish:margat batinjan|Iraq",
+     "dish:fesenjan|Lebanon",
+     "dish:barazek|Syria"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:168106",
+     "usda:172452",
+     "usda:174272",
+     "usda:170431"
+    ],
+    "dish_dist": 0.16689296617966365,
+    "usda_dist": 0.23420077818758944,
+    "candidates": [
+     "dish:sahlab|Lebanon",
+     "usda:171372",
+     "dish:baklava|Lebanon",
+     "usda:168106",
+     "dish:margat batinjan|Iraq"
+    ]
+   }
+  },
+  {
+   "id": "u093",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:msemen|Morocco",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:msemen|Morocco",
+     "dish:jalamah|Saudi Arabia",
+     "dish:kebbeh labanieh|Lebanon",
+     "dish:makhlama|Iraq",
+     "dish:kousa mahshi|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:170431",
+     "usda:168106",
+     "usda:171372",
+     "usda:174272"
+    ],
+    "dish_dist": 0.3321417187260153,
+    "usda_dist": 0.415324232968871,
+    "candidates": [
+     "dish:msemen|Morocco",
+     "usda:172452",
+     "dish:jalamah|Saudi Arabia",
+     "usda:170431",
+     "dish:kebbeh labanieh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u094",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:grilled halloumi wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:grilled halloumi wrap|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:barazek with walnuts|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:baklava|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:169006",
+     "usda:169030",
+     "usda:168871",
+     "usda:175029",
+     "usda:169698"
+    ],
+    "dish_dist": 0.3473520687254187,
+    "usda_dist": 0.4203855904043161,
+    "candidates": [
+     "dish:grilled halloumi wrap|Lebanon",
+     "usda:169006",
+     "dish:pasta alfredo|Lebanon",
+     "usda:169030",
+     "dish:barazek with walnuts|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u095",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:makhlama|Iraq",
+     "dish:kubba halabiya|Syria",
+     "dish:hamam mahshi|Egypt",
+     "dish:hawawshi|Egypt"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:172442",
+     "usda:174272",
+     "usda:168176",
+     "usda:168432"
+    ],
+    "dish_dist": 0.17046545001345248,
+    "usda_dist": 0.3979105812116811,
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "usda:172452",
+     "dish:makhlama|Iraq",
+     "usda:172442",
+     "dish:kubba halabiya|Syria"
+    ]
+   }
+  },
+  {
+   "id": "u096",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:jalamah|Saudi Arabia",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:jalamah|Saudi Arabia",
+     "dish:kubba halabiya|Syria",
+     "dish:sahlab|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:halawet el jibn|Syria"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:170431",
+     "usda:168106",
+     "usda:174272",
+     "usda:171372"
+    ],
+    "dish_dist": 0.16772722249048488,
+    "usda_dist": 0.2610016270142891,
+    "candidates": [
+     "dish:jalamah|Saudi Arabia",
+     "usda:172452",
+     "dish:kubba halabiya|Syria",
+     "usda:170431",
+     "dish:sahlab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u099",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:172666",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:fattet batinjan|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:osmalliye|Lebanon",
+     "dish:saltah|Yemen",
+     "dish:margat batinjan|Iraq"
+    ],
+    "usda_top5": [
+     "usda:172666",
+     "usda:171372",
+     "usda:174272",
+     "usda:168106",
+     "usda:170340"
+    ],
+    "dish_dist": 0.40761001492450843,
+    "usda_dist": 0.40216241122748875,
+    "candidates": [
+     "dish:fattet batinjan|Lebanon",
+     "usda:172666",
+     "dish:lahm bil-basal|Lebanon",
+     "usda:171372",
+     "dish:osmalliye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u100",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:168106",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:osmalliye|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:saltah|Yemen",
+     "dish:sahlab|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168106",
+     "usda:174272",
+     "usda:172666",
+     "usda:171372",
+     "usda:170340"
+    ],
+    "dish_dist": 0.41051698419253835,
+    "usda_dist": 0.4055616158546319,
+    "candidates": [
+     "dish:osmalliye|Lebanon",
+     "usda:168106",
+     "dish:ma'amoul|Saudi Arabia",
+     "usda:174272",
+     "dish:lahm bil-basal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u101",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:fattet batinjan|Lebanon",
+     "dish:murtabak|Saudi Arabia",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:tepsi baytinijan|Iraq"
+    ],
+    "usda_top5": [
+     "usda:172666",
+     "usda:171372",
+     "usda:174272",
+     "usda:168106",
+     "usda:170494"
+    ],
+    "dish_dist": 0.17612026778309675,
+    "usda_dist": 0.22516962743459967,
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "usda:172666",
+     "dish:fattet batinjan|Lebanon",
+     "usda:171372",
+     "dish:murtabak|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u102",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kousa mahshi|Lebanon",
+     "dish:riz bi khalta|Egypt",
+     "dish:kahi|Iraq",
+     "dish:msemen|Morocco"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168424",
+     "usda:169941",
+     "usda:173258",
+     "usda:175083"
+    ],
+    "dish_dist": 0.3483999160016762,
+    "usda_dist": 0.5032466888231896,
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "usda:172452",
+     "dish:kousa mahshi|Lebanon",
+     "usda:168424",
+     "dish:riz bi khalta|Egypt"
+    ]
+   }
+  },
+  {
+   "id": "u103",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:stuffed zucchini|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:stuffed zucchini|Lebanon",
+     "dish:vegetarian stuffed zucchini|Lebanon",
+     "dish:vegetarian stuffed grape leaves|Lebanon",
+     "dish:zucchini soup|Lebanon",
+     "dish:stuffed pigeon|Egypt"
+    ],
+    "usda_top5": [
+     "usda:168565",
+     "usda:2685568",
+     "usda:173507",
+     "usda:169291",
+     "usda:170010"
+    ],
+    "dish_dist": 7.270435886663762e-08,
+    "usda_dist": 0.4078111417707784,
+    "candidates": [
+     "dish:stuffed zucchini|Lebanon",
+     "usda:168565",
+     "dish:vegetarian stuffed zucchini|Lebanon",
+     "usda:2685568",
+     "dish:vegetarian stuffed grape leaves|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u104",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:mafroukeh|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:makhlama|Iraq",
+     "dish:masoob|Yemen"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168106",
+     "usda:172442",
+     "usda:171372",
+     "usda:174272"
+    ],
+    "dish_dist": 0.2744561202694217,
+    "usda_dist": 0.4652301012838913,
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "usda:172452",
+     "dish:mafroukeh|Lebanon",
+     "usda:168106",
+     "dish:ma'amoul|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u105",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:sayadiya|Egypt",
+     "dish:qursan|Saudi Arabia",
+     "dish:kubba halabiya|Syria",
+     "dish:shuwa|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168106",
+     "usda:174272",
+     "usda:171372",
+     "usda:172442"
+    ],
+    "dish_dist": 0.16758055510706427,
+    "usda_dist": 0.2228499036795777,
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "usda:172452",
+     "dish:sayadiya|Egypt",
+     "usda:168106",
+     "dish:qursan|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u106",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:hamam mahshi|Egypt",
+     "dish:makhlama|Iraq",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:hawawshi|Egypt"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168905",
+     "usda:169941",
+     "usda:171181",
+     "usda:172442"
+    ],
+    "dish_dist": 0.22838545310072655,
+    "usda_dist": 0.5487958714414368,
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "usda:172452",
+     "dish:hamam mahshi|Egypt",
+     "usda:168905",
+     "dish:makhlama|Iraq"
+    ]
+   }
+  },
+  {
+   "id": "u107",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:makhlama|Iraq",
+     "dish:hamam mahshi|Egypt",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:hawawshi|Egypt"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:171959",
+     "usda:168905",
+     "usda:171181",
+     "usda:172442"
+    ],
+    "dish_dist": 0.055852870036901314,
+    "usda_dist": 0.4189955251398083,
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "usda:172452",
+     "dish:makhlama|Iraq",
+     "usda:171959",
+     "dish:hamam mahshi|Egypt"
+    ]
+   }
+  },
+  {
+   "id": "u108",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:fattoush|Lebanon",
+     "dish:fesenjan|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:baklava|Lebanon",
+     "dish:brik|Tunisia"
+    ],
+    "usda_top5": [
+     "usda:168106",
+     "usda:171372",
+     "usda:174272",
+     "usda:172452",
+     "usda:170431"
+    ],
+    "dish_dist": 0.10955407347390977,
+    "usda_dist": 0.23239790519258663,
+    "candidates": [
+     "dish:fattoush|Lebanon",
+     "usda:168106",
+     "dish:fesenjan|Lebanon",
+     "usda:171372",
+     "dish:sfiha|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u109",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:fattoush|Lebanon",
+     "dish:fattah|Egypt",
+     "dish:thareed|Saudi Arabia",
+     "dish:makanek|Lebanon",
+     "dish:sfeeha|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:2346387",
+     "usda:173444",
+     "usda:173572",
+     "usda:173571",
+     "usda:167687"
+    ],
+    "dish_dist": 0.31755390817487594,
+    "usda_dist": 0.37521264256118214,
+    "candidates": [
+     "dish:fattoush|Lebanon",
+     "usda:2346387",
+     "dish:fattah|Egypt",
+     "usda:173444",
+     "dish:thareed|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u110",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:fattoush|Lebanon",
+     "dish:brik|Tunisia",
+     "dish:sfeeha|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:sfouf|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168106",
+     "usda:172452",
+     "usda:171372",
+     "usda:174272",
+     "usda:170431"
+    ],
+    "dish_dist": 0.19714799239642788,
+    "usda_dist": 0.2904682105738777,
+    "candidates": [
+     "dish:fattoush|Lebanon",
+     "usda:168106",
+     "dish:brik|Tunisia",
+     "usda:172452",
+     "dish:sfeeha|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u111",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:2346387",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:makanek|Lebanon",
+     "dish:fattoush|Lebanon",
+     "dish:sfeeha|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:saj bread|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:2346387",
+     "usda:173444",
+     "usda:171400",
+     "usda:169050",
+     "usda:1104766"
+    ],
+    "dish_dist": 0.3536380056688553,
+    "usda_dist": 0.35169443777783505,
+    "candidates": [
+     "dish:makanek|Lebanon",
+     "usda:2346387",
+     "dish:fattoush|Lebanon",
+     "usda:173444",
+     "dish:sfeeha|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u112",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mjadara safra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:mjadara safra|Lebanon",
+     "dish:zarb|Jordan",
+     "dish:mujadara|Lebanon",
+     "dish:mjadara hamra|Lebanon",
+     "dish:sfiha|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:170431",
+     "usda:171372",
+     "usda:174272",
+     "usda:168106",
+     "usda:172452"
+    ],
+    "dish_dist": 0.05054775787924293,
+    "usda_dist": 0.08494699634382719,
+    "candidates": [
+     "dish:mjadara safra|Lebanon",
+     "usda:170431",
+     "dish:zarb|Jordan",
+     "usda:171372",
+     "dish:mujadara|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u116",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shakshouka|Tunisia",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shakshouka|Tunisia",
+     "dish:shimmya|Tunisia",
+     "dish:shish barak|Lebanon",
+     "dish:hawawshi|Egypt",
+     "dish:kafta mishwiye|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173777",
+     "usda:173776",
+     "usda:170281",
+     "usda:171372",
+     "usda:169642"
+    ],
+    "dish_dist": 0.2598243607606131,
+    "usda_dist": 0.5155681772100362,
+    "candidates": [
+     "dish:shakshouka|Tunisia",
+     "usda:173777",
+     "dish:shimmya|Tunisia",
+     "usda:173776",
+     "dish:shish barak|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u117",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mhalabiye bil shair|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:mhalabiye bil shair|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:sambousek bi jibneh|Lebanon",
+     "dish:bint al sahn|Yemen",
+     "dish:kaak bi ajweh|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172666",
+     "usda:171372",
+     "usda:173777",
+     "usda:168106",
+     "usda:172463"
+    ],
+    "dish_dist": 0.25451107744713586,
+    "usda_dist": 0.3903841734255482,
+    "candidates": [
+     "dish:mhalabiye bil shair|Lebanon",
+     "usda:172666",
+     "dish:lahm bil-basal|Lebanon",
+     "usda:171372",
+     "dish:sambousek bi jibneh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u118",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sujuk sandwich|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:raheb sandwich|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:jajik sandwich|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173305",
+     "usda:170297",
+     "usda:170296",
+     "usda:167598",
+     "usda:168041"
+    ],
+    "dish_dist": 0.14245319671983925,
+    "usda_dist": 0.22487077995774896,
+    "candidates": [
+     "dish:sujuk sandwich|Lebanon",
+     "usda:173305",
+     "dish:awarma sandwich|Lebanon",
+     "usda:170297",
+     "dish:raheb sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u123",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:169718",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:pasta alfredo|Lebanon",
+     "dish:zaatar sticks|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:zaatar and labneh wrap|Lebanon",
+     "dish:msemen|Morocco"
+    ],
+    "usda_top5": [
+     "usda:169718",
+     "usda:170676",
+     "usda:173172",
+     "usda:168888",
+     "usda:170772"
+    ],
+    "dish_dist": 0.6094897598977279,
+    "usda_dist": 0.5517359519114455,
+    "candidates": [
+     "dish:pasta alfredo|Lebanon",
+     "usda:169718",
+     "dish:zaatar sticks|Lebanon",
+     "usda:170676",
+     "dish:lahm bil-basal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u124",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:bint al sahn|Yemen",
+     "dish:fatayer bi sabanekh|Lebanon",
+     "dish:manakish zaatar|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172666",
+     "usda:171372",
+     "usda:168106",
+     "usda:174272",
+     "usda:172927"
+    ],
+    "dish_dist": 0.17587591023046412,
+    "usda_dist": 0.24178032932915183,
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "usda:172666",
+     "dish:kaak bi ajweh|Lebanon",
+     "usda:171372",
+     "dish:bint al sahn|Yemen"
+    ]
+   }
+  },
+  {
+   "id": "u125",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shanklish with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shanklish with olive oil|Lebanon",
+     "dish:okra stew with olive oil|Lebanon",
+     "dish:ful with olive oil and bread|Lebanon",
+     "dish:egg fried with olive oil|Lebanon",
+     "dish:pasta alfredo|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171443",
+     "usda:167737",
+     "usda:174541",
+     "usda:171413",
+     "usda:173570"
+    ],
+    "dish_dist": 0.25908006395554806,
+    "usda_dist": 0.36084489350995164,
+    "candidates": [
+     "dish:shanklish with olive oil|Lebanon",
+     "usda:171443",
+     "dish:okra stew with olive oil|Lebanon",
+     "usda:167737",
+     "dish:ful with olive oil and bread|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u126",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:boiled eggs with bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:boiled eggs with bread|Lebanon",
+     "dish:eggplant dip|Lebanon",
+     "dish:egg fried with olive oil|Lebanon",
+     "dish:egg with cheddar and oatmeal bread|Lebanon",
+     "dish:spinach stew|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173424",
+     "usda:169904",
+     "usda:169229",
+     "usda:172187",
+     "usda:169352"
+    ],
+    "dish_dist": 0.1602455596898048,
+    "usda_dist": 0.16041429588840372,
+    "candidates": [
+     "dish:boiled eggs with bread|Lebanon",
+     "usda:173424",
+     "dish:eggplant dip|Lebanon",
+     "usda:169904",
+     "dish:egg fried with olive oil|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u127",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:masoob|Yemen",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:masoob|Yemen",
+     "dish:masgouf|Iraq",
+     "dish:zaatar and labneh wrap|Lebanon",
+     "dish:grilled halloumi wrap|Lebanon",
+     "dish:msemen|Morocco"
+    ],
+    "usda_top5": [
+     "usda:168150",
+     "usda:174556",
+     "usda:169387",
+     "usda:169702",
+     "usda:169274"
+    ],
+    "dish_dist": 0.4849570324364786,
+    "usda_dist": 0.5843207770931298,
+    "candidates": [
+     "dish:masoob|Yemen",
+     "usda:168150",
+     "dish:masgouf|Iraq",
+     "usda:174556",
+     "dish:zaatar and labneh wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u128",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:masoob|Yemen",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:masoob|Yemen",
+     "dish:masgouf|Iraq",
+     "dish:hamam mahshi|Egypt",
+     "dish:manakish zaatar|Lebanon",
+     "dish:samboosa|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173578",
+     "usda:169829",
+     "usda:170340",
+     "usda:167763",
+     "usda:168106"
+    ],
+    "dish_dist": 0.4425537255376597,
+    "usda_dist": 0.5096286263172389,
+    "candidates": [
+     "dish:masoob|Yemen",
+     "usda:173578",
+     "dish:masgouf|Iraq",
+     "usda:169829",
+     "dish:hamam mahshi|Egypt"
+    ]
+   }
+  },
+  {
+   "id": "u129",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi ajweh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:tepsi baytinijan|Iraq",
+     "dish:mujadara|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:bint al sahn|Yemen"
+    ],
+    "usda_top5": [
+     "usda:168106",
+     "usda:171372",
+     "usda:170431",
+     "usda:174272",
+     "usda:172452"
+    ],
+    "dish_dist": 0.09992551331452404,
+    "usda_dist": 0.17318515710402937,
+    "candidates": [
+     "dish:kaak bi ajweh|Lebanon",
+     "usda:168106",
+     "dish:tepsi baytinijan|Iraq",
+     "usda:171372",
+     "dish:mujadara|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u138",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shanklish salad|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shanklish salad|Lebanon",
+     "dish:roca salad|Lebanon",
+     "dish:greek salad|Lebanon",
+     "dish:quinoa salad|Lebanon",
+     "dish:tuna salad|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:173866",
+     "usda:169056",
+     "usda:169875",
+     "usda:171416",
+     "usda:171044"
+    ],
+    "dish_dist": 0.14209773771575207,
+    "usda_dist": 0.16536373444454333,
+    "candidates": [
+     "dish:shanklish salad|Lebanon",
+     "usda:173866",
+     "dish:roca salad|Lebanon",
+     "usda:169056",
+     "dish:greek salad|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u143",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shawarma|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:shawarma|Egypt",
+     "dish:sayadiya|Egypt",
+     "dish:kubba halabiya|Syria",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:mhalabiye bil shair|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172463",
+     "usda:172464",
+     "usda:173786",
+     "usda:173784",
+     "usda:174292"
+    ],
+    "dish_dist": 0.29137122882986366,
+    "usda_dist": 0.33653404289492883,
+    "candidates": [
+     "dish:shawarma|Egypt",
+     "usda:172463",
+     "dish:sayadiya|Egypt",
+     "usda:172464",
+     "dish:kubba halabiya|Syria"
+    ]
+   }
+  },
+  {
+   "id": "u144",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:170726",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:french fries sandwich|Lebanon",
+     "dish:fried cheese sambousek|Lebanon",
+     "dish:fried meat sambousek|Lebanon",
+     "dish:akkawi cheese pan-fried|Lebanon",
+     "dish:chicken burger with potato|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:170726",
+     "usda:167672",
+     "usda:170721",
+     "usda:169833",
+     "usda:169836"
+    ],
+    "dish_dist": 0.23802256083194906,
+    "usda_dist": 0.17419400409845254,
+    "candidates": [
+     "dish:french fries sandwich|Lebanon",
+     "usda:170726",
+     "dish:fried cheese sambousek|Lebanon",
+     "usda:167672",
+     "dish:fried meat sambousek|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u145",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:batata harra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:batata harra|Lebanon",
+     "dish:shawarma|Egypt",
+     "dish:beef shawarma wrap|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:chicken shawarma plate|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:175029",
+     "usda:171240",
+     "usda:168854",
+     "usda:167943",
+     "usda:172739"
+    ],
+    "dish_dist": 0.26375686813186194,
+    "usda_dist": 0.33041206115731947,
+    "candidates": [
+     "dish:batata harra|Lebanon",
+     "usda:175029",
+     "dish:shawarma|Egypt",
+     "usda:171240",
+     "dish:beef shawarma wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u148",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:qursan|Saudi Arabia",
+     "dish:hawawshi|Egypt",
+     "dish:kafta mishwiye|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:170071",
+     "usda:170073",
+     "usda:168432",
+     "usda:169401",
+     "usda:172452"
+    ],
+    "dish_dist": 0.34835340352027055,
+    "usda_dist": 0.46786748737474937,
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "usda:170071",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "usda:170073",
+     "dish:qursan|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u155",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:baklava|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:znoud el sit|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168106",
+     "usda:171372",
+     "usda:170431",
+     "usda:172452",
+     "usda:174272"
+    ],
+    "dish_dist": 0.16243331207383682,
+    "usda_dist": 0.2311200574635922,
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "usda:168106",
+     "dish:baklava|Lebanon",
+     "usda:171372",
+     "dish:sahlab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u156",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:167577",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:pasta alfredo|Lebanon",
+     "dish:masoob|Yemen",
+     "dish:moussaka|Lebanon",
+     "dish:makanek|Lebanon",
+     "dish:osmalliye bil ashta|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:167577",
+     "usda:168819",
+     "usda:746771",
+     "usda:168872",
+     "usda:170676"
+    ],
+    "dish_dist": 0.4805905078468249,
+    "usda_dist": 0.4646825024794262,
+    "candidates": [
+     "dish:pasta alfredo|Lebanon",
+     "usda:167577",
+     "dish:masoob|Yemen",
+     "usda:168819",
+     "dish:moussaka|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u157",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:171428",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:pasta alfredo|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:brik|Tunisia",
+     "dish:gursan|Saudi Arabia",
+     "dish:koshari|Egypt"
+    ],
+    "usda_top5": [
+     "usda:171428",
+     "usda:173563",
+     "usda:170676",
+     "usda:168106",
+     "usda:171042"
+    ],
+    "dish_dist": 0.35938865765267947,
+    "usda_dist": 0.3418649387092785,
+    "candidates": [
+     "dish:pasta alfredo|Lebanon",
+     "usda:171428",
+     "dish:lahm bil-basal|Lebanon",
+     "usda:173563",
+     "dish:brik|Tunisia"
+    ]
+   }
+  },
+  {
+   "id": "u158",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:batata harra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:batata harra|Lebanon",
+     "dish:potato kibbeh|Lebanon",
+     "dish:makanek|Lebanon",
+     "dish:riz bi haleeb|Lebanon",
+     "dish:baked potato|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:170072",
+     "usda:170551",
+     "usda:171181",
+     "usda:169305",
+     "usda:170036"
+    ],
+    "dish_dist": 0.31883798909816397,
+    "usda_dist": 0.3694130102571318,
+    "candidates": [
+     "dish:batata harra|Lebanon",
+     "usda:170072",
+     "dish:potato kibbeh|Lebanon",
+     "usda:170551",
+     "dish:makanek|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u159",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kousa mahshi|Lebanon",
+     "dish:kafta mishwiye|Lebanon",
+     "dish:riz bi khalta|Egypt",
+     "dish:kahi|Iraq"
+    ],
+    "usda_top5": [
+     "usda:168424",
+     "usda:168154",
+     "usda:170073",
+     "usda:175083",
+     "usda:172452"
+    ],
+    "dish_dist": 0.24677479017552095,
+    "usda_dist": 0.4851364705479564,
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "usda:168424",
+     "dish:kousa mahshi|Lebanon",
+     "usda:168154",
+     "dish:kafta mishwiye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u160",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sahlab|Lebanon",
+     "dish:saleeg|Saudi Arabia",
+     "dish:ayran|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:sfiha|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:168106",
+     "usda:171831",
+     "usda:174272",
+     "usda:171372"
+    ],
+    "dish_dist": 0.2432801611821056,
+    "usda_dist": 0.2859047811121256,
+    "candidates": [
+     "dish:sahlab|Lebanon",
+     "usda:172452",
+     "dish:saleeg|Saudi Arabia",
+     "usda:168106",
+     "dish:ayran|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u161",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:mujadara|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:saleeg|Saudi Arabia",
+     "dish:amba|Iraq",
+     "dish:fattah|Egypt"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:174272",
+     "usda:171372",
+     "usda:170431",
+     "usda:168106"
+    ],
+    "dish_dist": 0.24702863729094993,
+    "usda_dist": 0.3316163709527601,
+    "candidates": [
+     "dish:mujadara|Lebanon",
+     "usda:172452",
+     "dish:sahlab|Lebanon",
+     "usda:174272",
+     "dish:saleeg|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u162",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi ajweh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:bint al sahn|Yemen",
+     "dish:sambousek bi jibneh|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:172666",
+     "usda:170431",
+     "usda:172452",
+     "usda:174272"
+    ],
+    "dish_dist": 0.13452829536815292,
+    "usda_dist": 0.2118019621451479,
+    "candidates": [
+     "dish:kaak bi ajweh|Lebanon",
+     "usda:171372",
+     "dish:mjadara safra|Lebanon",
+     "usda:172666",
+     "dish:lahm bil-basal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u165",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:riz bi khalta|Egypt",
+     "dish:qursan|Saudi Arabia",
+     "dish:kubba halabiya|Syria",
+     "dish:kibbeh zghartawiye|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168424",
+     "usda:167758",
+     "usda:172452",
+     "usda:169387",
+     "usda:170073"
+    ],
+    "dish_dist": 0.27126608644826644,
+    "usda_dist": 0.4092795205104741,
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "usda:168424",
+     "dish:riz bi khalta|Egypt",
+     "usda:167758",
+     "dish:qursan|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u166",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:172666",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:kleeja|Saudi Arabia",
+     "dish:awarma manoushe|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:murtabak|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:172666",
+     "usda:173477",
+     "usda:171372",
+     "usda:168106",
+     "usda:174272"
+    ],
+    "dish_dist": 0.4961960445070328,
+    "usda_dist": 0.45907378755022044,
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "usda:172666",
+     "dish:kleeja|Saudi Arabia",
+     "usda:173477",
+     "dish:awarma manoushe|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u167",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sahlab|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:zarb|Jordan",
+     "dish:mujadara|Lebanon",
+     "dish:bint al sahn|Yemen"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:168106",
+     "usda:170431",
+     "usda:172452",
+     "usda:174272"
+    ],
+    "dish_dist": 0.10535419591807271,
+    "usda_dist": 0.15119230012306784,
+    "candidates": [
+     "dish:sahlab|Lebanon",
+     "usda:171372",
+     "dish:sfiha|Lebanon",
+     "usda:168106",
+     "dish:zarb|Jordan"
+    ]
+   }
+  },
+  {
+   "id": "u168",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:jalamah|Saudi Arabia",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:jalamah|Saudi Arabia",
+     "dish:sahlab|Lebanon",
+     "dish:bint al sahn|Yemen",
+     "dish:halawet el jibn|Syria",
+     "dish:znoud el sit|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:170431",
+     "usda:171372",
+     "usda:168106",
+     "usda:174272"
+    ],
+    "dish_dist": 0.1610275035943023,
+    "usda_dist": 0.2408585459754632,
+    "candidates": [
+     "dish:jalamah|Saudi Arabia",
+     "usda:172452",
+     "dish:sahlab|Lebanon",
+     "usda:170431",
+     "dish:bint al sahn|Yemen"
+    ]
+   }
+  },
+  {
+   "id": "u169",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:saleeg|Saudi Arabia",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:saleeg|Saudi Arabia",
+     "dish:sahlab|Lebanon",
+     "dish:barazek|Syria",
+     "dish:mujadara|Lebanon",
+     "dish:osmalliye|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:170431",
+     "usda:171372",
+     "usda:168106",
+     "usda:172452",
+     "usda:174272"
+    ],
+    "dish_dist": 0.318198110707439,
+    "usda_dist": 0.38197435399363555,
+    "candidates": [
+     "dish:saleeg|Saudi Arabia",
+     "usda:170431",
+     "dish:sahlab|Lebanon",
+     "usda:171372",
+     "dish:barazek|Syria"
+    ]
+   }
+  },
+  {
+   "id": "u170",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:riz bi haleeb|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:riz bi haleeb|Lebanon",
+     "dish:riz bi dfeen|Lebanon",
+     "dish:tawook with rice|Lebanon",
+     "dish:rice and meat|Lebanon",
+     "dish:rice with yogurt|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:168897",
+     "usda:169726",
+     "usda:173161",
+     "usda:167966",
+     "usda:169713"
+    ],
+    "dish_dist": 0.06355345575767812,
+    "usda_dist": 0.2685358285826668,
+    "candidates": [
+     "dish:riz bi haleeb|Lebanon",
+     "usda:168897",
+     "dish:riz bi dfeen|Lebanon",
+     "usda:169726",
+     "dish:tawook with rice|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u173",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:sahlab|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:osmalliye|Lebanon",
+     "dish:saleeg|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:171372",
+     "usda:172452",
+     "usda:168106",
+     "usda:174272",
+     "usda:170431"
+    ],
+    "dish_dist": 0.18659120907221283,
+    "usda_dist": 0.2109931042802632,
+    "candidates": [
+     "dish:sahlab|Lebanon",
+     "usda:171372",
+     "dish:mujadara|Lebanon",
+     "usda:172452",
+     "dish:sfiha|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u174",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kubba halabiya|Syria",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:riz bi khalta|Egypt"
+    ],
+    "usda_top5": [
+     "usda:172468",
+     "usda:174292",
+     "usda:175236",
+     "usda:172464",
+     "usda:175235"
+    ],
+    "dish_dist": 0.4149674430608179,
+    "usda_dist": 0.463775963728859,
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "usda:172468",
+     "dish:kubba halabiya|Syria",
+     "usda:174292",
+     "dish:lahm bil-basal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u175",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:amba|Iraq",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:amba|Iraq",
+     "dish:ayran|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:sayadiya|Egypt",
+     "dish:mugalgal|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:174272",
+     "usda:168106",
+     "usda:171372",
+     "usda:170431"
+    ],
+    "dish_dist": 0.220615976869458,
+    "usda_dist": 0.3085375665537552,
+    "candidates": [
+     "dish:amba|Iraq",
+     "usda:172452",
+     "dish:ayran|Lebanon",
+     "usda:174272",
+     "dish:ma'amoul|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u176",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:baklava|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:baklava|Lebanon",
+     "dish:biryani|Lebanon",
+     "dish:kubba halabiya|Syria",
+     "dish:sayadiya|Egypt",
+     "dish:mugalgal|Saudi Arabia"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:174272",
+     "usda:168106",
+     "usda:171372",
+     "usda:169387"
+    ],
+    "dish_dist": 0.20779984253777684,
+    "usda_dist": 0.34659859735116416,
+    "candidates": [
+     "dish:baklava|Lebanon",
+     "usda:172452",
+     "dish:biryani|Lebanon",
+     "usda:174272",
+     "dish:kubba halabiya|Syria"
+    ]
+   }
+  },
+  {
+   "id": "u178",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:mafroukeh|Lebanon",
+     "dish:maqluba|Lebanon",
+     "dish:makhlama|Iraq",
+     "dish:kousa mahshi b khodra|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:172452",
+     "usda:171959",
+     "usda:169387",
+     "usda:169274",
+     "usda:168106"
+    ],
+    "dish_dist": 0.36571902628930797,
+    "usda_dist": 0.568655998643527,
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "usda:172452",
+     "dish:mafroukeh|Lebanon",
+     "usda:171959",
+     "dish:maqluba|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u179",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:masoob|Yemen",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:masoob|Yemen",
+     "dish:kousa mahshi|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:msemen|Morocco",
+     "dish:maqluba|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:175220",
+     "usda:170676",
+     "usda:173840",
+     "usda:169274",
+     "usda:169909"
+    ],
+    "dish_dist": 0.38240591613167974,
+    "usda_dist": 0.5418514709479079,
+    "candidates": [
+     "dish:masoob|Yemen",
+     "usda:175220",
+     "dish:kousa mahshi|Lebanon",
+     "usda:170676",
+     "dish:ma'amoul|Saudi Arabia"
+    ]
+   }
+  },
+  {
+   "id": "u180",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:masoob|Yemen",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "dish_top5": [
+     "dish:masoob|Yemen",
+     "dish:kousa mahshi|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:msemen|Morocco",
+     "dish:maqluba|Lebanon"
+    ],
+    "usda_top5": [
+     "usda:169718",
+     "usda:170772",
+     "usda:170676",
+     "usda:171852",
+     "usda:173544"
+    ],
+    "dish_dist": 0.45719742697389865,
+    "usda_dist": 0.5704424995837933,
+    "candidates": [
+     "dish:masoob|Yemen",
+     "usda:169718",
+     "dish:kousa mahshi|Lebanon",
+     "usda:170772",
+     "dish:ma'amoul|Saudi Arabia"
+    ]
+   }
+  }
+ ]
+}
