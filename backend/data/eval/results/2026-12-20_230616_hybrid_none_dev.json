@@ -1,0 +1,7707 @@
+{
+ "run": "2026-12-20_230616_hybrid_none_dev",
+ "date": "2026-12-20T23:06:16+00:00",
+ "git_commit": "dfbfa6d",
+ "system": "hybrid",
+ "provider": "none",
+ "model": "none",
+ "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+ "retrieval": {
+  "rrf_k": 60,
+  "pool": 20,
+  "min_trigram": 0.2,
+  "w_exact": 3.0,
+  "w_trigram": 1.0,
+  "w_vector": 1.0,
+  "country_boost": 1.0
+ },
+ "split": "dev",
+ "note": "hybrid retrieval",
+ "seconds": 14.1,
+ "eval_data_sha": "29f04566fec0",
+ "summary": {
+  "overall": {
+   "cases": 108,
+   "case_accuracy_strict": 0.3804,
+   "item_accuracy_strict": 0.3535,
+   "strict_cases": 92,
+   "case_accuracy_lenient": 0.3241,
+   "item_accuracy_lenient": 0.2966,
+   "estimated_cases": 16,
+   "estimated_accuracy_lenient": 0.0,
+   "estimated_rate": 0.0,
+   "item_count_accuracy": 0.9167,
+   "recall_at_5": 0.4746,
+   "recall_cases": 59,
+   "errors": 0
+  },
+  "by_tag": {
+   "family": {
+    "cases": 30,
+    "case_accuracy_strict": 0.5667,
+    "item_accuracy_strict": 0.5152,
+    "strict_cases": 30,
+    "case_accuracy_lenient": 0.5667,
+    "item_accuracy_lenient": 0.5152,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.9,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "generic": {
+    "cases": 30,
+    "case_accuracy_strict": 0.5667,
+    "item_accuracy_strict": 0.5152,
+    "strict_cases": 30,
+    "case_accuracy_lenient": 0.5667,
+    "item_accuracy_lenient": 0.5152,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.9,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "ingredient": {
+    "cases": 9,
+    "case_accuracy_strict": 0.0,
+    "item_accuracy_strict": 0.0,
+    "strict_cases": 9,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 1.0,
+    "recall_at_5": 0.1111,
+    "recall_cases": 9,
+    "errors": 0
+   },
+   "modification": {
+    "cases": 6,
+    "case_accuracy_strict": 0.4,
+    "item_accuracy_strict": 0.4,
+    "strict_cases": 5,
+    "case_accuracy_lenient": 0.3333,
+    "item_accuracy_lenient": 0.2857,
+    "estimated_cases": 1,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.8333,
+    "recall_at_5": 0.0,
+    "recall_cases": 2,
+    "errors": 0
+   },
+   "multi": {
+    "cases": 10,
+    "case_accuracy_strict": 0.0,
+    "item_accuracy_strict": 0.0,
+    "strict_cases": 7,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 3,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.1,
+    "recall_at_5": 0.0,
+    "recall_cases": 1,
+    "errors": 0
+   },
+   "not_in_db": {
+    "cases": 16,
+    "case_accuracy_strict": null,
+    "item_accuracy_strict": null,
+    "strict_cases": 0,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 16,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.8125,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "quantity": {
+    "cases": 18,
+    "case_accuracy_strict": 0.0667,
+    "item_accuracy_strict": 0.0588,
+    "strict_cases": 15,
+    "case_accuracy_lenient": 0.0556,
+    "item_accuracy_lenient": 0.0476,
+    "estimated_cases": 3,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.8333,
+    "recall_at_5": 0.3846,
+    "recall_cases": 13,
+    "errors": 0
+   },
+   "spelling": {
+    "cases": 4,
+    "case_accuracy_strict": 0.0,
+    "item_accuracy_strict": 0.0,
+    "strict_cases": 4,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 1.0,
+    "recall_at_5": 0.25,
+    "recall_cases": 4,
+    "errors": 0
+   },
+   "typo": {
+    "cases": 14,
+    "case_accuracy_strict": 0.3846,
+    "item_accuracy_strict": 0.3571,
+    "strict_cases": 13,
+    "case_accuracy_lenient": 0.3571,
+    "item_accuracy_lenient": 0.3333,
+    "estimated_cases": 1,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.0,
+    "item_count_accuracy": 0.9286,
+    "recall_at_5": 0.7,
+    "recall_cases": 10,
+    "errors": 0
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "m001",
+   "split": "dev",
+   "tags": [
+    "spelling"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:sujuk sandwich|Lebanon",
+      0.0487,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0482,
+      {
+       "trigram": 1,
+       "vector": 5
+      }
+     ],
+     [
+      "dish:raheb sandwich|Lebanon",
+      0.0472,
+      {
+       "trigram": 6,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:awarma sandwich|Lebanon",
+      0.047,
+      {
+       "trigram": 9,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:tuna sandwich|Lebanon",
+      0.0468,
+      {
+       "trigram": 2,
+       "vector": 10
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:sujuk sandwich|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:raheb sandwich|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:tuna sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m002",
+   "split": "dev",
+   "tags": [
+    "spelling"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:fattoush|Lebanon",
+      0.0484,
+      {
+       "trigram": 3,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:falafel plate|Lebanon",
+      0.0477,
+      {
+       "trigram": 7,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:falafel wrap|Lebanon",
+      0.0472,
+      {
+       "trigram": 6,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:falafel burger|Lebanon",
+      0.047,
+      {
+       "trigram": 8,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:chicken fajita wrap|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:fattoush|Lebanon",
+     "dish:falafel plate|Lebanon",
+     "dish:falafel wrap|Lebanon",
+     "dish:falafel burger|Lebanon",
+     "dish:chicken fajita wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m003",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0487,
+      {
+       "trigram": 1,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:jajik sandwich|Lebanon",
+      0.0487,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:sujuk sandwich|Lebanon",
+      0.0484,
+      {
+       "trigram": 4,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:tuna sandwich|Lebanon",
+      0.047,
+      {
+       "trigram": 3,
+       "vector": 8
+      }
+     ],
+     [
+      "dish:liver sandwich|Lebanon",
+      0.0467,
+      {
+       "trigram": 5,
+       "vector": 7
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta sandwich|Lebanon",
+     "dish:jajik sandwich|Lebanon",
+     "dish:sujuk sandwich|Lebanon",
+     "dish:tuna sandwich|Lebanon",
+     "dish:liver sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m004",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0489,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:sujuk sandwich|Lebanon",
+      0.0487,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:tuna sandwich|Lebanon",
+      0.0472,
+      {
+       "trigram": 2,
+       "vector": 8
+      }
+     ],
+     [
+      "dish:jajik sandwich|Lebanon",
+      0.0472,
+      {
+       "trigram": 7,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:liver sandwich|Lebanon",
+      0.0469,
+      {
+       "trigram": 4,
+       "vector": 7
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta sandwich|Lebanon",
+     "dish:sujuk sandwich|Lebanon",
+     "dish:tuna sandwich|Lebanon",
+     "dish:jajik sandwich|Lebanon",
+     "dish:liver sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m005",
+   "split": "dev",
+   "tags": [
+    "spelling",
+    "modification"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken burger with potato|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:chicken burger with potato|Lebanon",
+      0.0484,
+      {
+       "trigram": 1,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0484,
+      {
+       "trigram": 4,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:sujuk sandwich|Lebanon",
+      0.0477,
+      {
+       "trigram": 6,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:french fries sandwich|Lebanon",
+      0.0468,
+      {
+       "trigram": 3,
+       "vector": 9
+      }
+     ],
+     [
+      "dish:awarma sandwich|Lebanon",
+      0.0464,
+      {
+       "trigram": 11,
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:chicken burger with potato|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:sujuk sandwich|Lebanon",
+     "dish:french fries sandwich|Lebanon",
+     "dish:awarma sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m006",
+   "split": "dev",
+   "tags": [
+    "spelling",
+    "modification"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:french fries sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:french fries sandwich|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0484,
+      {
+       "trigram": 2,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:sujuk sandwich|Lebanon",
+      0.0472,
+      {
+       "trigram": 6,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:awarma sandwich|Lebanon",
+      0.0467,
+      {
+       "trigram": 4,
+       "vector": 8
+      }
+     ],
+     [
+      "dish:tuna sandwich|Lebanon",
+      0.0459,
+      {
+       "trigram": 5,
+       "vector": 11
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:french fries sandwich|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:sujuk sandwich|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:tuna sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m007",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shawarma|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shawarma|Egypt",
+      0.082,
+      {
+       "exact": 1,
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.046,
+      {
+       "trigram": 7,
+       "vector": 8
+      }
+     ],
+     [
+      "dish:shawarma pizza|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:beef shawarma wrap|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:chicken shawarma wrap|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shawarma|Egypt",
+     "dish:awarma manoushe|Lebanon",
+     "dish:shawarma pizza|Lebanon",
+     "dish:beef shawarma wrap|Lebanon",
+     "dish:chicken shawarma wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m013",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:kaak bil mahalabia|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ],
+     [
+      "dish:rashi bil-burghul|Lebanon",
+      0.0318,
+      {
+       "trigram": 5
+      }
+     ],
+     [
+      "dish:shuwa|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kaak bil mahalabia|Lebanon",
+     "dish:rashi bil-burghul|Lebanon",
+     "dish:shuwa|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m017",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 3,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:turkey with cheddar|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:turkey with cheddar|Lebanon",
+      0.0487,
+      {
+       "trigram": 1,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:boiled eggs with bread|Lebanon",
+      0.0487,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:egg with cheddar and oatmeal bread|Lebanon",
+      0.0487,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:rice with chicken and salad|Lebanon",
+      0.0467,
+      {
+       "trigram": 4,
+       "vector": 8
+      }
+     ],
+     [
+      "dish:egg fried with olive oil|Lebanon",
+      0.0461,
+      {
+       "trigram": 10,
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:turkey with cheddar|Lebanon",
+     "dish:boiled eggs with bread|Lebanon",
+     "dish:egg with cheddar and oatmeal bread|Lebanon",
+     "dish:rice with chicken and salad|Lebanon",
+     "dish:egg fried with olive oil|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m019",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fatteh with chickpeas|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:fatteh with chickpeas|Lebanon",
+      0.0487,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:chickpeas with olives and cucumber|Lebanon",
+      0.0484,
+      {
+       "trigram": 1,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:saj bread|Lebanon",
+      0.0477,
+      {
+       "trigram": 7,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:pita bread|Lebanon",
+      0.047,
+      {
+       "trigram": 8,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:cooked beef with bread|Lebanon",
+      0.0454,
+      {
+       "trigram": 10,
+       "vector": 8
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:fatteh with chickpeas|Lebanon",
+     "dish:chickpeas with olives and cucumber|Lebanon",
+     "dish:saj bread|Lebanon",
+     "dish:pita bread|Lebanon",
+     "dish:cooked beef with bread|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "m033",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shanklish with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shanklish with olive oil|Lebanon",
+      0.0487,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:okra stew with olive oil|Lebanon",
+      0.0487,
+      {
+       "trigram": 1,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:ful with olive oil and bread|Lebanon",
+      0.0481,
+      {
+       "trigram": 4,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:egg fried with olive oil|Lebanon",
+      0.0481,
+      {
+       "trigram": 2,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:chickpeas with olives and cucumber|Lebanon",
+      0.0457,
+      {
+       "trigram": 5,
+       "vector": 12
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shanklish with olive oil|Lebanon",
+     "dish:okra stew with olive oil|Lebanon",
+     "dish:ful with olive oil and bread|Lebanon",
+     "dish:egg fried with olive oil|Lebanon",
+     "dish:chickpeas with olives and cucumber|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u006",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mujadara|Lebanon",
+      0.0457,
+      {
+       "trigram": 4,
+       "vector": 13
+      }
+     ],
+     [
+      "dish:mjadara hamra|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:mjadara safra|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mujadara|Lebanon",
+     "dish:mjadara hamra|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:sahlab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u007",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mujadara|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:mjadara safra|Lebanon",
+      0.0468,
+      {
+       "trigram": 3,
+       "vector": 9
+      }
+     ],
+     [
+      "dish:mjadara hamra|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mujadara|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:mjadara hamra|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:sfiha|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u008",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mujadara|Lebanon",
+      0.0487,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:mjadara safra|Lebanon",
+      0.0477,
+      {
+       "trigram": 2,
+       "vector": 6
+      }
+     ],
+     [
+      "dish:mjadara hamra|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mujadara|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:mjadara hamra|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:sfiha|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u012",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:cheese manoushe|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:cheese manoushe|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:maqluba|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:sfeeha baalbak|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ],
+     [
+      "dish:baklava|Lebanon",
+      0.0311,
+      {
+       "vector": 8
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:cheese manoushe|Lebanon",
+     "dish:maqluba|Lebanon",
+     "dish:sfeeha baalbak|Lebanon",
+     "dish:baklava|Lebanon",
+     "dish:kousa mahshi|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u013",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta mishwiye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0489,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kabsa|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:sfeeha baalbak|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta mishwiye|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kabsa|Lebanon",
+     "dish:sfeeha baalbak|Lebanon",
+     "dish:kousa mahshi|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u015",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:molokhia with chicken|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:molokhia with chicken|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ],
+     [
+      "dish:luqaimat|Lebanon",
+      0.0307,
+      {
+       "vector": 10
+      }
+     ],
+     [
+      "dish:mhalabiye|Lebanon",
+      0.0305,
+      {
+       "vector": 11
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0303,
+      {
+       "vector": 12
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:molokhia with chicken|Lebanon",
+     "dish:kousa mahshi|Lebanon",
+     "dish:luqaimat|Lebanon",
+     "dish:mhalabiye|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u016",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:moussaka|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:moussaka|Lebanon",
+      0.0487,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:molokhia with chicken|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:monk's kibbeh|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:moussaka|Lebanon",
+     "dish:molokhia with chicken|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:monk's kibbeh|Lebanon",
+     "dish:kousa mahshi|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u017",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:luqaimat|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:luqaimat|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ],
+     [
+      "dish:osmalliye|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ],
+     [
+      "dish:mhalabiye|Lebanon",
+      0.0311,
+      {
+       "vector": 8
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:luqaimat|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:osmalliye|Lebanon",
+     "dish:mhalabiye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u018",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mulukhiyah|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mulukhiyah|Egypt",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kebbeh labanieh|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:loubieh bi zeit|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:kibbeh bil sanieh|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ],
+     [
+      "dish:mafroukeh|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mulukhiyah|Egypt",
+     "dish:kebbeh labanieh|Lebanon",
+     "dish:loubieh bi zeit|Lebanon",
+     "dish:kibbeh bil sanieh|Lebanon",
+     "dish:mafroukeh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u019",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:luqaimat|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:luqaimat|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mutabbal|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:osmalliye|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0307,
+      {
+       "vector": 10
+      }
+     ],
+     [
+      "dish:osmalliye bil ashta|Lebanon",
+      0.0305,
+      {
+       "vector": 11
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:luqaimat|Lebanon",
+     "dish:mutabbal|Lebanon",
+     "dish:osmalliye|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:osmalliye bil ashta|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u020",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kibbeh nayyeh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kibbeh nayyeh|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:luqaimat|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mhalabiyeh with pistachios|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:mutabbal|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kibbeh nayyeh|Lebanon",
+     "dish:luqaimat|Lebanon",
+     "dish:mhalabiyeh with pistachios|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:mutabbal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u021",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kaak bi ajweh|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:osmalliye bil ashta|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:fatayer bi sabanekh|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:mhalabiye bil shair|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:osmalliye bil ashta|Lebanon",
+     "dish:fatayer bi sabanekh|Lebanon",
+     "dish:mhalabiye bil shair|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u022",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shorbet djaj|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shorbet djaj|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:zaatar manoushe|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:fattet batinjan|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shorbet djaj|Lebanon",
+     "dish:zaatar manoushe|Lebanon",
+     "dish:awarma manoushe|Lebanon",
+     "dish:fattet batinjan|Lebanon",
+     "dish:mujadara|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u023",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:riz bi dfeen|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:riz bi dfeen|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:tawook with rice|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:rice with green fava beans|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:riz bi haleeb|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ],
+     [
+      "dish:rice with vermicelli|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:riz bi dfeen|Lebanon",
+     "dish:tawook with rice|Lebanon",
+     "dish:rice with green fava beans|Lebanon",
+     "dish:riz bi haleeb|Lebanon",
+     "dish:rice with vermicelli|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u024",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:warak enab|Lebanon",
+      0.0484,
+      {
+       "trigram": 1,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:atayef with ashta|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:osmalliye bil ashta|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:warak enab|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:atayef with ashta|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:osmalliye bil ashta|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u025",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:warak enab|Lebanon",
+      0.0489,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0482,
+      {
+       "trigram": 5,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:fatayer bi lahmeh|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:sabanekh bi lahmeh|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:sambousek bi lahmeh|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:warak enab|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:fatayer bi lahmeh|Lebanon",
+     "dish:sabanekh bi lahmeh|Lebanon",
+     "dish:sambousek bi lahmeh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u026",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:warak enab|Lebanon",
+      0.0489,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:osmalliye|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:warak enab|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:osmalliye|Lebanon",
+     "dish:mujadara|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u027",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:warak enab|Lebanon",
+      0.0487,
+      {
+       "trigram": 1,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:atayef with ashta|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:biryani|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ],
+     [
+      "dish:mansaf|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:warak enab|Lebanon",
+     "dish:atayef with ashta|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:biryani|Lebanon",
+     "dish:mansaf|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u028",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:warak enab|Lebanon",
+      0.0477,
+      {
+       "trigram": 1,
+       "vector": 7
+      }
+     ],
+     [
+      "dish:atayef with ashta|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:mansaf|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:biryani|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:warak enab|Lebanon",
+     "dish:atayef with ashta|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:mansaf|Lebanon",
+     "dish:biryani|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u029",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:warak enab|Lebanon",
+      0.0487,
+      {
+       "trigram": 1,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:aish al saraya|Lebanon",
+      0.0487,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:atayef with ashta|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:shanklish with olive oil|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:mansaf|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:warak enab|Lebanon",
+     "dish:aish al saraya|Lebanon",
+     "dish:atayef with ashta|Lebanon",
+     "dish:shanklish with olive oil|Lebanon",
+     "dish:mansaf|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u030",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:vegetarian stuffed grape leaves|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:stuffed zucchini|Lebanon",
+      0.0484,
+      {
+       "trigram": 3,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:vegetarian stuffed zucchini|Lebanon",
+      0.0474,
+      {
+       "trigram": 4,
+       "vector": 5
+      }
+     ],
+     [
+      "usda:168575",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:maamoul with almonds|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:vegetarian stuffed grape leaves|Lebanon",
+     "dish:stuffed zucchini|Lebanon",
+     "dish:vegetarian stuffed zucchini|Lebanon",
+     "usda:168575",
+     "dish:maamoul with almonds|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u031",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "modification",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kaak bil mahalabia|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:zaatar sticks|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:zaatar and labneh wrap|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:kaak bil mahalabia|Lebanon",
+     "dish:zaatar sticks|Lebanon",
+     "dish:zaatar and labneh wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u032",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:batata harra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:batata harra|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:osmalliye bil ashta|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ],
+     [
+      "dish:kafta plate|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:batata harra|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:osmalliye bil ashta|Lebanon",
+     "dish:kafta plate|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u033",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fatayer bi lahmeh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:fatayer bi lahmeh|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:mjadara safra|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:sabanekh bi lahmeh|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:sambousek bi lahmeh|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:kaak bi ajweh|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:fatayer bi lahmeh|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:sabanekh bi lahmeh|Lebanon",
+     "dish:sambousek bi lahmeh|Lebanon",
+     "dish:kaak bi ajweh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u034",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:warak enab|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:jallab|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:luqaimat|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0311,
+      {
+       "vector": 8
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:warak enab|Lebanon",
+     "dish:jallab|Lebanon",
+     "dish:luqaimat|Lebanon",
+     "dish:lahm bil-basal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u035",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:fatayer bi lahmeh|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:mjadara safra|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:sabanekh bi lahmeh|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:fatayer bi lahmeh|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:sabanekh bi lahmeh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u036",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:jallab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:jallab|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:luqaimat|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ],
+     [
+      "dish:warak enab|Lebanon",
+      0.0305,
+      {
+       "vector": 11
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:jallab|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:luqaimat|Lebanon",
+     "dish:kousa mahshi|Lebanon",
+     "dish:warak enab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u037",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sfeeha baalbak|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:sfeeha baalbak|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.0459,
+      {
+       "trigram": 2,
+       "vector": 15
+      }
+     ],
+     [
+      "dish:baklava|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:baked potato|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:mhalabiye|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:sfeeha baalbak|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:baklava|Lebanon",
+     "dish:baked potato|Lebanon",
+     "dish:mhalabiye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u038",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sfeeha baalbak|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:sfeeha baalbak|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:baklava|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ],
+     [
+      "dish:fesenjan|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:sfeeha baalbak|Lebanon",
+     "dish:baklava|Lebanon",
+     "dish:kafta mishwiye|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:fesenjan|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u050",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta mishwiye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0487,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:shish barak|Lebanon",
+      0.0477,
+      {
+       "trigram": 6,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:shish tawook|Lebanon",
+      0.046,
+      {
+       "trigram": 7,
+       "vector": 8
+      }
+     ],
+     [
+      "dish:shish kebab|Lebanon",
+      0.0457,
+      {
+       "trigram": 4,
+       "vector": 13
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta mishwiye|Lebanon",
+     "dish:shish barak|Lebanon",
+     "dish:shish tawook|Lebanon",
+     "dish:shish kebab|Lebanon",
+     "dish:kafta sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u051",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta plate|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta plate|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:kafta mishwiye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u052",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta mishwiye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kafta plate|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta mishwiye|Lebanon",
+     "dish:kafta plate|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kousa mahshi|Lebanon",
+     "dish:kafta sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u061",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:bulgur with chicken|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:bulgur with chicken|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:molokhia with chicken|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:chicken fajita wrap|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:zaatar crusted chicken|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:chicken sandwich|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:bulgur with chicken|Lebanon",
+     "dish:molokhia with chicken|Lebanon",
+     "dish:chicken fajita wrap|Lebanon",
+     "dish:zaatar crusted chicken|Lebanon",
+     "dish:chicken sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u062",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:beef shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:beef shawarma wrap|Lebanon",
+      0.0484,
+      {
+       "trigram": 3,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:chicken shawarma wrap|Lebanon",
+      0.0474,
+      {
+       "trigram": 4,
+       "vector": 5
+      }
+     ],
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.046,
+      {
+       "trigram": 7,
+       "vector": 8
+      }
+     ],
+     [
+      "dish:mhalabiye bil shair|Lebanon",
+      0.0437,
+      {
+       "trigram": 10,
+       "vector": 17
+      }
+     ],
+     [
+      "dish:shawarma|Egypt",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:beef shawarma wrap|Lebanon",
+     "dish:chicken shawarma wrap|Lebanon",
+     "dish:awarma manoushe|Lebanon",
+     "dish:mhalabiye bil shair|Lebanon",
+     "dish:shawarma|Egypt"
+    ]
+   }
+  },
+  {
+   "id": "u063",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:chicken shawarma wrap|Lebanon",
+      0.0467,
+      {
+       "trigram": 1,
+       "vector": 12
+      }
+     ],
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.0431,
+      {
+       "trigram": 19,
+       "vector": 11
+      }
+     ],
+     [
+      "dish:chicken shawarma plate|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:shawarma|Egypt",
+      0.0323,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:shawarma pizza|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:chicken shawarma wrap|Lebanon",
+     "dish:awarma manoushe|Lebanon",
+     "dish:chicken shawarma plate|Lebanon",
+     "dish:shawarma|Egypt",
+     "dish:shawarma pizza|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u064",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shuwaa|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shuwaa|Lebanon",
+      0.0467,
+      {
+       "trigram": 8,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:shuwa|Lebanon",
+      0.0467,
+      {
+       "trigram": 7,
+       "vector": 5
+      }
+     ],
+     [
+      "dish:shish barak|Lebanon",
+      0.0452,
+      {
+       "trigram": 12,
+       "vector": 7
+      }
+     ],
+     [
+      "dish:sfeeha|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:awarma sandwich|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shuwaa|Lebanon",
+     "dish:shuwa|Lebanon",
+     "dish:shish barak|Lebanon",
+     "dish:sfeeha|Lebanon",
+     "dish:awarma sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u065",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:awarma manoushe|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.0427,
+      {
+       "trigram": 18,
+       "vector": 14
+      }
+     ],
+     [
+      "dish:shorbet adas|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:shorbet djaj|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:awarma sandwich|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:shortbread cookies|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:awarma manoushe|Lebanon",
+     "dish:shorbet adas|Lebanon",
+     "dish:shorbet djaj|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:shortbread cookies|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u087",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:awarma manoushe|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.0469,
+      {
+       "trigram": 7,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:chicken shawarma plate|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:shawarma pizza|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:shawarma|Egypt",
+      0.0323,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:awarma manoushe|Lebanon",
+     "dish:chicken shawarma plate|Lebanon",
+     "dish:shawarma pizza|Lebanon",
+     "dish:shawarma|Egypt",
+     "dish:sahlab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u088",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:chicken shawarma plate|Lebanon",
+      0.0489,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:shish tawook plate|Lebanon",
+      0.0489,
+      {
+       "trigram": 2,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:halloumi cheese plate|Lebanon",
+      0.0477,
+      {
+       "trigram": 5,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:kafta plate|Lebanon",
+      0.0472,
+      {
+       "trigram": 3,
+       "vector": 7
+      }
+     ],
+     [
+      "dish:shawarma pizza|Lebanon",
+      0.0469,
+      {
+       "trigram": 6,
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:chicken shawarma plate|Lebanon",
+     "dish:shish tawook plate|Lebanon",
+     "dish:halloumi cheese plate|Lebanon",
+     "dish:kafta plate|Lebanon",
+     "dish:shawarma pizza|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u089",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:sahlab|Lebanon",
+      0.0477,
+      {
+       "trigram": 1,
+       "vector": 7
+      }
+     ],
+     [
+      "dish:sfeeha|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mjadara safra|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:chicken sandwich|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:sahlab|Lebanon",
+     "dish:sfeeha|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:chicken sandwich|Lebanon",
+     "dish:sfiha|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u090",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lentil soup with lemon|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:lentil soup with lemon|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:freekeh soup|Lebanon",
+      0.0484,
+      {
+       "trigram": 2,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:zucchini soup|Lebanon",
+      0.0484,
+      {
+       "trigram": 3,
+       "vector": 2
+      }
+     ],
+     [
+      "usda:171549",
+      0.0325,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "usda:171577",
+      0.0325,
+      {
+       "trigram": 2,
+       "vector": 1
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:lentil soup with lemon|Lebanon",
+     "dish:freekeh soup|Lebanon",
+     "dish:zucchini soup|Lebanon",
+     "usda:171549",
+     "usda:171577"
+    ]
+   }
+  },
+  {
+   "id": "u091",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shorbet adas|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shorbet adas|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:shorbet djaj|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:mjadara safra|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:shortbread cookies|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shorbet adas|Lebanon",
+     "dish:awarma manoushe|Lebanon",
+     "dish:shorbet djaj|Lebanon",
+     "dish:mjadara safra|Lebanon",
+     "dish:shortbread cookies|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u092",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shorbet adas|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shorbet adas|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:baklava|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:shorbet djaj|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:shortbread cookies|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shorbet adas|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:baklava|Lebanon",
+     "dish:shorbet djaj|Lebanon",
+     "dish:shortbread cookies|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u093",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:halloumi cheese plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:halloumi cheese plate|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:grilled halloumi wrap|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:riz bi haleeb|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:kebbeh labanieh|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:kaak bi halib|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:halloumi cheese plate|Lebanon",
+     "dish:grilled halloumi wrap|Lebanon",
+     "dish:riz bi haleeb|Lebanon",
+     "dish:kebbeh labanieh|Lebanon",
+     "dish:kaak bi halib|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u094",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:grilled halloumi wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:grilled halloumi wrap|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:halloumi cheese plate|Lebanon",
+      0.0468,
+      {
+       "trigram": 3,
+       "vector": 9
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mixed grill platter|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:barazek with walnuts|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:grilled halloumi wrap|Lebanon",
+     "dish:halloumi cheese plate|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:mixed grill platter|Lebanon",
+     "dish:barazek with walnuts|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u095",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:halloumi cheese plate|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:grilled halloumi wrap|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:riz bi haleeb|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:kaak bi halib|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:halloumi cheese plate|Lebanon",
+     "dish:grilled halloumi wrap|Lebanon",
+     "dish:riz bi haleeb|Lebanon",
+     "dish:kaak bi halib|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u096",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:halloumi cheese plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:halloumi cheese plate|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:grilled halloumi wrap|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ],
+     [
+      "dish:loubieh bi zeit|Lebanon",
+      0.0311,
+      {
+       "vector": 8
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:halloumi cheese plate|Lebanon",
+     "dish:grilled halloumi wrap|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:loubieh bi zeit|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u099",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattet batinjan|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:fattet batinjan|Lebanon",
+      0.0479,
+      {
+       "trigram": 6,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:makmor batinjan|Lebanon",
+      0.0472,
+      {
+       "trigram": 3,
+       "vector": 7
+      }
+     ],
+     [
+      "dish:balila|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:osmalliye|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:fattet batinjan|Lebanon",
+     "dish:makmor batinjan|Lebanon",
+     "dish:balila|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:osmalliye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u100",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:osmalliye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:osmalliye|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.0311,
+      {
+       "vector": 8
+      }
+     ],
+     [
+      "dish:luqaimat|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:osmalliye|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:luqaimat|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u101",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mutabbal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mutabbal|Lebanon",
+      0.0454,
+      {
+       "trigram": 1,
+       "vector": 19
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:fattet batinjan|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:avocado mutabbal|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:kaak bi ajweh|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mutabbal|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:fattet batinjan|Lebanon",
+     "dish:avocado mutabbal|Lebanon",
+     "dish:kaak bi ajweh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u102",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0489,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0489,
+      {
+       "trigram": 2,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kousa bi laban|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:basbousa|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ],
+     [
+      "dish:sumac kibbeh|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kousa bi laban|Lebanon",
+     "dish:basbousa|Lebanon",
+     "dish:sumac kibbeh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u103",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:stuffed zucchini|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:stuffed zucchini|Lebanon",
+      0.0984,
+      {
+       "exact": 1,
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:vegetarian stuffed zucchini|Lebanon",
+      0.0487,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:zucchini soup|Lebanon",
+      0.0479,
+      {
+       "trigram": 3,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:vegetarian stuffed grape leaves|Lebanon",
+      0.0477,
+      {
+       "trigram": 5,
+       "vector": 3
+      }
+     ],
+     [
+      "usda:168565",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:stuffed zucchini|Lebanon",
+     "dish:vegetarian stuffed zucchini|Lebanon",
+     "dish:zucchini soup|Lebanon",
+     "dish:vegetarian stuffed grape leaves|Lebanon",
+     "usda:168565"
+    ]
+   }
+  },
+  {
+   "id": "u104",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0456,
+      {
+       "trigram": 18,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:mafroukeh|Lebanon",
+      0.0455,
+      {
+       "trigram": 17,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:maqluba|Lebanon",
+      0.0454,
+      {
+       "trigram": 12,
+       "vector": 6
+      }
+     ],
+     [
+      "dish:mansaf|Lebanon",
+      0.0452,
+      {
+       "trigram": 6,
+       "vector": 13
+      }
+     ],
+     [
+      "dish:zaatar manoushe|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:mafroukeh|Lebanon",
+     "dish:maqluba|Lebanon",
+     "dish:mansaf|Lebanon",
+     "dish:zaatar manoushe|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u105",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:kaak bil mahalabia|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ],
+     [
+      "dish:rashi bil-burghul|Lebanon",
+      0.0318,
+      {
+       "trigram": 5
+      }
+     ],
+     [
+      "dish:shuwa|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kaak bil mahalabia|Lebanon",
+     "dish:rashi bil-burghul|Lebanon",
+     "dish:shuwa|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u106",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0479,
+      {
+       "trigram": 3,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:mafroukeh|Lebanon",
+      0.0441,
+      {
+       "trigram": 18,
+       "vector": 7
+      }
+     ],
+     [
+      "dish:hamam mahshi|Egypt",
+      0.0323,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mansaf|Lebanon",
+      0.0315,
+      {
+       "trigram": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:mafroukeh|Lebanon",
+     "dish:hamam mahshi|Egypt",
+     "dish:mansaf|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u107",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0479,
+      {
+       "trigram": 3,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:maqluba|Lebanon",
+      0.0444,
+      {
+       "trigram": 13,
+       "vector": 10
+      }
+     ],
+     [
+      "dish:mafroukeh|Lebanon",
+      0.0442,
+      {
+       "trigram": 19,
+       "vector": 6
+      }
+     ],
+     [
+      "dish:kaak bil mahalabia|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:maqluba|Lebanon",
+     "dish:mafroukeh|Lebanon",
+     "dish:kaak bil mahalabia|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u108",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:fattoush|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:fesenjan|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:fatteh djaj|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:baklava|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:fattoush|Lebanon",
+     "dish:fesenjan|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:fatteh djaj|Lebanon",
+     "dish:baklava|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u109",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:fattoush|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:fatteh djaj|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:fattah|Egypt",
+      0.0323,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:makanek|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:fattet batinjan|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:fattoush|Lebanon",
+     "dish:fatteh djaj|Lebanon",
+     "dish:fattah|Egypt",
+     "dish:makanek|Lebanon",
+     "dish:fattet batinjan|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u110",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:fattoush|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:fatteh djaj|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:sfeeha|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:fattet batinjan|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:fattoush|Lebanon",
+     "dish:fatteh djaj|Lebanon",
+     "dish:sfeeha|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:fattet batinjan|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u111",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:fattoush|Lebanon",
+      0.0487,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:makanek|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:fatteh djaj|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:sfeeha|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:fattoush|Lebanon",
+     "dish:makanek|Lebanon",
+     "dish:fatteh djaj|Lebanon",
+     "dish:sfeeha|Lebanon",
+     "dish:sfiha|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u112",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mjadara safra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mjadara safra|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:mjadara hamra|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mjadara safra|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:mjadara hamra|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:awarma manoushe|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u116",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shish barak|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shish barak|Lebanon",
+      0.0464,
+      {
+       "trigram": 11,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:shish tawook|Lebanon",
+      0.0454,
+      {
+       "trigram": 12,
+       "vector": 6
+      }
+     ],
+     [
+      "dish:awarma sandwich|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:shawarma pizza|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:beef shawarma wrap|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shish barak|Lebanon",
+     "dish:shish tawook|Lebanon",
+     "dish:awarma sandwich|Lebanon",
+     "dish:shawarma pizza|Lebanon",
+     "dish:beef shawarma wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u117",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:awarma sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:awarma sandwich|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:mhalabiye bil shair|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:shish taouk sandwich|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:tuna sandwich|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:awarma sandwich|Lebanon",
+     "dish:mhalabiye bil shair|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:shish taouk sandwich|Lebanon",
+     "dish:tuna sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u118",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:awarma sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:awarma sandwich|Lebanon",
+      0.0489,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:sujuk sandwich|Lebanon",
+      0.0487,
+      {
+       "trigram": 3,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0476,
+      {
+       "trigram": 4,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:tuna sandwich|Lebanon",
+      0.0474,
+      {
+       "trigram": 2,
+       "vector": 7
+      }
+     ],
+     [
+      "dish:raheb sandwich|Lebanon",
+      0.0472,
+      {
+       "trigram": 7,
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:awarma sandwich|Lebanon",
+     "dish:sujuk sandwich|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:tuna sandwich|Lebanon",
+     "dish:raheb sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u123",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:pasta alfredo|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:loubieh bi zeit|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:zaatar sticks|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:zaatar and labneh wrap|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:pasta alfredo|Lebanon",
+     "dish:loubieh bi zeit|Lebanon",
+     "dish:zaatar sticks|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:zaatar and labneh wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u124",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kaak bi ajweh|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:fatayer bi sabanekh|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:manakish zaatar|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:osmalliye|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:fatayer bi sabanekh|Lebanon",
+     "dish:manakish zaatar|Lebanon",
+     "dish:osmalliye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u125",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shanklish with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shanklish with olive oil|Lebanon",
+      0.0489,
+      {
+       "trigram": 2,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:okra stew with olive oil|Lebanon",
+      0.0489,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:ful with olive oil and bread|Lebanon",
+      0.0479,
+      {
+       "trigram": 4,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:egg fried with olive oil|Lebanon",
+      0.0479,
+      {
+       "trigram": 3,
+       "vector": 4
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shanklish with olive oil|Lebanon",
+     "dish:okra stew with olive oil|Lebanon",
+     "dish:ful with olive oil and bread|Lebanon",
+     "dish:egg fried with olive oil|Lebanon",
+     "dish:pasta alfredo|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u126",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:boiled eggs with bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:boiled eggs with bread|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:egg fried with olive oil|Lebanon",
+      0.0484,
+      {
+       "trigram": 2,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:eggplant dip|Lebanon",
+      0.0484,
+      {
+       "trigram": 3,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:egg with cheddar and oatmeal bread|Lebanon",
+      0.0476,
+      {
+       "trigram": 4,
+       "vector": 4
+      }
+     ],
+     [
+      "usda:173424",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:boiled eggs with bread|Lebanon",
+     "dish:egg fried with olive oil|Lebanon",
+     "dish:eggplant dip|Lebanon",
+     "dish:egg with cheddar and oatmeal bread|Lebanon",
+     "usda:173424"
+    ]
+   }
+  },
+  {
+   "id": "u127",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:masoob|Yemen",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:masoob|Yemen",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:cooked beef with bread|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:zaatar and labneh wrap|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:masgouf|Iraq",
+      0.0323,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:grilled halloumi wrap|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:masoob|Yemen",
+     "dish:cooked beef with bread|Lebanon",
+     "dish:zaatar and labneh wrap|Lebanon",
+     "dish:masgouf|Iraq",
+     "dish:grilled halloumi wrap|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u128",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:masoob|Yemen",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:masoob|Yemen",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:masgouf|Iraq",
+      0.0323,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:manakish zaatar|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:samboosa|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:makmor batinjan|Lebanon",
+      0.0318,
+      {
+       "trigram": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:masoob|Yemen",
+     "dish:masgouf|Iraq",
+     "dish:manakish zaatar|Lebanon",
+     "dish:samboosa|Lebanon",
+     "dish:makmor batinjan|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u129",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi ajweh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kaak bi ajweh|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:tepsi baytinijan|Iraq",
+      0.0325,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:makmor batinjan|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:mjadara safra|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:tepsi baytinijan|Iraq",
+     "dish:mujadara|Lebanon",
+     "dish:makmor batinjan|Lebanon",
+     "dish:mjadara safra|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u138",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shanklish salad|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shanklish salad|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:roca salad|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:greek salad|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:quinoa salad|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:tuna salad|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shanklish salad|Lebanon",
+     "dish:roca salad|Lebanon",
+     "dish:greek salad|Lebanon",
+     "dish:quinoa salad|Lebanon",
+     "dish:tuna salad|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u143",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shawarma|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:shawarma|Egypt",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:shawarma pizza|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:beef shawarma wrap|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:chicken shawarma wrap|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:shawarma|Egypt",
+     "dish:shawarma pizza|Lebanon",
+     "dish:beef shawarma wrap|Lebanon",
+     "dish:chicken shawarma wrap|Lebanon",
+     "dish:lahm bil-basal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u144",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:french fries sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:french fries sandwich|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:fried meat sambousek|Lebanon",
+      0.047,
+      {
+       "trigram": 8,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:fried cheese sambousek|Lebanon",
+      0.0468,
+      {
+       "trigram": 10,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:chicken shawarma plate|Lebanon",
+      0.0467,
+      {
+       "trigram": 6,
+       "vector": 6
+      }
+     ],
+     [
+      "dish:akkawi cheese pan-fried|Lebanon",
+      0.0459,
+      {
+       "trigram": 12,
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:french fries sandwich|Lebanon",
+     "dish:fried meat sambousek|Lebanon",
+     "dish:fried cheese sambousek|Lebanon",
+     "dish:chicken shawarma plate|Lebanon",
+     "dish:akkawi cheese pan-fried|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u145",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:beef shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:beef shawarma wrap|Lebanon",
+      0.0481,
+      {
+       "trigram": 3,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:batata harra|Lebanon",
+      0.0479,
+      {
+       "trigram": 6,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:chicken shawarma plate|Lebanon",
+      0.0472,
+      {
+       "trigram": 5,
+       "vector": 5
+      }
+     ],
+     [
+      "dish:chicken shawarma wrap|Lebanon",
+      0.0469,
+      {
+       "trigram": 4,
+       "vector": 7
+      }
+     ],
+     [
+      "dish:shawarma|Egypt",
+      0.0325,
+      {
+       "trigram": 1,
+       "vector": 2
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:beef shawarma wrap|Lebanon",
+     "dish:batata harra|Lebanon",
+     "dish:chicken shawarma plate|Lebanon",
+     "dish:chicken shawarma wrap|Lebanon",
+     "dish:shawarma|Egypt"
+    ]
+   }
+  },
+  {
+   "id": "u148",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:sumac kibbeh|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ],
+     [
+      "dish:kibbeh bil sanieh|Lebanon",
+      0.0311,
+      {
+       "vector": 8
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kafta mishwiye|Lebanon",
+     "dish:sumac kibbeh|Lebanon",
+     "dish:kibbeh bil sanieh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u155",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:baklava|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kafta plate|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta sandwich|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:baklava|Lebanon",
+     "dish:kafta plate|Lebanon",
+     "dish:kafta mishwiye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u156",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta plate|Lebanon",
+      0.0463,
+      {
+       "trigram": 1,
+       "vector": 14
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:moussaka|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta plate|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:moussaka|Lebanon",
+     "dish:kafta mishwiye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u157",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kafta plate|Lebanon",
+      0.0454,
+      {
+       "trigram": 1,
+       "vector": 19
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kafta plate|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:kafta sandwich|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:kafta mishwiye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u158",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:batata harra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:batata harra|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kafta plate|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:potato kibbeh|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:makanek|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:kafta sandwich|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:batata harra|Lebanon",
+     "dish:kafta plate|Lebanon",
+     "dish:potato kibbeh|Lebanon",
+     "dish:makanek|Lebanon",
+     "dish:kafta sandwich|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u159",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:kibbeh bil sanieh|Lebanon",
+      0.0311,
+      {
+       "vector": 8
+      }
+     ],
+     [
+      "dish:sumac kibbeh|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kousa mahshi|Lebanon",
+     "dish:kafta mishwiye|Lebanon",
+     "dish:kibbeh bil sanieh|Lebanon",
+     "dish:sumac kibbeh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u160",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:bamia with beef|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:bamia with beef|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:green bean stew|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:ayran|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:osmalliye bil joz|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:bamia with beef|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:green bean stew|Lebanon",
+     "dish:ayran|Lebanon",
+     "dish:osmalliye bil joz|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u161",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mujadara|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:loubieh bi zeit|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:kibbeh bil sanieh|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:bamia with beef|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mujadara|Lebanon",
+     "dish:loubieh bi zeit|Lebanon",
+     "dish:kibbeh bil sanieh|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:bamia with beef|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u162",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0479,
+      {
+       "trigram": 4,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:sambousek bi lahmeh|Lebanon",
+      0.0449,
+      {
+       "trigram": 3,
+       "vector": 19
+      }
+     ],
+     [
+      "dish:fatayer bi lahmeh|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:kaak bi ajweh|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:sabanekh bi lahmeh|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:lahm bil-basal|Lebanon",
+     "dish:sambousek bi lahmeh|Lebanon",
+     "dish:fatayer bi lahmeh|Lebanon",
+     "dish:kaak bi ajweh|Lebanon",
+     "dish:sabanekh bi lahmeh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u165",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kibbeh zghartawiye|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:kafta mishwiye|Lebanon",
+      0.0313,
+      {
+       "vector": 7
+      }
+     ],
+     [
+      "dish:sfeeha baalbak|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0307,
+      {
+       "vector": 10
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:kibbeh zghartawiye|Lebanon",
+     "dish:kafta mishwiye|Lebanon",
+     "dish:sfeeha baalbak|Lebanon",
+     "dish:kousa mahshi|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u166",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:falafel wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:falafel wrap|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:falafel plate|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:falafel burger|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:awarma manoushe|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:falafel wrap|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:falafel plate|Lebanon",
+     "dish:falafel burger|Lebanon",
+     "dish:awarma manoushe|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u167",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:sahlab|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:fattet batinjan|Lebanon",
+      0.0311,
+      {
+       "vector": 8
+      }
+     ],
+     [
+      "dish:kaak bi ajweh|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:sahlab|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:fattet batinjan|Lebanon",
+     "dish:kaak bi ajweh|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u168",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi halib|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kaak bi halib|Lebanon",
+      0.0463,
+      {
+       "trigram": 1,
+       "vector": 14
+      }
+     ],
+     [
+      "dish:riz bi haleeb|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:halloumi cheese plate|Lebanon",
+      0.0318,
+      {
+       "trigram": 5
+      }
+     ],
+     [
+      "dish:znoud el sit|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kaak bi halib|Lebanon",
+     "dish:riz bi haleeb|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:halloumi cheese plate|Lebanon",
+     "dish:znoud el sit|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u169",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi halib|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kaak bi halib|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:sahlab|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:osmalliye|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kaak bi halib|Lebanon",
+     "dish:sahlab|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:osmalliye|Lebanon",
+     "dish:lahm bil-basal|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u170",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:riz bi haleeb|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:riz bi haleeb|Lebanon",
+      0.0492,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:riz bi dfeen|Lebanon",
+      0.0481,
+      {
+       "trigram": 4,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:kaak bi halib|Lebanon",
+      0.0457,
+      {
+       "trigram": 2,
+       "vector": 16
+      }
+     ],
+     [
+      "dish:mhalabiye bil rumm|Lebanon",
+      0.0416,
+      {
+       "trigram": 19,
+       "vector": 20
+      }
+     ],
+     [
+      "dish:tawook with rice|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:riz bi haleeb|Lebanon",
+     "dish:riz bi dfeen|Lebanon",
+     "dish:kaak bi halib|Lebanon",
+     "dish:mhalabiye bil rumm|Lebanon",
+     "dish:tawook with rice|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u173",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:sahlab|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:mujadara|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:akkawi cheese pan-fried|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:sfiha|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:osmalliye|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:sahlab|Lebanon",
+     "dish:mujadara|Lebanon",
+     "dish:akkawi cheese pan-fried|Lebanon",
+     "dish:sfiha|Lebanon",
+     "dish:osmalliye|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u174",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi b khodra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:lahm bil-basal|Lebanon",
+      0.0323,
+      {
+       "vector": 3
+      }
+     ],
+     [
+      "dish:pasta alfredo|Lebanon",
+      0.032,
+      {
+       "vector": 4
+      }
+     ],
+     [
+      "dish:sfeeha baalbak|Lebanon",
+      0.0315,
+      {
+       "vector": 6
+      }
+     ],
+     [
+      "dish:warak enab|Lebanon",
+      0.0309,
+      {
+       "vector": 9
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:lahm bil-basal|Lebanon",
+     "dish:pasta alfredo|Lebanon",
+     "dish:sfeeha baalbak|Lebanon",
+     "dish:warak enab|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u175",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mhalabiye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mhalabiye|Lebanon",
+      0.0464,
+      {
+       "trigram": 3,
+       "vector": 11
+      }
+     ],
+     [
+      "dish:osmalliye|Lebanon",
+      0.0457,
+      {
+       "trigram": 2,
+       "vector": 16
+      }
+     ],
+     [
+      "dish:amba|Iraq",
+      0.0328,
+      {
+       "trigram": 1,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:ayran|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:osmalliye bil ashta|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mhalabiye|Lebanon",
+     "dish:osmalliye|Lebanon",
+     "dish:amba|Iraq",
+     "dish:ayran|Lebanon",
+     "dish:osmalliye bil ashta|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u176",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:baklava|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:baklava|Lebanon",
+      0.0328,
+      {
+       "vector": 1
+      }
+     ],
+     [
+      "dish:burghul bi banadoura|Lebanon",
+      0.0328,
+      {
+       "trigram": 1
+      }
+     ],
+     [
+      "dish:biryani|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:falafel burger|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:lebanese burger|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:baklava|Lebanon",
+     "dish:burghul bi banadoura|Lebanon",
+     "dish:biryani|Lebanon",
+     "dish:falafel burger|Lebanon",
+     "dish:lebanese burger|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u178",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mafroukeh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:mafroukeh|Lebanon",
+      0.0487,
+      {
+       "trigram": 2,
+       "vector": 2
+      }
+     ],
+     [
+      "dish:maqluba|Lebanon",
+      0.0466,
+      {
+       "trigram": 10,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0461,
+      {
+       "trigram": 15,
+       "vector": 1
+      }
+     ],
+     [
+      "dish:kousa mahshi b khodra|Lebanon",
+      0.0318,
+      {
+       "vector": 5
+      }
+     ],
+     [
+      "dish:mansaf|Lebanon",
+      0.0318,
+      {
+       "trigram": 5
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:mafroukeh|Lebanon",
+     "dish:maqluba|Lebanon",
+     "dish:kousa mahshi|Lebanon",
+     "dish:kousa mahshi b khodra|Lebanon",
+     "dish:mansaf|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u179",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:maamoul with dates|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:maamoul with walnuts|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:ma'amoul|Saudi Arabia",
+      0.0323,
+      {
+       "trigram": 1,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:maamoul with almonds|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:maamoul with dates|Lebanon",
+     "dish:maamoul with walnuts|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:maamoul with almonds|Lebanon"
+    ]
+   }
+  },
+  {
+   "id": "u180",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {
+    "top5": [
+     [
+      "dish:kousa mahshi|Lebanon",
+      0.0325,
+      {
+       "vector": 2
+      }
+     ],
+     [
+      "dish:maamoul with dates|Lebanon",
+      0.0325,
+      {
+       "trigram": 2
+      }
+     ],
+     [
+      "dish:maamoul with walnuts|Lebanon",
+      0.0323,
+      {
+       "trigram": 3
+      }
+     ],
+     [
+      "dish:ma'amoul|Saudi Arabia",
+      0.0323,
+      {
+       "trigram": 1,
+       "vector": 3
+      }
+     ],
+     [
+      "dish:maamoul with almonds|Lebanon",
+      0.032,
+      {
+       "trigram": 4
+      }
+     ]
+    ],
+    "candidates": [
+     "dish:kousa mahshi|Lebanon",
+     "dish:maamoul with dates|Lebanon",
+     "dish:maamoul with walnuts|Lebanon",
+     "dish:ma'amoul|Saudi Arabia",
+     "dish:maamoul with almonds|Lebanon"
+    ]
+   }
+  }
+ ]
+}

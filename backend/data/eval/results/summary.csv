@@ -7,3 +7,5 @@ run,date,git_commit,system,provider,model,split,note,cases,case_accuracy_strict,
 2026-12-20_224546_current_openai_dev,2026-12-20T22:45:46+00:00,6937b2b,current,openai,gpt-4o,dev,after 0002 schema (no pipeline change),108,0.5217,0.4848,92,0.4907,0.4576,16,0.3125,0.2963,0.9167,0.678,59,0,220.1,29f04566fec0
 2026-12-20_225133_vector_none_dev,2026-12-20T22:51:33+00:00,a364e7e,vector,none,none,dev,"after alias draft (not imported, no pipeline change)",108,0.2065,0.1919,92,0.1759,0.161,16,0.0,0.0,0.9167,0.2542,59,0,19.8,29f04566fec0
 2026-12-20_225526_current_openai_dev,2026-12-20T22:55:26+00:00,a364e7e,current,openai,gpt-4o,dev,"after alias draft (not imported, no pipeline change)",108,0.5326,0.4949,92,0.5,0.4576,16,0.3125,0.287,0.9167,0.7119,59,0,228.4,29f04566fec0
+2026-12-20_230616_hybrid_none_dev,2026-12-20T23:06:16+00:00,dfbfa6d,hybrid,none,none,dev,hybrid retrieval,108,0.3804,0.3535,92,0.3241,0.2966,16,0.0,0.0,0.9167,0.4746,59,0,14.1,29f04566fec0
+2026-12-20_230955_llm_hybrid_openai_dev,2026-12-20T23:09:55+00:00,dfbfa6d,llm_hybrid,openai,gpt-4o,dev,hybrid retrieval,108,0.6739,0.6364,92,0.5741,0.5424,16,0.0,0.0,0.9167,0.7288,59,0,214.2,29f04566fec0
