@@ -67,3 +67,38 @@ What the real Lebanese queries do not cover yet:
 - Modifications (without fries, bala toum, extra chicken)
 - Typos in common Lebanese dishes (tabouli, fatoush, hommos)
 - Plain ingredients (tomato, 1 egg, labneh)
+
+## Running the evaluation
+
+```bash
+# from the repo root; GIT_COMMIT is recorded with the result (the container has no .git)
+docker compose exec -e GIT_COMMIT=$(git rev-parse --short HEAD) backend \
+    python -m app.evaluation.run_matching --system current --split dev
+docker compose exec backend python -m app.evaluation.run_matching --system vector --split dev
+# options: --provider openai|deepseek, --limit N (smoke test), --ids u001 u002, --verbose
+```
+
+Systems:
+
+- `current`: the existing chat pipeline (`services/chat_service.py`), one LLM call per query.
+- `vector`: no LLM; nearest dish or USDA food to the lowercased raw query. A retrieval floor.
+
+Each case runs in a database transaction that is rolled back, so a run never writes sessions,
+history or missing dishes. Results: `results/<run>.json` (every case: predicted items, LLM
+output, top-5 candidates) and one row per run in `results/summary.csv` (provider, model,
+date, git commit, split, metrics).
+
+Metrics:
+
+- `case_accuracy`: every expected item matched and no extra items (any `alt_items` list counts).
+- `item_accuracy`: share of expected items matched (one-to-one).
+- `item_count_accuracy`: the system returned the right number of items.
+- `recall_at_5`: single-item `match` cases only; an accepted target is in the top 5
+  retrieval candidates (for `current`: the embedding search on the LLM's dish name).
+
+Scoring rules: `family` counts as correct if the system asks about that family or returns any
+member of it (lenient until the family defaults are filled in); `estimated` needs the system to
+say it is not in the database. Modifications and grams are not scored yet.
+
+Don't edit files under `backend/app` while a run is going: `uvicorn --reload` restarts the
+server and reloads the embedding model, which slows everything down a lot.
