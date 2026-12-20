@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import json
 from collections.abc import Iterable, Iterator
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 # USDA FoodData Central nutrient ids (nutrient.id in the JSON downloads).
@@ -39,6 +39,44 @@ _FOOD_LIST_KEYS = ("FoundationFoods", "SRLegacyFoods", "foods")
 
 
 @dataclass(frozen=True)
+class Portion:
+    """One foodPortions entry: ``amount`` x ``unit``/``modifier`` weighs ``gram_weight`` g.
+
+    SR Legacy puts the unit text in ``modifier`` (measureUnit is "undetermined");
+    Foundation uses measureUnit (e.g. "tablespoon") and sometimes portionDescription.
+    """
+
+    amount: float | None
+    unit: str | None
+    modifier: str | None
+    description: str | None
+    gram_weight: float
+    sequence: int | None
+
+
+def extract_portions(food: dict) -> tuple[Portion, ...]:
+    portions = []
+    for p in food.get("foodPortions") or []:
+        grams = p.get("gramWeight")
+        if not grams or grams <= 0:
+            continue
+        unit = ((p.get("measureUnit") or {}).get("name") or "").strip() or None
+        if unit == "undetermined":
+            unit = None
+        portions.append(
+            Portion(
+                amount=p.get("amount") if p.get("amount") is not None else p.get("value"),
+                unit=unit,
+                modifier=(p.get("modifier") or "").strip() or None,
+                description=(p.get("portionDescription") or "").strip() or None,
+                gram_weight=float(grams),
+                sequence=p.get("sequenceNumber"),
+            )
+        )
+    return tuple(portions)
+
+
+@dataclass(frozen=True)
 class FoodNutrition:
     """Calories and macros per 100 g for one USDA food."""
 
@@ -51,6 +89,8 @@ class FoodNutrition:
     fat: float
     energy_nutrient_id: int
     carb_nutrient_id: int
+    # Household measures from foodPortions (see Portion); not part of equality.
+    portions: tuple[Portion, ...] = field(default=(), compare=False)
 
     @property
     def atwater_kcal(self) -> float:
@@ -148,6 +188,7 @@ def extract(food: dict, source: str) -> FoodNutrition | SkippedFood:
         fat=max(fat, 0.0),
         energy_nutrient_id=energy[0],
         carb_nutrient_id=carbs[0],
+        portions=extract_portions(food),
     )
 
 

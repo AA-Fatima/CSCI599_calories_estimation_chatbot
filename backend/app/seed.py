@@ -14,6 +14,15 @@ Steps:
    and country). Existing dishes are kept unless --overwrite-dishes is given, so edits
    made in the admin panel are never replaced without asking.
 4. Missing dishes from missing_dishes.json (if present): insert the ones not in the DB.
+5. USDA portions (foodPortions in the USDA JSON): synced with the JSON.
+6. Dish families and per-country defaults from data/review/dish_families.csv: synced
+   (rows marked in_family = no are left out; a row marked x is the default for its
+   dish's country, with that row's proposed_ask_first as ask_first).
+7. Reviewed aliases from data/dish_aliases.csv and data/usda_aliases.csv, and dish
+   portions from data/dish_portions.csv, if those files exist: synced (aliases from
+   other sources, e.g. pending user queries, are never touched).
+
+Normalized names (dishes.name_norm, usda_foods.description_norm) are filled for every row.
 
 Embeddings are computed only for new rows, rows whose text changed, or rows without
 one, so a second run does no work and does not load the embedding model.
@@ -38,12 +47,17 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.config import BASE_DIR, settings
 from app.core.usda_nutrients import FoodNutrition, SkippedFood, load_usda
+from app.matching.normalize import normalize
 
 DATA_DIR = BASE_DIR / "data"
 DISHES_PATH = DATA_DIR / "dishes.xlsx"
 MISSING_DISHES_PATH = DATA_DIR / "missing_dishes.json"
 SKIPPED_REPORT = DATA_DIR / "usda_skipped.csv"
 ATWATER_REPORT = DATA_DIR / "usda_atwater_warnings.csv"
+FAMILIES_PATH = DATA_DIR / "review" / "dish_families.csv"
+DISH_ALIASES_PATH = DATA_DIR / "dish_aliases.csv"
+USDA_ALIASES_PATH = DATA_DIR / "usda_aliases.csv"
+DISH_PORTIONS_PATH = DATA_DIR / "dish_portions.csv"
 
 INSERT_CHUNK = 500
 
@@ -120,7 +134,9 @@ def _write_usda_reports(foods: dict[int, FoodNutrition], skipped: list[SkippedFo
     return len(warnings)
 
 
-async def seed_usda(db: AsyncSession, reembed: bool) -> dict[str, int]:
+async def seed_usda(
+    db: AsyncSession, reembed: bool
+) -> tuple[dict[str, int], dict[int, FoodNutrition]]:
     from app.models.database import USDAFood
 
     logger.info("USDA: reading JSON files...")
@@ -141,6 +157,7 @@ async def seed_usda(db: AsyncSession, reembed: bool) -> dict[str, int]:
             USDAFood.fat,
             USDAFood.source,
             USDAFood.embedding.is_not(None),
+            USDAFood.description_norm,
         )
     )
     existing = {row[0]: row[1:] for row in result.all()}
@@ -150,7 +167,7 @@ async def seed_usda(db: AsyncSession, reembed: bool) -> dict[str, int]:
     for f in foods.values():
         old = existing.get(f.fdc_id)
         values = (f.description, f.calories, f.protein, f.carbs, f.fat, f.source)
-        if old is None or tuple(old[:6]) != values:
+        if old is None or tuple(old[:6]) != values or old[7] != normalize(f.description):
             write_ids.add(f.fdc_id)
         if old is None or reembed or not old[6] or old[0] != f.description:
             needs_embedding.add(f.fdc_id)
@@ -171,6 +188,7 @@ async def seed_usda(db: AsyncSession, reembed: bool) -> dict[str, int]:
                 "fdc_id": f.fdc_id,
                 "description": f.description,
                 "description_lower": f.description.lower(),
+                "description_norm": normalize(f.description),
                 "calories": f.calories,
                 "protein": f.protein,
                 "carbs": f.carbs,
@@ -198,11 +216,46 @@ async def seed_usda(db: AsyncSession, reembed: bool) -> dict[str, int]:
             f"USDA: {len(stale)} foods in the DB are not in the JSON files (kept): {stale[:10]}..."
         )
     inserted = sum(1 for f in to_write if f.fdc_id not in existing)
-    return {
+    counts = {
         "inserted": inserted,
         "updated": len(to_write) - inserted,
         "unchanged": len(foods) - len(to_write),
     }
+    return counts, foods
+
+
+async def seed_usda_portions(db: AsyncSession, foods: dict[int, FoodNutrition]) -> dict[str, int]:
+    """Replace usda_portions with the JSON's foodPortions when they differ."""
+    from sqlalchemy import delete
+
+    from app.models.database import USDAPortion
+
+    wanted = {
+        (fdc, p.amount, p.unit, p.modifier, p.description, p.gram_weight, p.sequence)
+        for fdc, f in foods.items()
+        for p in f.portions
+    }
+    rows = await db.execute(
+        select(
+            USDAPortion.fdc_id,
+            USDAPortion.amount,
+            USDAPortion.unit,
+            USDAPortion.modifier,
+            USDAPortion.description,
+            USDAPortion.gram_weight,
+            USDAPortion.sequence,
+        )
+    )
+    if set(rows.all()) == wanted:
+        return {"portions": len(wanted), "changed": 0}
+    await db.execute(delete(USDAPortion))
+    keys = ("fdc_id", "amount", "unit", "modifier", "description", "gram_weight", "sequence")
+    for chunk in _chunks(sorted(wanted, key=lambda r: (r[0], r[6] or 0, r[5]))):
+        await db.execute(
+            pg_insert(USDAPortion).values([dict(zip(keys, r, strict=True)) for r in chunk])
+        )
+    await db.commit()
+    return {"portions": len(wanted), "changed": 1}
 
 
 # --------------------------------------------------------------------------- dishes
@@ -284,6 +337,9 @@ async def seed_dishes(db: AsyncSession, overwrite: bool, reembed: bool) -> dict[
     for key, vector in vectors.items():
         if key in existing:
             existing[key].embedding = vector
+    for old in existing.values():
+        if old.name_norm != normalize(old.dish_name):
+            old.name_norm = normalize(old.dish_name)
     await db.commit()
 
     if differing:
@@ -339,6 +395,219 @@ async def seed_missing_dishes(db: AsyncSession) -> dict[str, int]:
     return {"inserted": inserted, "already_present": len(items) - inserted}
 
 
+# --------------------------------------------------------------------------- families
+
+
+def _read_csv(path: Path) -> list[dict[str, str]]:
+    with open(path, encoding="utf-8", newline="") as fh:
+        return [
+            {k.strip(): (v or "").strip() for k, v in row.items() if k}
+            for row in csv.DictReader(fh)
+        ]
+
+
+def _col(row: dict[str, str], prefix: str) -> str:
+    """Value of the first column whose header starts with ``prefix`` (headers carry hints)."""
+    for k, v in row.items():
+        if k.startswith(prefix):
+            return v
+    return ""
+
+
+async def _dishes_by_key(db: AsyncSession) -> dict[tuple[str, str], Any]:
+    from app.models.database import Dish
+
+    return {
+        _dish_key(d.dish_name, d.country): d for d in (await db.execute(select(Dish))).scalars()
+    }
+
+
+async def seed_families(db: AsyncSession) -> dict[str, int]:
+    """Sync dish_families, dishes.family_id and family_defaults with the families CSV."""
+    from sqlalchemy import delete, update
+
+    from app.models.database import Dish, DishFamily, FamilyDefault
+
+    if not FAMILIES_PATH.exists():
+        logger.info(f"Families: {FAMILIES_PATH.name} not found, skipping")
+        return {"families": 0}
+    rows = await asyncio.to_thread(_read_csv, FAMILIES_PATH)
+    dishes = await _dishes_by_key(db)
+
+    members: dict[str, list[Any]] = {}
+    defaults: dict[tuple[str, str], tuple[int, bool]] = {}
+    unknown, conflicts = [], []
+    for row in rows:
+        if _col(row, "in_family").lower() == "no":
+            continue
+        dish = dishes.get(_dish_key(row["dish_name"], row["country"]))
+        if dish is None:
+            unknown.append(f"{row['dish_name']}|{row['country']}")
+            continue
+        members.setdefault(row["family"], []).append(dish)
+        if _col(row, "default").lower() == "x":
+            key = (row["family"], dish.country)
+            if key in defaults:
+                conflicts.append(f"{row['family']}|{dish.country}")
+            ask = _col(row, "proposed_ask_first").lower() == "yes"
+            defaults[key] = (dish.id, ask)
+    in_two = sorted(
+        {
+            d.dish_name
+            for fam, ds in members.items()
+            for d in ds
+            if sum(d in other for other in members.values()) > 1
+        }
+    )
+
+    families = {f.name: f for f in (await db.execute(select(DishFamily))).scalars()}
+    for name in members:
+        if name not in families:
+            families[name] = DishFamily(name=name)
+            db.add(families[name])
+    for name in set(families) - set(members):
+        await db.delete(families.pop(name))
+    await db.flush()
+
+    await db.execute(update(Dish).values(family_id=None))
+    await db.execute(delete(FamilyDefault))
+    for name, ds in members.items():
+        for d in ds:
+            d.family_id = families[name].id
+    for (name, country), (dish_id, ask) in defaults.items():
+        db.add(
+            FamilyDefault(
+                family_id=families[name].id, country=country, default_dish_id=dish_id, ask_first=ask
+            )
+        )
+    await db.commit()
+
+    for msg, items in (
+        ("not in the DB", unknown),
+        ("in two families (last one wins)", in_two),
+        ("with two defaults for one country (last one wins)", conflicts),
+    ):
+        if items:
+            logger.warning(f"Families: {len(items)} rows {msg}: {items[:10]}")
+    return {
+        "families": len(members),
+        "members": sum(len(v) for v in members.values()),
+        "defaults": len(defaults),
+    }
+
+
+# --------------------------------------------------------------------------- aliases, portions
+
+
+async def _sync_aliases(db: AsyncSession, model, path: Path, target_of, reembed: bool) -> dict:
+    """Sync reviewed aliases (source 'reviewed_csv') with a CSV; embed new ones."""
+    from sqlalchemy import delete
+
+    if not await asyncio.to_thread(path.exists):
+        logger.info(f"Aliases: {path.name} not found, skipping")
+        return {"aliases": 0}
+    rows = await asyncio.to_thread(_read_csv, path)
+    wanted: dict[tuple[int, str], dict] = {}
+    unknown = []
+    for row in rows:
+        target = await target_of(row)
+        if target is None:
+            unknown.append(row)
+            continue
+        alias = row["alias"]
+        wanted[(target, normalize(alias))] = {
+            "alias": alias,
+            "language": row.get("language") or None,
+        }
+    fk = "dish_id" if hasattr(model, "dish_id") else "fdc_id"
+    existing = {
+        (getattr(a, fk), a.alias_norm): a
+        for a in (await db.execute(select(model).where(model.source == "reviewed_csv"))).scalars()
+    }
+    stale = [a.id for k, a in existing.items() if k not in wanted]
+    if stale:
+        await db.execute(delete(model).where(model.id.in_(stale)))
+    new = [(k, v) for k, v in wanted.items() if k not in existing]
+    need = new + ([(k, wanted[k]) for k in existing if k in wanted] if reembed else [])
+    vectors = _embedder()([v["alias"] for _, v in need]) if need else []
+    emb = {k: vec for (k, _), vec in zip(need, vectors, strict=True)}
+    for k, v in new:
+        db.add(
+            model(
+                **{fk: k[0]},
+                alias=v["alias"],
+                language=v["language"],
+                status="approved",
+                source="reviewed_csv",
+                embedding=emb[k],
+            )
+        )
+    for k, a in existing.items():
+        if k in emb and k in wanted:
+            a.embedding = emb[k]
+    await db.commit()
+    if unknown:
+        logger.warning(f"Aliases ({path.name}): {len(unknown)} rows with an unknown target")
+    return {"aliases": len(wanted), "added": len(new), "removed": len(stale)}
+
+
+async def seed_aliases(db: AsyncSession, reembed: bool) -> dict:
+    from app.models.database import DishAlias, USDAAlias, USDAFood
+
+    dishes = await _dishes_by_key(db)
+
+    async def dish_of(row):
+        d = dishes.get(_dish_key(row["dish_name"], row["country"]))
+        return d.id if d else None
+
+    fdc_ids = set((await db.execute(select(USDAFood.fdc_id))).scalars())
+
+    async def usda_of(row):
+        fdc = int(row["fdc_id"]) if row.get("fdc_id", "").isdigit() else None
+        return fdc if fdc in fdc_ids else None
+
+    return {
+        "dish": await _sync_aliases(db, DishAlias, DISH_ALIASES_PATH, dish_of, reembed),
+        "usda": await _sync_aliases(db, USDAAlias, USDA_ALIASES_PATH, usda_of, reembed),
+    }
+
+
+async def seed_dish_portions(db: AsyncSession) -> dict:
+    """Sync dish_portions with data/dish_portions.csv (dish_name, country, unit, grams, source)."""
+    from sqlalchemy import delete
+
+    from app.models.database import DishPortion
+
+    if not DISH_PORTIONS_PATH.exists():
+        logger.info(f"Dish portions: {DISH_PORTIONS_PATH.name} not found, skipping")
+        return {"portions": 0}
+    rows = await asyncio.to_thread(_read_csv, DISH_PORTIONS_PATH)
+    dishes = await _dishes_by_key(db)
+    await db.execute(delete(DishPortion))
+    n, bad = 0, []
+    for row in rows:
+        d = dishes.get(_dish_key(row["dish_name"], row["country"]))
+        if d is None or not row.get("grams") or not row.get("source"):
+            bad.append(row.get("dish_name"))
+            continue
+        db.add(
+            DishPortion(
+                dish_id=d.id,
+                unit=row["unit"],
+                grams=float(row["grams"]),
+                source=row["source"],
+                notes=row.get("notes") or None,
+            )
+        )
+        n += 1
+    await db.commit()
+    if bad:
+        logger.warning(
+            f"Dish portions: {len(bad)} rows skipped (unknown dish, no grams or no source)"
+        )
+    return {"portions": n}
+
+
 # --------------------------------------------------------------------------- main
 
 
@@ -347,12 +616,17 @@ async def seed(overwrite_dishes: bool, reembed: bool) -> None:
 
     try:
         async with AsyncSessionLocal() as db:
-            usda = await seed_usda(db, reembed)
+            usda, foods = await seed_usda(db, reembed)
             logger.success(f"USDA foods: {usda}")
+            logger.success(f"USDA portions: {await seed_usda_portions(db, foods)}")
+            del foods
             dishes = await seed_dishes(db, overwrite_dishes, reembed)
             logger.success(f"Dishes: {dishes}")
             missing = await seed_missing_dishes(db)
             logger.success(f"Missing dishes: {missing}")
+            logger.success(f"Families: {await seed_families(db)}")
+            logger.success(f"Aliases: {await seed_aliases(db, reembed)}")
+            logger.success(f"Dish portions: {await seed_dish_portions(db)}")
     finally:
         await close_db()
 
