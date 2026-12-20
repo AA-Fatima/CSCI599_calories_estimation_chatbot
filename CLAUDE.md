@@ -79,6 +79,8 @@ Status as of 21 Dec 2026: Stage 0 mostly done; Stage 1 started: eval set (199 ca
 - Order: eval set + baseline → normalize → schema (aliases, families, portions) → aliases → hybrid retrieval → parser + select + new pipeline → portions → modifications → fallback → embedding comparison → frontend (after the backend numbers are measured).
 - Fix the chat-pipeline bugs and infrastructure issues listed in "Code review findings" (items 4–19).
 - **Reproducible evaluation:** one script that runs the test set against this system, GPT and DeepSeek, and writes MAE / RMSE / MAPE to CSV for the paper.
+- **Provider fallback for the live app (plan, build after the new pipeline is done):** primary provider → fallback provider on error/timeout → if both fail, answer from the DB only (exact/alias match) or a clear "try again" message, **never a 500**. Log which provider answered each message. **Evaluation runs never use fallback: one provider per run.** Which provider is primary is decided from the dev results (GPT vs DeepSeek accuracy and cost).
+- **After each Stage 1 step** (normalize, aliases, hybrid retrieval, ...) run the dev eval with `--note` so `results/summary.csv` shows what each change improved. Headline metric: `case_accuracy_strict` (cases with a not-in-DB item are scored leniently and reported separately).
 
 ### Stage 2 — User features
 
