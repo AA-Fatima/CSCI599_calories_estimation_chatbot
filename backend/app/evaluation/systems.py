@@ -58,7 +58,7 @@ async def top_usda(db: AsyncSession, embedding: list[float], k: int = TOP_K) -> 
 
 
 class VectorBaseline:
-    """No LLM: embed the lowercased raw query and take the nearest dish or USDA food.
+    """No LLM: embed the raw query (normalized) and take the nearest dish or USDA food.
 
     A retrieval-only floor for the new hybrid retrieval. It always returns one item,
     so it cannot handle several foods, families or "not in the database".
@@ -72,7 +72,7 @@ class VectorBaseline:
         return {"provider": "none", "model": "none", "embedding_model": settings.embedding_model}
 
     async def predict(self, query: str, country: str, db: AsyncSession) -> Prediction:
-        emb = await _encode(query.strip().lower())
+        emb = await _encode(query)  # normalized by the embedding service
         dishes = await top_dishes(db, emb)
         usda = await top_usda(db, emb)
         # Nearest overall: compare the best dish and the best USDA food by distance.

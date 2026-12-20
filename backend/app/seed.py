@@ -161,7 +161,7 @@ async def seed_usda(db: AsyncSession, reembed: bool) -> dict[str, int]:
     if needs_embedding:
         logger.info(f"USDA: computing {len(needs_embedding)} embeddings...")
         ids = sorted(needs_embedding)
-        vectors = _embedder()([foods[i].description.lower() for i in ids])
+        vectors = _embedder()([foods[i].description for i in ids])  # normalized by the service
         embeddings = dict(zip(ids, vectors, strict=True))
 
     for chunk in _chunks(to_write):
@@ -270,7 +270,7 @@ async def seed_dishes(db: AsyncSession, overwrite: bool, reembed: bool) -> dict[
     vectors: dict[tuple[str, str], list[float]] = {}
     if need_emb:
         logger.info(f"Dishes: computing {len(need_emb)} embeddings...")
-        encoded = _embedder()([d["dish_name"].lower() for d in need_emb])
+        encoded = _embedder()([d["dish_name"] for d in need_emb])  # normalized by the service
         vectors = {
             _dish_key(d["dish_name"], d["country"]): v
             for d, v in zip(need_emb, encoded, strict=True)

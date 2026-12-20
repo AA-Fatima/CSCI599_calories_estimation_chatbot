@@ -5,6 +5,7 @@ from loguru import logger
 from sentence_transformers import SentenceTransformer
 
 from app.config import settings
+from app.matching.normalize import normalize
 
 
 class EmbeddingService:
@@ -26,9 +27,12 @@ class EmbeddingService:
             self._model = SentenceTransformer(settings.embedding_model)
             logger.info("Embedding model loaded successfully")
 
+    # Every text is normalized here (app/matching/normalize.py), so the seed, the chat
+    # pipeline and the admin routes always embed the same form of a name.
+
     def encode(self, text: str) -> list[float]:
         """
-        Generate embedding for a single text.
+        Generate embedding for a single text (normalized first).
 
         Args:
             text: Input text
@@ -36,12 +40,14 @@ class EmbeddingService:
         Returns:
             Embedding vector as list of floats
         """
-        embedding = self._model.encode(text, convert_to_numpy=True, show_progress_bar=False)
+        embedding = self._model.encode(
+            normalize(text), convert_to_numpy=True, show_progress_bar=False
+        )
         return embedding.tolist()
 
     def encode_batch(self, texts: list[str], batch_size: int = 32) -> list[list[float]]:
         """
-        Generate embeddings for multiple texts.
+        Generate embeddings for multiple texts (normalized first).
 
         Args:
             texts: List of input texts
@@ -54,7 +60,10 @@ class EmbeddingService:
             return []
 
         embeddings = self._model.encode(
-            texts, convert_to_numpy=True, batch_size=batch_size, show_progress_bar=len(texts) > 100
+            [normalize(t) for t in texts],
+            convert_to_numpy=True,
+            batch_size=batch_size,
+            show_progress_bar=len(texts) > 100,
         )
         return [emb.tolist() for emb in embeddings]
 
