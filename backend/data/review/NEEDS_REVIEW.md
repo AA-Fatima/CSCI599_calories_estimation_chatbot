@@ -1,0 +1,37 @@
+# Needs your decision (data)
+
+Things Claude found while working on code. Nothing here was changed; code keeps working
+with the current data and the eval numbers improve as these get fixed.
+
+## 1. Alias draft: `dish_aliases_draft.csv` (21 Dec 2026)
+
+858 aliases for 220 of the 223 Lebanese dishes, drafted by openai/gpt-4o with
+`scripts/draft_dish_aliases.py --country Lebanon` (the LLM saw only dish names and main
+ingredients, never the eval queries). Fill `keep (yes/no)`, then copy the kept rows
+(dish_name, country, alias, language) to `backend/data/dish_aliases.csv` and run
+`python -m app.seed`. Not imported until you do.
+
+Flags in the `notes` column:
+
+- **equals eval query (11 rows, 5 of them TEST)**: e.g. `tabbouleh | tabouleh` (u067 test),
+  `zaatar manoushe | man2oushe zaatar` (u002 test). They are real names, so keeping them is
+  right for the app, but they make those test cases trivially easy. Your call: keep them
+  (and say so in the paper) or drop the TEST ones for the thesis numbers.
+- **is the name of another dish (11)**: e.g. `eggplant dip | baba ghanouj`. Usually drop.
+- **also given for (25)**: the same alias for two dishes (e.g. `بامية باللحم` for both
+  `bamia with beef` and `okra stew with meat`). Keep it for one dish at most, or drop it.
+- **is a family name (2)**: generic names belong to the family, not to one dish.
+- Not flagged but worth a look: some generic names slipped through, e.g.
+  `molokhia with chicken | mloukhieh` (that is the molokhia family name in Arabizi).
+
+## 2. `bamia with beef` (Lebanon, 275 kcal)
+
+Its recipe has no beef (see `recipe_issues.csv`), it is not in the bamieh family, and it
+looks like a duplicate of `okra stew with meat` (491 kcal). Decide: fix the recipe, add it
+to the bamieh family, or list it in `possible_duplicates.csv`.
+
+## 3. Still open from before
+
+- `dish_families.csv`: defaults for the other 18 families (only warak enab and bamieh have
+  one). Without a default the bot asks.
+- `possible_duplicates.csv`, `recipe_issues.csv`, `dishes_to_add.csv`: unchanged.
