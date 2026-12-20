@@ -1,0 +1,3 @@
+run,date,git_commit,system,provider,model,split,cases,case_accuracy,item_accuracy,item_count_accuracy,recall_at_5,recall_cases,errors,seconds
+2026-12-20_215218_vector_none_dev,2026-12-20T21:52:18+00:00,5f9359c-dirty,vector,none,none,dev,108,0.1852,0.1695,0.9167,0.2542,59,0,146.3
+2026-12-20_215750_current_openai_dev,2026-12-20T21:57:50+00:00,5f9359c-dirty,current,openai,gpt-4o,dev,108,0.4259,0.3898,0.9167,0.661,59,0,319.5

@@ -1,0 +1,6753 @@
+{
+ "run": "2026-12-20_215750_current_openai_dev",
+ "date": "2026-12-20T21:57:50+00:00",
+ "git_commit": "5f9359c-dirty",
+ "system": "current",
+ "provider": "openai",
+ "model": "gpt-4o",
+ "temperature": 0.0,
+ "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+ "split": "dev",
+ "eval_file": "data/eval/matching_eval.json",
+ "summary": {
+  "overall": {
+   "cases": 108,
+   "case_accuracy": 0.4259,
+   "item_accuracy": 0.3898,
+   "item_count_accuracy": 0.9167,
+   "recall_at_5": 0.661,
+   "recall_cases": 59,
+   "errors": 0
+  },
+  "by_tag": {
+   "family": {
+    "cases": 30,
+    "case_accuracy": 0.3333,
+    "item_accuracy": 0.303,
+    "item_count_accuracy": 0.9,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "generic": {
+    "cases": 30,
+    "case_accuracy": 0.3333,
+    "item_accuracy": 0.303,
+    "item_count_accuracy": 0.9,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "ingredient": {
+    "cases": 9,
+    "case_accuracy": 0.7778,
+    "item_accuracy": 0.7778,
+    "item_count_accuracy": 1.0,
+    "recall_at_5": 0.8889,
+    "recall_cases": 9,
+    "errors": 0
+   },
+   "modification": {
+    "cases": 6,
+    "case_accuracy": 0.0,
+    "item_accuracy": 0.0,
+    "item_count_accuracy": 0.8333,
+    "recall_at_5": 0.0,
+    "recall_cases": 2,
+    "errors": 0
+   },
+   "multi": {
+    "cases": 10,
+    "case_accuracy": 0.1,
+    "item_accuracy": 0.05,
+    "item_count_accuracy": 0.1,
+    "recall_at_5": 1.0,
+    "recall_cases": 1,
+    "errors": 0
+   },
+   "not_in_db": {
+    "cases": 16,
+    "case_accuracy": 0.3125,
+    "item_accuracy": 0.2632,
+    "item_count_accuracy": 0.8125,
+    "recall_at_5": null,
+    "recall_cases": 0,
+    "errors": 0
+   },
+   "quantity": {
+    "cases": 18,
+    "case_accuracy": 0.4444,
+    "item_accuracy": 0.381,
+    "item_count_accuracy": 0.8333,
+    "recall_at_5": 0.5385,
+    "recall_cases": 13,
+    "errors": 0
+   },
+   "spelling": {
+    "cases": 4,
+    "case_accuracy": 0.0,
+    "item_accuracy": 0.0,
+    "item_count_accuracy": 1.0,
+    "recall_at_5": 0.0,
+    "recall_cases": 4,
+    "errors": 0
+   },
+   "typo": {
+    "cases": 14,
+    "case_accuracy": 0.3571,
+    "item_accuracy": 0.3333,
+    "item_count_accuracy": 0.9286,
+    "recall_at_5": 0.6,
+    "recall_cases": 10,
+    "errors": 0
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "m001",
+   "split": "dev",
+   "tags": [
+    "spelling"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": "sujuk sandwich"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fajita Sandwich",
+     "dish_name_arabic": "ساندويتش فاهيتا",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Peppers, sweet, green, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Cheese, cheddar",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "sujuk sandwich",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m002",
+   "split": "dev",
+   "tags": [
+    "spelling"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Fajita"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fajita",
+     "dish_name_arabic": "فاهيتا",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Peppers, sweet, green, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      }
+     ]
+    },
+    "response_dish": "Fajita",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m003",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": "sujuk sandwich"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fajita Sandwich",
+     "dish_name_arabic": null,
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, flank, steak, separable lean and fat, trimmed to 0\" fat, choice, cooked, grilled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Peppers, sweet, green, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Cheese, cheddar",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "sujuk sandwich",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m004",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": "sujuk sandwich"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fajita Sandwich",
+     "dish_name_arabic": null,
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, flank, steak, lean only, cooked, grilled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Peppers, sweet, green, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Cheese, cheddar",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "sujuk sandwich",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m005",
+   "split": "dev",
+   "tags": [
+    "spelling",
+    "modification"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": "sujuk sandwich"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fajita Sandwich",
+     "dish_name_arabic": "ساندويتش فاهيتا",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Peppers, sweet, green, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Potatoes, french fries",
+       "weight_g": 60.0
+      }
+     ]
+    },
+    "response_dish": "sujuk sandwich",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m006",
+   "split": "dev",
+   "tags": [
+    "spelling",
+    "modification"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": "sujuk sandwich"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fajita Sandwich",
+     "dish_name_arabic": "ساندويتش فاهيتا",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "add_ingredient",
+     "modifications": [
+      {
+       "action": "add",
+       "ingredient": "Potatoes, french fries",
+       "new_weight_g": 100.0
+      }
+     ],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 120.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Peppers, sweet, red, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "sujuk sandwich",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m007",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Shawarma"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma",
+     "dish_name_arabic": "شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Yogurt, plain, whole milk",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, coriander seed",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Shawarma",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m013",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Mahashi"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mahashi",
+     "dish_name_arabic": "محاشي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Zucchini, includes skin, raw",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, red, ripe, raw, year round average",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Mahashi",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m017",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 3,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:boiled eggs with bread|Lebanon",
+     "family": null,
+     "label": "boiled eggs with bread"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Boiled Eggs with Turkey and Cheddar",
+     "dish_name_arabic": null,
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Egg, whole, cooked, hard-boiled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Turkey, all classes, breast, meat only, roasted",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Cheese, cheddar",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "boiled eggs with bread",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m019",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:saj bread|Lebanon",
+     "family": null,
+     "label": "saj bread"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Chickpeas and Bread",
+     "dish_name_arabic": "حمص وخبز",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 60.0
+      }
+     ]
+    },
+    "response_dish": "saj bread",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "m033",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:171413",
+     "family": null,
+     "label": "Oil, olive, salad or cooking"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Olive Oil",
+     "dish_name_arabic": "زيت زيتون",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 13.5
+      }
+     ]
+    },
+    "response_dish": "Oil, olive, salad or cooking",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u006",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": "mujadara"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mujadara",
+     "dish_name_arabic": "مجدرة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lentils, mature seeds, cooked, boiled, without salt",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "mujadara",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u007",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": "mujadara"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mujadara",
+     "dish_name_arabic": "مجدرة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lentils, mature seeds, cooked, boiled, without salt",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "mujadara",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u008",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": "mujadara"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mujadara",
+     "dish_name_arabic": "مجدرة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lentils, mature seeds, cooked, boiled, without salt",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "mujadara",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u012",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kibbeh zghartawiye|Lebanon",
+     "family": null,
+     "label": "kibbeh zghartawiye"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kibbeh Msabbaha",
+     "dish_name_arabic": "كبة مصبحة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bulgur, cooked",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 1.0
+      }
+     ]
+    },
+    "response_dish": "kibbeh zghartawiye",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u013",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Kafkir Msabbaha"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kafkir Msabbaha",
+     "dish_name_arabic": "كفكير مسبحة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chickpeas, mature seeds, cooked, boiled, without salt",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Paprika",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Kafkir Msabbaha",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u015",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Mloukhieh"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mloukhieh",
+     "dish_name_arabic": "ملوخية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Jute, potherb, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Chicken, broilers or fryers, meat only, cooked, roasted",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Coriander (cilantro) leaves, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Mloukhieh",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u016",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Molokhia"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Molokhia",
+     "dish_name_arabic": "ملوخية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, meat and skin, cooked, stewed",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Molokhia, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Spices, coriander seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Molokhia",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u017",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Mloukhieh"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mloukhieh",
+     "dish_name_arabic": "ملوخية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Jute, cooked, boiled, drained, without salt",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Coriander (cilantro) leaves, raw",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "Mloukhieh",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u018",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Molokhia"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Molokhia",
+     "dish_name_arabic": "ملوخية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, meat and skin, cooked, stewed",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Molokhia, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Coriander, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      }
+     ]
+    },
+    "response_dish": "Molokhia",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u019",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Mloukhieh"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mloukhieh",
+     "dish_name_arabic": "ملوخية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Jute, cooked, boiled, drained, without salt",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Coriander (cilantro) leaves, raw",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "Mloukhieh",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u020",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Mloukhieh"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mloukhieh",
+     "dish_name_arabic": "ملوخية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Jute, potherb, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Chicken, broilers or fryers, meat only, cooked, roasted",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Coriander (cilantro) leaves, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Mloukhieh",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u021",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Molokhia with Rice"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Molokhia with Rice",
+     "dish_name_arabic": "ملوخية مع رز",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Molokhia, leaves, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Chicken, broilers or fryers, meat only, cooked, stewed",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Coriander, leaves, raw",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "Molokhia with Rice",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u022",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:molokhia with chicken|Lebanon",
+     "family": null,
+     "label": "molokhia with chicken"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Chicken Mloukhieh",
+     "dish_name_arabic": "ملوخية دجاج",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Jute, potherb, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Coriander (cilantro) leaves, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "molokhia with chicken",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u023",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Molokhia"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Molokhia",
+     "dish_name_arabic": "ملوخية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Molokhia, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "Molokhia",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u024",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": "vegetarian stuffed grape leaves"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Grape Leaves",
+     "dish_name_arabic": "ورق عنب بزيت",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Grape leaves, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "vegetarian stuffed grape leaves",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u025",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": "vegetarian stuffed grape leaves"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Grape Leaves with Meat",
+     "dish_name_arabic": "ورق عنب باللحم",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Grape leaves, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Tomato paste, canned",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "vegetarian stuffed grape leaves",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u026",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": "vegetarian stuffed grape leaves"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Grape Leaves",
+     "dish_name_arabic": "ورق عنب",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Grape leaves, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "vegetarian stuffed grape leaves",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u027",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": "vegetarian stuffed grape leaves"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Grape Leaves",
+     "dish_name_arabic": "ورق عنب",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Grape leaves, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "vegetarian stuffed grape leaves",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u028",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": "vegetarian stuffed grape leaves"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Grape Leaves",
+     "dish_name_arabic": "ورق عنب",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Grape leaves, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "vegetarian stuffed grape leaves",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u029",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": "vegetarian stuffed grape leaves"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Grape Leaves",
+     "dish_name_arabic": "ورق عنب",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Grape leaves, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Lemons, raw, without peel",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "vegetarian stuffed grape leaves",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u030",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": "vegetarian stuffed grape leaves"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Grape Leaves",
+     "dish_name_arabic": "ورق عنب محشي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Grape leaves, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "vegetarian stuffed grape leaves",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u031",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "modification",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:egg with cheddar and oatmeal bread|Lebanon",
+     "family": null,
+     "label": "egg with cheddar and oatmeal bread"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Egg Omelette with Tabbouleh",
+     "dish_name_arabic": "عجة بالزيت مع تبولة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Egg, whole, raw, fresh",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Parsley, fresh",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Bulgur, cooked",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "egg with cheddar and oatmeal bread",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u032",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:egg fried with olive oil|Lebanon",
+     "family": null,
+     "label": "egg fried with olive oil"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fried Eggs and French Fries",
+     "dish_name_arabic": "عجة مقلية وبطاطا مقلية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Egg, whole, cooked, fried",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Potatoes, french fries",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "egg fried with olive oil",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u033",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Sfiha"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Sfiha",
+     "dish_name_arabic": "لحم بعجين",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Sfiha",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u034",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Sfiha"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Sfiha",
+     "dish_name_arabic": "لحم بعجين",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Sfiha",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u035",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi ajweh|Lebanon",
+     "family": null,
+     "label": "kaak bi ajweh"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Lahm bi Ajeen",
+     "dish_name_arabic": "لحم بعجين",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Parsley, fresh",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "kaak bi ajweh",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u036",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi ajweh|Lebanon",
+     "family": null,
+     "label": "kaak bi ajweh"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Lahm bi Ajeen",
+     "dish_name_arabic": "لحم بعجين",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "kaak bi ajweh",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u037",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Sfiha Baalbakeye"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Sfiha Baalbakeye",
+     "dish_name_arabic": "صفيحة بعلبكية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Sfiha Baalbakeye",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u038",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Sfiha Baalbakieh"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Sfiha Baalbakieh",
+     "dish_name_arabic": "صفيحة بعلبكية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Yogurt, plain, whole milk",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Sfiha Baalbakieh",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u050",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta mishwiye|Lebanon",
+     "family": null,
+     "label": "kafta mishwiye"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shikh Kafta",
+     "dish_name_arabic": "شيخ كفتة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, cooked, pan-browned",
+       "weight_g": 160.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "kafta mishwiye",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u051",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:osmalliye bil joz|Lebanon",
+     "family": null,
+     "label": "osmalliye bil joz"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kafta bil furn",
+     "dish_name_arabic": "كفتة بالفرن",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 160.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Parsley, fresh",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "osmalliye bil joz",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u052",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Kafta Meshwi"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kafta Meshwi",
+     "dish_name_arabic": "كفتة مشوية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Spices, black pepper",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Kafta Meshwi",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u061",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma plate|Lebanon",
+     "family": null,
+     "label": "chicken shawarma plate"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Chicken Shawarma",
+     "dish_name_arabic": "شاورما دجاج",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, coriander seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, paprika",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "chicken shawarma plate",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u062",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma plate|Lebanon",
+     "family": null,
+     "label": "chicken shawarma plate"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Chicken Shawarma",
+     "dish_name_arabic": "شاورما دجاج",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Yogurt, plain, whole milk",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, coriander seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, paprika",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 1.0
+      }
+     ]
+    },
+    "response_dish": "chicken shawarma plate",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u063",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma plate|Lebanon",
+     "family": null,
+     "label": "chicken shawarma plate"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Chicken Shawarma",
+     "dish_name_arabic": "شاورما دجاج",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Yogurt, plain, whole milk",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, coriander seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, paprika",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 1.0
+      }
+     ]
+    },
+    "response_dish": "chicken shawarma plate",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u064",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Shawarma"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma",
+     "dish_name_arabic": "شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Cucumber, with peel, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, coriander seed",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Shawarma",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u065",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Shawarma"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma",
+     "dish_name_arabic": "شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "Shawarma",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u087",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Shawarma Plate"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma Plate",
+     "dish_name_arabic": "شاورما طبق",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Shawarma Plate",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u088",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Shawarma Plate"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma Plate",
+     "dish_name_arabic": "شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Shawarma Plate",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u089",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "none",
+     "key": null,
+     "family": null,
+     "label": "Sorry, I don't have information about unknown_dish."
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "unknown_dish",
+     "dish_name_arabic": null,
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": []
+    },
+    "response_dish": "Error",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u090",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lentil soup with lemon|Lebanon",
+     "family": null,
+     "label": "lentil soup with lemon"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Lentil Soup",
+     "dish_name_arabic": "شوربة العدس",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lentils, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Carrots, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Water, tap, drinking",
+       "weight_g": 500.0
+      }
+     ]
+    },
+    "response_dish": "lentil soup with lemon",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u091",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lentil soup with lemon|Lebanon",
+     "family": null,
+     "label": "lentil soup with lemon"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Lentil Soup",
+     "dish_name_arabic": "شوربة عدس",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lentils, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Carrots, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Water, tap, drinking",
+       "weight_g": 300.0
+      }
+     ]
+    },
+    "response_dish": "lentil soup with lemon",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u092",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lentil soup with lemon|Lebanon",
+     "family": null,
+     "label": "lentil soup with lemon"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Lentil Soup",
+     "dish_name_arabic": "شوربة عدس",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lentils, raw",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Carrots, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Water, tap, drinking",
+       "weight_g": 300.0
+      }
+     ]
+    },
+    "response_dish": "lentil soup with lemon",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u093",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:grilled halloumi wrap|Lebanon",
+     "family": null,
+     "label": "grilled halloumi wrap"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Grilled Halloumi",
+     "dish_name_arabic": "حلومي مشوي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Cheese, halloumi",
+       "weight_g": 100.0
+      }
+     ]
+    },
+    "response_dish": "grilled halloumi wrap",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u094",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:grilled halloumi wrap|Lebanon",
+     "family": null,
+     "label": "grilled halloumi wrap"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Grilled Halloumi",
+     "dish_name_arabic": "حلومي مشوي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Cheese, halloumi",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "grilled halloumi wrap",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u095",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:grilled halloumi wrap|Lebanon",
+     "family": null,
+     "label": "grilled halloumi wrap"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Grilled Halloumi",
+     "dish_name_arabic": "حلومي مشوي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Cheese, halloumi",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "grilled halloumi wrap",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u096",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:grilled halloumi wrap|Lebanon",
+     "family": null,
+     "label": "grilled halloumi wrap"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Grilled Halloumi",
+     "dish_name_arabic": "مشوي حلومي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Cheese, halloumi",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Cucumbers, with peel, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "grilled halloumi wrap",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u099",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:quinoa salad|Lebanon",
+     "family": null,
+     "label": "quinoa salad"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Eggplant Salad",
+     "dish_name_arabic": "متبل باذنجان",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Eggplant, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "quinoa salad",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u100",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Mtabal Baytenjen"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mtabal Baytenjen",
+     "dish_name_arabic": "متبل باذنجان",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Eggplant, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Yogurt, plain, whole milk",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Mtabal Baytenjen",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u101",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:eggplant dip|Lebanon",
+     "family": null,
+     "label": "eggplant dip"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Eggplant Moutabbal",
+     "dish_name_arabic": "متبل باذنجان",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Eggplant, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "eggplant dip",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u102",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:stuffed zucchini|Lebanon",
+     "family": null,
+     "label": "stuffed zucchini"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Zucchini",
+     "dish_name_arabic": "كوسا محشي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Zucchini, raw",
+       "weight_g": 200.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Tomato sauce, canned, no salt added",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "stuffed zucchini",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u103",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:stuffed zucchini|Lebanon",
+     "family": null,
+     "label": "stuffed zucchini"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Zucchini",
+     "dish_name_arabic": "كوسا محشي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Zucchini, raw",
+       "weight_g": 200.0
+      },
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, raw, unenriched",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Tomato paste, canned",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "stuffed zucchini",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u104",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Stuffed Vegetables"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Vegetables",
+     "dish_name_arabic": "محاشي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Zucchini, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bell peppers, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Stuffed Vegetables",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u105",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Mahashi"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mahashi",
+     "dish_name_arabic": "محاشي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Zucchini, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Mahashi",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u106",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Stuffed Vegetables"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Stuffed Vegetables",
+     "dish_name_arabic": "محشي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Stuffed Vegetables",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u107",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": "kousa mahshi"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Mahshi",
+     "dish_name_arabic": "محشي",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Zucchini, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Beef, ground, 85% lean meat / 15% fat, raw",
+       "weight_g": 60.0
+      },
+      {
+       "name": "Tomato paste, canned",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "kousa mahshi",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u108",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": "fattoush"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fattoush",
+     "dish_name_arabic": "فتوش",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Cucumbers, with peel, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Radishes, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, spring or scallions (includes tops and bulb), raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Mint, fresh",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 1.0
+      }
+     ]
+    },
+    "response_dish": "fattoush",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u109",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": "fattoush"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fattoush",
+     "dish_name_arabic": "فتوش",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Cucumbers, with peel, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Radishes, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, spring or scallions (includes tops and bulb), raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Mint, fresh",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 1.0
+      }
+     ]
+    },
+    "response_dish": "fattoush",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u110",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": "fattoush"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fattoush",
+     "dish_name_arabic": "فتوش",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Cucumbers, with peel, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Radishes, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, spring or scallions (includes tops and bulb), raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Mint, fresh",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 1.0
+      }
+     ]
+    },
+    "response_dish": "fattoush",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u111",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": "fattoush"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fattoush",
+     "dish_name_arabic": "فتوش",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Cucumbers, with peel, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Radishes, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, spring or scallions (includes tops and bulb), raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Mint, fresh",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 1.0
+      }
+     ]
+    },
+    "response_dish": "fattoush",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u112",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": "fattoush"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fattoush",
+     "dish_name_arabic": "فتوش",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Cucumbers, with peel, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Radishes, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Onions, spring or scallions (includes tops and bulb), raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Mint, fresh",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Lemon juice, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 1.0
+      }
+     ]
+    },
+    "response_dish": "fattoush",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u116",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": "sujuk sandwich"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma Sandwich",
+     "dish_name_arabic": "ساندويش شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, cooked, pan-browned",
+       "weight_g": 160.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "sujuk sandwich",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u117",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken sandwich|Lebanon",
+     "family": null,
+     "label": "chicken sandwich"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Chicken Shawarma Sandwich",
+     "dish_name_arabic": "ساندويش شاورما دجاج",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "chicken sandwich",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u118",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": "sujuk sandwich"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma Sandwich",
+     "dish_name_arabic": "ساندويش شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, cooked, pan-browned",
+       "weight_g": 160.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "sujuk sandwich",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u123",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:171413",
+     "family": null,
+     "label": "Oil, olive, salad or cooking"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Olive Oil",
+     "dish_name_arabic": "زيت زيتون",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 13.5
+      }
+     ]
+    },
+    "response_dish": "Oil, olive, salad or cooking",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u124",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:171413",
+     "family": null,
+     "label": "Oil, olive, salad or cooking"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Olive Oil",
+     "dish_name_arabic": "زيت زيتون",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 13.5
+      }
+     ]
+    },
+    "response_dish": "Oil, olive, salad or cooking",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u125",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:171413",
+     "family": null,
+     "label": "Oil, olive, salad or cooking"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Olive Oil",
+     "dish_name_arabic": "زيت زيتون",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "query_calories",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 40.5
+      }
+     ]
+    },
+    "response_dish": "Oil, olive, salad or cooking",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u126",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:173424",
+     "family": null,
+     "label": "Egg, whole, cooked, hard-boiled"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Boiled Eggs",
+     "dish_name_arabic": "بيض مسلوق",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Egg, whole, cooked, hard-boiled",
+       "weight_g": 100.0
+      }
+     ]
+    },
+    "response_dish": "Egg, whole, cooked, hard-boiled",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u127",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:173424",
+     "family": null,
+     "label": "Egg, whole, cooked, hard-boiled"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Boiled Eggs",
+     "dish_name_arabic": "بيض مسلوق",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Egg, whole, cooked, hard-boiled",
+       "weight_g": 50.0
+      }
+     ]
+    },
+    "response_dish": "Egg, whole, cooked, hard-boiled",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u128",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:173424",
+     "family": null,
+     "label": "Egg, whole, cooked, hard-boiled"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Boiled Eggs",
+     "dish_name_arabic": "بيض مسلوق",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Egg, whole, cooked, hard-boiled",
+       "weight_g": 50.0
+      }
+     ]
+    },
+    "response_dish": "Egg, whole, cooked, hard-boiled",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u129",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:boiled eggs with bread|Lebanon",
+     "family": null,
+     "label": "boiled eggs with bread"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Eggs Malouk",
+     "dish_name_arabic": "بيض ملوك",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Egg, whole, cooked, hard-boiled",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Cucumber, with peel, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "boiled eggs with bread",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u138",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:rice with chicken and salad|Lebanon",
+     "family": null,
+     "label": "rice with chicken and salad"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Rice with Chicken and Lettuce Salad",
+     "dish_name_arabic": "رز مع دجاج وسلطة خس",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 120.0
+      },
+      {
+       "name": "Lettuce, cos or romaine, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Cucumbers, with peel, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "rice with chicken and salad",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u143",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Shawarma"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma",
+     "dish_name_arabic": "شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "remove_ingredient",
+     "modifications": [
+      {
+       "action": "remove",
+       "ingredient": "Garlic, raw",
+       "new_weight_g": null
+      }
+     ],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, cooked, pan-browned",
+       "weight_g": 160.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Shawarma",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u144",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Shawarma"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma",
+     "dish_name_arabic": "شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "remove_ingredient",
+     "modifications": [
+      {
+       "action": "remove",
+       "ingredient": "Potatoes, french fries",
+       "new_weight_g": null
+      }
+     ],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Shawarma",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u145",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Shawarma"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Shawarma",
+     "dish_name_arabic": "شاورما",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "modify_dish",
+     "modifications": [
+      {
+       "action": "remove",
+       "ingredient": "Potatoes, french fries",
+       "new_weight_g": null
+      }
+     ],
+     "ingredients_breakdown": [
+      {
+       "name": "Chicken, broilers or fryers, breast, skinless, boneless, meat only, cooked, grilled",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Shawarma",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u148",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Yakhnet Benye"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Yakhnet Benye",
+     "dish_name_arabic": "يخنة بنية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, stew meat, cooked, braised",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 100.0
+      }
+     ]
+    },
+    "response_dish": "Yakhnet Benye",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u155",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Kafta bil Siniyah"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kafta bil Siniyah",
+     "dish_name_arabic": "كفتة بالصينية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 200.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Parsley, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Spices, black pepper",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Kafta bil Siniyah",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u156",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Kafta"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kafta",
+     "dish_name_arabic": "كفتة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 160.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Parsley, fresh",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Kafta",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u157",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Kafta"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kafta",
+     "dish_name_arabic": "كفتة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 160.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 40.0
+      },
+      {
+       "name": "Parsley, fresh",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "Kafta",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u158",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:green bean stew|Lebanon",
+     "family": null,
+     "label": "green bean stew"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kafta and Potato Stew",
+     "dish_name_arabic": "يخنة كفتة وبطاطا",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Potatoes, white, flesh and skin, raw",
+       "weight_g": 200.0
+      },
+      {
+       "name": "Tomato products, canned, puree, with salt added",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "green bean stew",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u159",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:pea stew with rice|Lebanon",
+     "family": null,
+     "label": "pea stew with rice"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Kafta and Potato Stew with Rice and Vermicelli",
+     "dish_name_arabic": "يخنة كفتة وبطاطا مع رز بشعيرية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Potatoes, white, flesh and skin, raw",
+       "weight_g": 200.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Pasta, cooked, unenriched, not specified as to shape, made with egg",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Tomato products, canned, puree, without salt",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Spices, allspice, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, cinnamon, ground",
+       "weight_g": 1.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "pea stew with rice",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u160",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:bamia with beef|Lebanon",
+     "family": null,
+     "label": "bamia with beef"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Bamia",
+     "dish_name_arabic": "بامية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Okra, raw",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Tomatoes, red, ripe, raw, year round average",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 10.0
+      }
+     ]
+    },
+    "response_dish": "bamia with beef",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u161",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:okra stew with meat|Lebanon",
+     "family": null,
+     "label": "okra stew with meat"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Okra Stew",
+     "dish_name_arabic": "بامية",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Okra, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, cooked, pan-browned",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "okra stew with meat",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u162",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:rice and meat|Lebanon",
+     "family": null,
+     "label": "rice and meat"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Okra with Meat and Rice",
+     "dish_name_arabic": "بامية باللحم والأرز",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, chuck, blade roast, separable lean and fat, trimmed to 1/8\" fat, choice, cooked, braised",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Okra, raw",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Rice, white, long-grain, regular, cooked",
+       "weight_g": 180.0
+      },
+      {
+       "name": "Tomato products, canned, puree, without salt added",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "rice and meat",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u165",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:174915",
+     "family": null,
+     "label": "Bread, pita, white, enriched"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Pita Bread",
+     "dish_name_arabic": "خبز عربي",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 60.0
+      }
+     ]
+    },
+    "response_dish": "Bread, pita, white, enriched",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u166",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:falafel burger|Lebanon",
+     "family": null,
+     "label": "falafel burger"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Falafel Sandwich",
+     "dish_name_arabic": "فلافل خبز",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Chickpeas, mature seeds, cooked, boiled, without salt",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Parsley, fresh",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Onions, raw",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      },
+      {
+       "name": "Coriander, seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Cumin seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 1.0
+      },
+      {
+       "name": "Pepper, black",
+       "weight_g": 1.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Lettuce, raw",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "falafel burger",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u167",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Nos Rghif"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Nos Rghif",
+     "dish_name_arabic": "نص رغيف",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, cooked, pan-browned",
+       "weight_g": 60.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "Nos Rghif",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u168",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:rice pudding|Lebanon",
+     "family": null,
+     "label": "rice pudding"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Rice Pudding",
+     "dish_name_arabic": "رز بالحليب",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Rice, white, medium-grain, cooked",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Milk, whole, 3.25% milkfat",
+       "weight_g": 240.0
+      },
+      {
+       "name": "Sugar, white, granulated",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Spices, cinnamon, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Nuts, almonds",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "rice pudding",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u169",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:rice pudding|Lebanon",
+     "family": null,
+     "label": "rice pudding"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Rice Pudding",
+     "dish_name_arabic": "رز بحليب",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Rice, white, medium-grain, cooked",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Milk, whole, 3.25% milkfat",
+       "weight_g": 240.0
+      },
+      {
+       "name": "Sugar, white, granulated",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Spices, cinnamon, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Vanilla extract",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "rice pudding",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u170",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:rice pudding|Lebanon",
+     "family": null,
+     "label": "rice pudding"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Rice Pudding",
+     "dish_name_arabic": "رز بحليب",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Milk, whole, 3.25% milkfat",
+       "weight_g": 240.0
+      },
+      {
+       "name": "Rice, white, medium-grain, cooked",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Sugar, white, granulated",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Spices, cinnamon, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Nuts, almonds",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "rice pudding",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u173",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "usda",
+     "key": "usda:168019",
+     "family": null,
+     "label": "Octopus (Alaska Native)"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Akhtabout",
+     "dish_name_arabic": "أخطبوط",
+     "is_single_ingredient": true,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Octopus, raw",
+       "weight_g": 150.0
+      }
+     ]
+    },
+    "response_dish": "Octopus (Alaska Native)",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u174",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:egg fried with olive oil|Lebanon",
+     "family": null,
+     "label": "egg fried with olive oil"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Fried Eggplant with Garlic and Cilantro",
+     "dish_name_arabic": "مقلي ب الثوم و الكزبرة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Eggplant, raw",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Coriander (cilantro) leaves, raw",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Salt, table",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "egg fried with olive oil",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u175",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Amhiye"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Amhiye",
+     "dish_name_arabic": "امحيّة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Beef, ground, 80% lean meat / 20% fat, cooked, pan-browned",
+       "weight_g": 160.0
+      },
+      {
+       "name": "Bread, pita, white, enriched",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Seeds, sesame butter, tahini",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Pickles, cucumber, dill",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Tomatoes, raw",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "Amhiye",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u176",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Burbara"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Burbara",
+     "dish_name_arabic": "بربارة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Wheat, hard red spring, cooked",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Sugar, granulated",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Nuts, walnuts, english",
+       "weight_g": 15.0
+      },
+      {
+       "name": "Raisins, seedless",
+       "weight_g": 15.0
+      },
+      {
+       "name": "Spices, cinnamon, ground",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, anise seed",
+       "weight_g": 2.0
+      },
+      {
+       "name": "Spices, fennel seed",
+       "weight_g": 2.0
+      }
+     ]
+    },
+    "response_dish": "Burbara",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u178",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "predicted": [
+    {
+     "kind": "estimated",
+     "key": null,
+     "family": null,
+     "label": "Macaroni"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Macaroni",
+     "dish_name_arabic": "معكرونة",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Pasta, cooked, unenriched, without added salt",
+       "weight_g": 150.0
+      },
+      {
+       "name": "Tomatoes, red, ripe, raw, year round average",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Cheese, parmesan, grated",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Oil, olive, salad or cooking",
+       "weight_g": 10.0
+      },
+      {
+       "name": "Garlic, raw",
+       "weight_g": 5.0
+      }
+     ]
+    },
+    "response_dish": "Macaroni",
+    "source": "ai_estimated",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u179",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:maamoul with dates|Lebanon",
+     "family": null,
+     "label": "maamoul with dates"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Maamoul with Dates",
+     "dish_name_arabic": "معمول بالتمر",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Wheat flour, white, all-purpose, unenriched",
+       "weight_g": 100.0
+      },
+      {
+       "name": "Butter, salted",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Dates, medjool",
+       "weight_g": 80.0
+      },
+      {
+       "name": "Sugar, granulated",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Nuts, walnuts, english",
+       "weight_g": 30.0
+      }
+     ]
+    },
+    "response_dish": "maamoul with dates",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  },
+  {
+   "id": "u180",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:maamoul with walnuts|Lebanon",
+     "family": null,
+     "label": "maamoul with walnuts"
+    }
+   ],
+   "trace": {
+    "llm": {
+     "dish_name": "Maamoul with Walnuts",
+     "dish_name_arabic": "معمول جوز",
+     "is_single_ingredient": false,
+     "country_variant": "Lebanon",
+     "user_intent": "unknown_dish",
+     "modifications": [],
+     "ingredients_breakdown": [
+      {
+       "name": "Wheat flour, white, all-purpose, unenriched",
+       "weight_g": 50.0
+      },
+      {
+       "name": "Butter, salted",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Sugar, granulated",
+       "weight_g": 20.0
+      },
+      {
+       "name": "Nuts, walnuts, english",
+       "weight_g": 30.0
+      },
+      {
+       "name": "Dates, deglet noor",
+       "weight_g": 20.0
+      }
+     ]
+    },
+    "response_dish": "maamoul with walnuts",
+    "source": "dataset",
+    "candidates_from": "llm"
+   }
+  }
+ ]
+}
