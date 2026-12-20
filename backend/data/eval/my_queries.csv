@@ -1,1 +1,181 @@
 query,expected,notes
+man2ushet zaatar m3 khodra,zaatar manoushe with vegetables,group zaatar-manoushe; modification
+man2oushe zaatar,zaatar manoushe,group zaatar-manoushe
+man2ouche,manoushe (generic; default zaatar?),group manoushe-generic
+mana2ish,manoushe (generic; plural),group manoushe-generic
+manushe,manoushe (generic),group manoushe-generic
+mjadra,mjadara (generic),group mjadara
+majadara,mjadara (generic),group mjadara
+mjadara,mjadara (generic),group mjadara
+kebbe bl soneye,kibbeh bil sanieh,group kibbeh-sanieh
+kibbe bl syneye,kibbeh bil sanieh,group kibbeh-sanieh
+kibe bl sayneyeh,kibbeh bil sanieh,group kibbeh-sanieh
+kese msabba7a,1 bowl of msabbaha,group msabbaha; quantity; maybe not in DB
+kafkir msabbaha,1 ladle of msabbaha,group msabbaha; quantity; maybe not in DB
+keset hommous,1 bowl of hummus,group hummus; quantity
+mlokheye,molokhia (generic),group molokhia
+molokheye,molokhia (generic),group molokhia
+mlukheia,molokhia (generic),group molokhia
+mlukhieh,molokhia (generic),group molokhia
+mlo5eye,molokhia (generic),group molokhia
+mlo5eyeh,molokhia (generic),group molokhia
+aklt lyom sahen mlokhiehw rez,1 plate of molokhia + rice,group molokhia; multi; typo (no space)
+mlokheyet djej,molokhia with chicken,group molokhia
+hatet kafkir mlikheye w t2riban shi ml3ten rice,1 ladle of molokhia + about 2 spoons of rice,group molokhia; multi; quantity
+wara2 3enab b zet,vegetarian stuffed grape leaves,group warak-enab
+wara2 enab b lahme,stuffed grape leaves with meat,group warak-enab
+waraa enab,stuffed grape leaves (generic),group warak-enab
+wara2 3enab,stuffed grape leaves (generic),group warak-enab
+wara2 3inab,stuffed grape leaves (generic),group warak-enab
+wara2 aarish,stuffed grape leaves (generic),group warak-enab
+stuffed grape leaves,stuffed grape leaves (generic),group warak-enab; english
+lyom 3mlna 3ejje bl m2leye hatet shwyet zet w tabboule,fried ijjeh (herb omelette) with a little oil + tabbouleh,group ijjeh; multi; maybe not in DB
+aklt 3ejje m2leye w batata m2leye,fried ijjeh + french fries,group ijjeh; multi; maybe not in DB
+lahme b aajin,lahm bi ajin (meat pie),group lahm-bi-ajin
+la7me b 3ajin,lahm bi ajin (meat pie),group lahm-bi-ajin
+lahmi b aajeen,lahm bi ajin (meat pie),group lahm-bi-ajin
+la7mi b 3ajin,lahm bi ajin (meat pie),group lahm-bi-ajin
+sfiha baalbakeye,baalbak sfiha,group sfiha-baalbak
+sfi7a baalbakieh,baalbak sfiha,group sfiha-baalbak
+ka3ke b jbne,kaak with cheese,group kaak-cheese
+kaak with cheese,kaak with cheese,group kaak-cheese; english
+kaek m3 jbn,kaak with cheese,group kaak-cheese
+ka3ket jebne,kaak with cheese,group kaak-cheese
+ka3kt jibne,kaak with cheese,group kaak-cheese
+shish tawu2,shish tawook,group tawook
+shish tawouk,shish tawook,group tawook
+shish taauk,shish tawook,group tawook
+tawu2,tawook (generic),group tawook
+tawuukk,tawook (generic),group tawook; typo
+taoukk,tawook (generic),group tawook; typo
+shikh kafta,1 kafta skewer,group kafta; quantity
+ot3tek kafta bl frn,"kafta bil sanieh (oven kafta with tomato, onion, pepper)",group kafta-sanieh
+kafta mshweye,grilled kafta,group kafta
+fatteh b hommus,fatteh with chickpeas,group fatteh
+fattet hummus,fatteh with chickpeas,group fatteh
+fatteh with chickpeas,fatteh with chickpeas,group fatteh; english
+fattee,fatteh (generic),group fatteh; typo
+man2ushet jebne,cheese manoushe,group cheese-manoushe
+manoushe jebne,cheese manoushe,group cheese-manoushe
+cheese mnoushe,cheese manoushe,group cheese-manoushe; mixed
+منقوشة جبنة,cheese manoushe,group cheese-manoushe; arabic
+شاورما دجاج,chicken shawarma,group shawarma; arabic
+shawarma djej,chicken shawarma,group shawarma
+shawarma chicker,chicken shawarma,group shawarma; typo
+shwrma,shawarma (generic),group shawarma; typo
+showerma,shawarma (generic),group shawarma; typo
+taboule,tabbouleh,group tabbouleh
+tabouleh,tabbouleh,group tabbouleh
+tabule,tabbouleh,group tabbouleh
+tabuli,tabbouleh,group tabbouleh
+taboli,tabbouleh,group tabbouleh
+tabole,tabbouleh,group tabbouleh
+تبولة,tabbouleh,group tabbouleh; arabic
+تبولي,tabbouleh,group tabbouleh; arabic
+كبة,kibbeh (generic),group kibbeh-generic; arabic
+kibbeh,kibbeh (generic),group kibbeh-generic
+kebe,kibbeh (generic),group kibbeh-generic
+kibi,kibbeh (generic),group kibbeh-generic
+kibe,kibbeh (generic),group kibbeh-generic
+kebbe,kibbeh (generic),group kibbeh-generic
+kebbe nayye,raw kibbeh (kibbeh nayyeh),group kibbeh-nayyeh
+kibe nayye,raw kibbeh (kibbeh nayyeh),group kibbeh-nayyeh
+sahen foul,1 plate of foul,group foul; quantity
+ful,foul,group foul
+foul w hommos,foul + hummus (2 items or one mixed plate; both accepted),group foul; multi; ambiguous
+fol w hummus,foul + hummus (2 items or one mixed plate; both accepted),group foul; multi; ambiguous; typo
+humus,hummus,group hummus; typo
+shawarma pla,shawarma plate (generic),group shawarma-plate; typo
+shawrma plate,shawarma plate (generic),group shawarma-plate
+sahen shwmra,shawarma plate (generic),group shawarma-plate; typo
+lentil soup,lentil soup,group lentil-soup; english; maybe not in DB
+shorbet aadas,lentil soup,group lentil-soup
+3adas shorba,lentil soup,group lentil-soup
+halloume mshwe,grilled halloumi,group halloumi
+grilled hallumii,grilled halloumi,group halloumi; typo
+haloumi mshwi,grilled halloumi,group halloumi
+meshwi halloumi,grilled halloumi,group halloumi
+baba ghanuj,baba ghanouj,group baba-ghanouj
+baba ghanouj,baba ghanouj,group baba-ghanouj
+mtbal batnjen,eggplant mutabbal,group mutabbal
+mtbal baytenjen,eggplant mutabbal,group mutabbal
+batnjen moutabbal,eggplant mutabbal,group mutabbal
+kousa m7shi,kousa mahshi (stuffed zucchini),group kousa-mahshi
+stuffed zucchini,kousa mahshi (stuffed zucchini),group kousa-mahshi; english
+ma7ashe,mahshi (generic),group mahshi-generic
+mahashi,mahshi (generic),group mahshi-generic
+ma7shi,mahshi (generic),group mahshi-generic
+mahshi,mahshi (generic),group mahshi-generic
+fatoush,fattoush,group fattoush; typo
+fatush,fattoush,group fattoush; typo
+fatouch,fattoush,group fattoush; typo
+fatuch,fattoush,group fattoush; typo
+فتوش,fattoush,group fattoush; arabic
+kebbten m2lyin,2 fried kibbeh,group fried-kibbeh; quantity
+kebbe m2leye,fried kibbeh,group fried-kibbeh
+2 kebab mshweye,2 grilled meat kebab skewers,group kebab; quantity; in Lebanon kebab = grilled meat
+shandwish shawerma,shawarma sandwich (generic),group shawarma-sandwich; typo
+nos sandwish sawarma djej,half a chicken shawarma sandwich,group shawarma-sandwich; quantity
+nos sandwichet shawrma,half a shawarma sandwich (generic),group shawarma-sandwich; quantity
+kbbeyet laban,1 cup of yogurt,group laban; quantity
+laban 3iran,ayran (yogurt drink),group laban
+laban kese,1 cup of ayran (yogurt drink),group laban; quantity
+kes laban,1 cup of ayran (yogurt drink),group laban; quantity
+3 mle2e3 zet zeitun,3 tablespoons of olive oil,group olive-oil; quantity
+ml3et zayt zaytun,1 tablespoon of olive oil,group olive-oil; quantity
+olive oil 3 table spoon,3 tablespoons of olive oil,group olive-oil; english; quantity
+2 boiled egges,2 boiled eggs,group boiled-eggs; english; quantity
+bed maslu2,boiled eggs,group boiled-eggs
+bayd maslou2,boiled eggs,group boiled-eggs
+bayd malouk,boiled eggs,group boiled-eggs; typo of maslou2
+3 ars falefel,3 falafel pieces,group falafel; quantity
+3 2ras falefel,3 falafel pieces,group falafel; quantity
+ors falfel,1 falafel piece,group falafel; quantity
+maghmour,maghmour (eggplant/tomato/chickpea stew),group maghmour; maybe not in DB
+mnazzale,mnazzaleh (eggplant/tomato/potato in tomato sauce with chickpeas),group maghmour; maybe not in DB
+lyom tghadet sikhen lahme mshweye m3 6 hzuz batata m2leye,lunch: 2 grilled meat skewers + 6 french fry sticks,group lunch-meat; multi; meal; quantity (hez = 1 fry stick)
+6 habbet batata m2leye w ml3et mtbal hommus w keser taboule,6 french fry sticks + 1 spoon of hummus + a little tabbouleh,group lunch-meat; multi; quantity (mtabbal hommus = hummus)
+sandiwhs labne w zaytoun m3 banadoura,labneh sandwich with olives and tomato,group labneh-sandwich; typo
+rez m3 djej w salatet khas,rice with chicken + lettuce salad,group rice-chicken; multi
+alet baydten m3 awarma w ab3et khebez 3arabe,2 fried eggs with awarma + a piece of pita (about half a loaf),group eggs-awarma; multi; quantity
+kibbe b laban,kibbeh bil laban,group kibbeh-laban
+kebbeh b laban,kibbeh bil laban,group kibbeh-laban
+aklt kebbe b laban habbten kebbe w kafkir laban b rez,kibbeh bil laban: 2 kibbeh + 1 ladle of yogurt sauce with rice,group kibbeh-laban; multi; quantity
+shawarma bala toum,shawarma without garlic sauce,group shawarma-mod; modification
+shawrma bala fries,shawarma without fries,group shawarma-mod; modification
+shawarma bala batata,shawarma without fries,group shawarma-mod; modification
+sandiwsh tawu2 extra tum m3 aninet laban,tawook sandwich with extra garlic sauce + 1 bottle of ayran,group tawook-sandwich; multi; modification
+sahen rez w tawouk hatet 150g djej w 150g rez,rice and tawook plate: 150 g chicken + 150 g rice,group tawook-rice; quantity
+yakhnet benye kafkir yakhne w 100g rez,1 ladle of okra stew (bamieh) + 100 g rice,group bamieh; multi; quantity
+loubi4u b zet,green beans in oil (loubieh bi zeit),group loubieh; typo
+loubia b zet,green beans in oil (loubieh bi zeit),group loubieh
+loubieh,green beans in oil (loubieh bi zeit),group loubieh
+lobya,green beans in oil (loubieh bi zeit),group loubieh
+lobieh,green beans in oil (loubieh bi zeit),group loubieh
+kebbe mshweye,grilled kibbeh (with fat inside),group grilled-kibbeh; maybe not in DB
+kafta bl sinieh,"kafta bil sanieh (oven kafta with tomato, onion, pepper)",group kafta-sanieh
+osba3 kafta,1 kafta finger,group kafta-sanieh; quantity
+ot3et kafta,1 piece of kafta,group kafta-sanieh; quantity
+yakhnet kafta w batata,kafta and potato stew in tomato sauce,group kafta-stew; maybe not in DB
+kafkir yakhnet kafta w btata m3 rez b sh3ireye,1 ladle of kafta and potato stew + rice with vermicelli,group kafta-stew; multi; quantity
+bemye,okra stew (bamieh),group bamieh
+bemieh,okra stew (bamieh),group bamieh
+bamie b lahme w rez,okra stew with meat + rice,group bamieh; multi
+rez b sh3ireye,rice with vermicelli,group rice
+sahen roz,1 plate of rice,group rice; quantity
+rghif khebez 3arabe,1 pita loaf,group pita; quantity
+fal2et khebez,half a pita loaf,group pita; quantity
+nos rghif,half a pita loaf,group pita; quantity
+rez bl halib,rice pudding,group rice-pudding
+roz b 7alib,rice pudding,group rice-pudding
+riz bi halib,rice pudding,group rice-pudding
+halazoun,snails,group snails; added by Claude; maybe not in DB
+bzeze2 m2liye,fried snails,group snails; added by Claude; maybe not in DB
+akhtabout,octopus,group octopus; added by Claude; maybe not in DB
+akhtabout m2li b toum w kezbra,fried octopus with garlic and coriander,group octopus; added by Claude; maybe not in DB
+amhiye,burbara (boiled wheat with sugar and nuts),group burbara; added by Claude; maybe not in DB
+burbara,burbara (boiled wheat with sugar and nuts),group burbara; added by Claude; maybe not in DB
+zlebye,zalabia (fried dough),group zalabia; added by Claude; maybe not in DB
+ma3karoun,maakaroun (fried semolina sweet),group maakaroun; added by Claude; maybe not in DB
+ma3moul bl tamer,maamoul with dates,group maamoul; added by Claude
+2 ma3moul joz,2 maamoul with walnuts,group maamoul; quantity; added by Claude

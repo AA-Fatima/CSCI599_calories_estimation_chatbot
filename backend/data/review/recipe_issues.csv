@@ -1,0 +1,7 @@
+dish,country,issue,evidence,suggested fix (your decision),status
+ayran,Lebanon,contains watermelon,"ingredients: Yogurt, plain, whole milk 180 g + Watermelon, raw 60 g",remove the watermelon; ayran = yogurt + water + salt,open
+ful with olive oil and bread,Lebanon,wrong bean,"uses 'Beans, french, mature seeds, cooked' 220 g; ful = fava beans","USDA 173753 Broadbeans (fava beans), mature seeds, cooked (used by ful medames, Egypt)",open
+molokhia with chicken,Lebanon,spinach instead of molokhia,"uses Spinach, raw 200 g","USDA 168420 Jute, potherb, cooked (molokhia) or 168419 raw",open
+molokhia with rice,Egypt,spinach instead of molokhia,"uses Spinach, cooked 100 g","USDA 168420 Jute, potherb, cooked",open
+makmor batinjan,Lebanon,very little eggplant,"Eggplant, raw 30 g; eggplant is the main ingredient of maghmour",check the eggplant weight,open
+rice pudding / riz bi haleeb,Lebanon,two rice puddings with different values,rice pudding 493 kcal (240 g milk + 150 g rice + 40 g sugar); riz bi haleeb 245 kcal (150 g milk + 60 g rice + 15 g sugar),keep both (different portion sizes) or merge,open

@@ -80,3 +80,8 @@ shuwa,shuwa,Lebanon,957,767,957,no,,yes,
 tawook,shish tawook,Lebanon,261,261,1018,yes,,yes,"skewer only vs plates: range is partly portion size, not variant"
 tawook,tawook with rice,Lebanon,842,261,1018,yes,,yes,
 tawook,shish tawook plate,Lebanon,1018,261,1018,yes,,yes,plate with sides
+warak enab,warak enab,Lebanon,665,495,665,no,x,yes,default chosen by you (20 Dec 2026)
+warak enab,vegetarian stuffed grape leaves,Lebanon,495,495,665,no,,yes,
+bamieh,okra stew with meat,Lebanon,491,288,491,yes,x,yes,default chosen by you (20 Dec 2026)
+bamieh,okra stew with olive oil,Lebanon,288,288,491,yes,,yes,
+bamieh,bamia,Iraq,586,288,491,yes,,yes,"Iraq dish, kept because its name overlaps the family name"

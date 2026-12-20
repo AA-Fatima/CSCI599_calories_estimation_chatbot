@@ -3,7 +3,10 @@
  "format": {
   "accept": "dish:<name>|<country> or usda:<fdc_id>; any one is correct",
   "outcome": "match = one of 'accept'; family = resolve via the family (default or ask, per review/dish_families.csv); estimated = not in the DB, recipe fallback",
-  "status": "draft until reviewed; set to 'confirmed' (or delete the case)"
+  "status": "draft until reviewed; set to 'confirmed' (or delete the case)",
+  "alt_items": "optional: another item list that is also correct (e.g. 2 items or one mixed plate)",
+  "quantity": "optional: the quantity the user stated, {amount, unit}; grams are filled in the portions step",
+  "grams": "optional: accepted gram range, only when the user gave grams or a standard measure (USDA tablespoon, egg)"
  },
  "cases": [
   {
@@ -497,6 +500,4625 @@
    ],
    "status": "draft",
    "notes": ""
+  },
+  {
+   "id": "u001",
+   "split": "test",
+   "group": "zaatar-manoushe",
+   "source": "user",
+   "query": "man2ushet zaatar m3 khodra",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "modification"
+   ],
+   "expected_text": "zaatar manoushe with vegetables",
+   "items": [
+    {
+     "label": "zaatar manoushe",
+     "outcome": "match",
+     "accept": [
+      "dish:zaatar manoushe|Lebanon",
+      "dish:manakish zaatar|Lebanon"
+     ],
+     "modifications": [
+      {
+       "action": "add",
+       "label": "vegetables (khodra)",
+       "accept": [
+        "usda:170457",
+        "usda:168409",
+        "usda:2346406",
+        "usda:173475",
+        "usda:169094"
+       ]
+      }
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u002",
+   "split": "test",
+   "group": "zaatar-manoushe",
+   "source": "user",
+   "query": "man2oushe zaatar",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "zaatar manoushe",
+   "items": [
+    {
+     "label": "zaatar manoushe",
+     "outcome": "match",
+     "accept": [
+      "dish:zaatar manoushe|Lebanon",
+      "dish:manakish zaatar|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u003",
+   "split": "test",
+   "group": "manoushe-generic",
+   "source": "user",
+   "query": "man2ouche",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "manoushe (generic; default zaatar?)",
+   "items": [
+    {
+     "label": "manoushe",
+     "outcome": "family",
+     "family": "manakish / manoushe"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your note: default zaatar? -> set in review/dish_families.csv."
+  },
+  {
+   "id": "u004",
+   "split": "test",
+   "group": "manoushe-generic",
+   "source": "user",
+   "query": "mana2ish",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "manoushe (generic; plural)",
+   "items": [
+    {
+     "label": "manoushe",
+     "outcome": "family",
+     "family": "manakish / manoushe"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your note: default zaatar? -> set in review/dish_families.csv."
+  },
+  {
+   "id": "u005",
+   "split": "test",
+   "group": "manoushe-generic",
+   "source": "user",
+   "query": "manushe",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "manoushe (generic)",
+   "items": [
+    {
+     "label": "manoushe",
+     "outcome": "family",
+     "family": "manakish / manoushe"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your note: default zaatar? -> set in review/dish_families.csv."
+  },
+  {
+   "id": "u006",
+   "split": "dev",
+   "group": "mjadara",
+   "source": "user",
+   "query": "mjadra",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "mjadara (generic)",
+   "items": [
+    {
+     "label": "mjadara",
+     "outcome": "family",
+     "family": "mjadara"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u007",
+   "split": "dev",
+   "group": "mjadara",
+   "source": "user",
+   "query": "majadara",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "mjadara (generic)",
+   "items": [
+    {
+     "label": "mjadara",
+     "outcome": "family",
+     "family": "mjadara"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u008",
+   "split": "dev",
+   "group": "mjadara",
+   "source": "user",
+   "query": "mjadara",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "mjadara (generic)",
+   "items": [
+    {
+     "label": "mjadara",
+     "outcome": "family",
+     "family": "mjadara"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u009",
+   "split": "test",
+   "group": "kibbeh-sanieh",
+   "source": "user",
+   "query": "kebbe bl soneye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "kibbeh bil sanieh",
+   "items": [
+    {
+     "label": "kibbeh bil sanieh",
+     "outcome": "match",
+     "accept": [
+      "dish:kibbeh bil sanieh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "If you merge baked meat kibbeh into kibbeh bil sanieh (possible_duplicates.csv), it becomes accepted too."
+  },
+  {
+   "id": "u010",
+   "split": "test",
+   "group": "kibbeh-sanieh",
+   "source": "user",
+   "query": "kibbe bl syneye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "kibbeh bil sanieh",
+   "items": [
+    {
+     "label": "kibbeh bil sanieh",
+     "outcome": "match",
+     "accept": [
+      "dish:kibbeh bil sanieh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "If you merge baked meat kibbeh into kibbeh bil sanieh (possible_duplicates.csv), it becomes accepted too."
+  },
+  {
+   "id": "u011",
+   "split": "test",
+   "group": "kibbeh-sanieh",
+   "source": "user",
+   "query": "kibe bl sayneyeh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "kibbeh bil sanieh",
+   "items": [
+    {
+     "label": "kibbeh bil sanieh",
+     "outcome": "match",
+     "accept": [
+      "dish:kibbeh bil sanieh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "If you merge baked meat kibbeh into kibbeh bil sanieh (possible_duplicates.csv), it becomes accepted too."
+  },
+  {
+   "id": "u012",
+   "split": "dev",
+   "group": "msabbaha",
+   "source": "user",
+   "query": "kese msabba7a",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "expected_text": "1 bowl of msabbaha",
+   "items": [
+    {
+     "label": "msabbaha",
+     "outcome": "estimated",
+     "quantity": {
+      "amount": 1,
+      "unit": "bowl (kese)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": "Not in the DB. Near miss: balila, hummus (should NOT be returned as a match)."
+  },
+  {
+   "id": "u013",
+   "split": "dev",
+   "group": "msabbaha",
+   "source": "user",
+   "query": "kafkir msabbaha",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "expected_text": "1 ladle of msabbaha",
+   "items": [
+    {
+     "label": "msabbaha",
+     "outcome": "estimated",
+     "quantity": {
+      "amount": 1,
+      "unit": "ladle (kafkir)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": "Not in the DB. Near miss: balila, hummus."
+  },
+  {
+   "id": "u014",
+   "split": "test",
+   "group": "hummus",
+   "source": "user",
+   "query": "keset hommous",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "1 bowl of hummus",
+   "items": [
+    {
+     "label": "hummus",
+     "outcome": "match",
+     "accept": [
+      "dish:hummus|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "bowl (kese)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u015",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "mlokheye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "molokhia (generic)",
+   "items": [
+    {
+     "label": "molokhia",
+     "outcome": "family",
+     "family": "molokhia"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u016",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "molokheye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "molokhia (generic)",
+   "items": [
+    {
+     "label": "molokhia",
+     "outcome": "family",
+     "family": "molokhia"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u017",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "mlukheia",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "molokhia (generic)",
+   "items": [
+    {
+     "label": "molokhia",
+     "outcome": "family",
+     "family": "molokhia"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u018",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "mlukhieh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "molokhia (generic)",
+   "items": [
+    {
+     "label": "molokhia",
+     "outcome": "family",
+     "family": "molokhia"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u019",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "mlo5eye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "molokhia (generic)",
+   "items": [
+    {
+     "label": "molokhia",
+     "outcome": "family",
+     "family": "molokhia"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u020",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "mlo5eyeh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "molokhia (generic)",
+   "items": [
+    {
+     "label": "molokhia",
+     "outcome": "family",
+     "family": "molokhia"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u021",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "aklt lyom sahen mlokhiehw rez",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "typo",
+    "generic",
+    "family"
+   ],
+   "expected_text": "1 plate of molokhia + rice",
+   "items": [
+    {
+     "label": "molokhia",
+     "outcome": "family",
+     "family": "molokhia",
+     "quantity": {
+      "amount": 1,
+      "unit": "plate"
+     }
+    },
+    {
+     "label": "rice",
+     "outcome": "match",
+     "accept": [
+      "usda:168878",
+      "usda:169753",
+      "usda:168935",
+      "dish:rice with vermicelli|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: typo (no space)"
+  },
+  {
+   "id": "u022",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "mlokheyet djej",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "molokhia with chicken",
+   "items": [
+    {
+     "label": "molokhia with chicken",
+     "outcome": "match",
+     "accept": [
+      "dish:molokhia with chicken|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u023",
+   "split": "dev",
+   "group": "molokhia",
+   "source": "user",
+   "query": "hatet kafkir mlikheye w t2riban shi ml3ten rice",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "expected_text": "1 ladle of molokhia + about 2 spoons of rice",
+   "items": [
+    {
+     "label": "molokhia",
+     "outcome": "family",
+     "family": "molokhia",
+     "quantity": {
+      "amount": 1,
+      "unit": "ladle (kafkir)"
+     }
+    },
+    {
+     "label": "rice",
+     "outcome": "match",
+     "accept": [
+      "usda:168878",
+      "usda:169753",
+      "usda:168935",
+      "dish:rice with vermicelli|Lebanon"
+     ],
+     "quantity": {
+      "amount": 2,
+      "unit": "spoon (about)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u024",
+   "split": "dev",
+   "group": "warak-enab",
+   "source": "user",
+   "query": "wara2 3enab b zet",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "vegetarian stuffed grape leaves",
+   "items": [
+    {
+     "label": "vegetarian stuffed grape leaves",
+     "outcome": "match",
+     "accept": [
+      "dish:vegetarian stuffed grape leaves|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u025",
+   "split": "dev",
+   "group": "warak-enab",
+   "source": "user",
+   "query": "wara2 enab b lahme",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "stuffed grape leaves with meat",
+   "items": [
+    {
+     "label": "stuffed grape leaves with meat",
+     "outcome": "match",
+     "accept": [
+      "dish:warak enab|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u026",
+   "split": "dev",
+   "group": "warak-enab",
+   "source": "user",
+   "query": "waraa enab",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "stuffed grape leaves (generic)",
+   "items": [
+    {
+     "label": "stuffed grape leaves",
+     "outcome": "family",
+     "family": "warak enab"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u027",
+   "split": "dev",
+   "group": "warak-enab",
+   "source": "user",
+   "query": "wara2 3enab",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "stuffed grape leaves (generic)",
+   "items": [
+    {
+     "label": "stuffed grape leaves",
+     "outcome": "family",
+     "family": "warak enab"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u028",
+   "split": "dev",
+   "group": "warak-enab",
+   "source": "user",
+   "query": "wara2 3inab",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "stuffed grape leaves (generic)",
+   "items": [
+    {
+     "label": "stuffed grape leaves",
+     "outcome": "family",
+     "family": "warak enab"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u029",
+   "split": "dev",
+   "group": "warak-enab",
+   "source": "user",
+   "query": "wara2 aarish",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "stuffed grape leaves (generic)",
+   "items": [
+    {
+     "label": "stuffed grape leaves",
+     "outcome": "family",
+     "family": "warak enab"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u030",
+   "split": "dev",
+   "group": "warak-enab",
+   "source": "user",
+   "query": "stuffed grape leaves",
+   "country": "Lebanon",
+   "language": "en",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "stuffed grape leaves (generic)",
+   "items": [
+    {
+     "label": "stuffed grape leaves",
+     "outcome": "family",
+     "family": "warak enab"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u031",
+   "split": "dev",
+   "group": "ijjeh",
+   "source": "user",
+   "query": "lyom 3mlna 3ejje bl m2leye hatet shwyet zet w tabboule",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "modification",
+    "not_in_db"
+   ],
+   "expected_text": "fried ijjeh (herb omelette) with a little oil + tabbouleh",
+   "items": [
+    {
+     "label": "fried ijjeh (herb omelette)",
+     "outcome": "estimated",
+     "modifications": [
+      {
+       "action": "add",
+       "label": "a little oil",
+       "accept": [
+        "usda:171413",
+        "usda:172370",
+        "usda:172336"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u032",
+   "split": "dev",
+   "group": "ijjeh",
+   "source": "user",
+   "query": "aklt 3ejje m2leye w batata m2leye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "not_in_db"
+   ],
+   "expected_text": "fried ijjeh + french fries",
+   "items": [
+    {
+     "label": "fried ijjeh (herb omelette)",
+     "outcome": "estimated"
+    },
+    {
+     "label": "french fries",
+     "outcome": "match",
+     "accept": [
+      "usda:170698",
+      "usda:169836"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u033",
+   "split": "dev",
+   "group": "lahm-bi-ajin",
+   "source": "user",
+   "query": "lahme b aajin",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "lahm bi ajin (meat pie)",
+   "items": [
+    {
+     "label": "lahm bi ajin",
+     "outcome": "match",
+     "accept": [
+      "dish:sfiha|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "lahm bi ajin = sfiha (not sfeeha), your answer."
+  },
+  {
+   "id": "u034",
+   "split": "dev",
+   "group": "lahm-bi-ajin",
+   "source": "user",
+   "query": "la7me b 3ajin",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "lahm bi ajin (meat pie)",
+   "items": [
+    {
+     "label": "lahm bi ajin",
+     "outcome": "match",
+     "accept": [
+      "dish:sfiha|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "lahm bi ajin = sfiha (not sfeeha), your answer."
+  },
+  {
+   "id": "u035",
+   "split": "dev",
+   "group": "lahm-bi-ajin",
+   "source": "user",
+   "query": "lahmi b aajeen",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "lahm bi ajin (meat pie)",
+   "items": [
+    {
+     "label": "lahm bi ajin",
+     "outcome": "match",
+     "accept": [
+      "dish:sfiha|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "lahm bi ajin = sfiha (not sfeeha), your answer."
+  },
+  {
+   "id": "u036",
+   "split": "dev",
+   "group": "lahm-bi-ajin",
+   "source": "user",
+   "query": "la7mi b 3ajin",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "lahm bi ajin (meat pie)",
+   "items": [
+    {
+     "label": "lahm bi ajin",
+     "outcome": "match",
+     "accept": [
+      "dish:sfiha|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "lahm bi ajin = sfiha (not sfeeha), your answer."
+  },
+  {
+   "id": "u037",
+   "split": "dev",
+   "group": "sfiha-baalbak",
+   "source": "user",
+   "query": "sfiha baalbakeye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "baalbak sfiha",
+   "items": [
+    {
+     "label": "sfiha baalbakiyeh",
+     "outcome": "match",
+     "accept": [
+      "dish:sfeeha baalbak|Lebanon",
+      "dish:sfeeha|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "sfeeha and sfeeha baalbak are identical (possible_duplicates.csv): both accepted."
+  },
+  {
+   "id": "u038",
+   "split": "dev",
+   "group": "sfiha-baalbak",
+   "source": "user",
+   "query": "sfi7a baalbakieh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "baalbak sfiha",
+   "items": [
+    {
+     "label": "sfiha baalbakiyeh",
+     "outcome": "match",
+     "accept": [
+      "dish:sfeeha baalbak|Lebanon",
+      "dish:sfeeha|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "sfeeha and sfeeha baalbak are identical (possible_duplicates.csv): both accepted."
+  },
+  {
+   "id": "u039",
+   "split": "test",
+   "group": "kaak-cheese",
+   "source": "user",
+   "query": "ka3ke b jbne",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "kaak with cheese",
+   "items": [
+    {
+     "label": "kaak with cheese",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u040",
+   "split": "test",
+   "group": "kaak-cheese",
+   "source": "user",
+   "query": "kaak with cheese",
+   "country": "Lebanon",
+   "language": "en",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "kaak with cheese",
+   "items": [
+    {
+     "label": "kaak with cheese",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u041",
+   "split": "test",
+   "group": "kaak-cheese",
+   "source": "user",
+   "query": "kaek m3 jbn",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "kaak with cheese",
+   "items": [
+    {
+     "label": "kaak with cheese",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u042",
+   "split": "test",
+   "group": "kaak-cheese",
+   "source": "user",
+   "query": "ka3ket jebne",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "kaak with cheese",
+   "items": [
+    {
+     "label": "kaak with cheese",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u043",
+   "split": "test",
+   "group": "kaak-cheese",
+   "source": "user",
+   "query": "ka3kt jibne",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "kaak with cheese",
+   "items": [
+    {
+     "label": "kaak with cheese",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u044",
+   "split": "test",
+   "group": "tawook",
+   "source": "user",
+   "query": "shish tawu2",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "shish tawook",
+   "items": [
+    {
+     "label": "shish tawook",
+     "outcome": "match",
+     "accept": [
+      "dish:shish tawook|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u045",
+   "split": "test",
+   "group": "tawook",
+   "source": "user",
+   "query": "shish tawouk",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "shish tawook",
+   "items": [
+    {
+     "label": "shish tawook",
+     "outcome": "match",
+     "accept": [
+      "dish:shish tawook|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u046",
+   "split": "test",
+   "group": "tawook",
+   "source": "user",
+   "query": "shish taauk",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "shish tawook",
+   "items": [
+    {
+     "label": "shish tawook",
+     "outcome": "match",
+     "accept": [
+      "dish:shish tawook|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u047",
+   "split": "test",
+   "group": "tawook",
+   "source": "user",
+   "query": "tawu2",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "tawook (generic)",
+   "items": [
+    {
+     "label": "tawook",
+     "outcome": "family",
+     "family": "tawook"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u048",
+   "split": "test",
+   "group": "tawook",
+   "source": "user",
+   "query": "tawuukk",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "expected_text": "tawook (generic)",
+   "items": [
+    {
+     "label": "tawook",
+     "outcome": "family",
+     "family": "tawook"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u049",
+   "split": "test",
+   "group": "tawook",
+   "source": "user",
+   "query": "taoukk",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "expected_text": "tawook (generic)",
+   "items": [
+    {
+     "label": "tawook",
+     "outcome": "family",
+     "family": "tawook"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u050",
+   "split": "dev",
+   "group": "kafta",
+   "source": "user",
+   "query": "shikh kafta",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "1 kafta skewer",
+   "items": [
+    {
+     "label": "kafta skewer",
+     "outcome": "match",
+     "accept": [
+      "dish:kafta mishwiye|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "skewer (shikh)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u051",
+   "split": "dev",
+   "group": "kafta-sanieh",
+   "source": "user",
+   "query": "ot3tek kafta bl frn",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "kafta bil sanieh (oven kafta with tomato, onion, pepper)",
+   "items": [
+    {
+     "label": "kafta bil sanieh",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Not in the DB. Near miss: daoud basha (meatballs in tomato sauce)."
+  },
+  {
+   "id": "u052",
+   "split": "dev",
+   "group": "kafta",
+   "source": "user",
+   "query": "kafta mshweye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "grilled kafta",
+   "items": [
+    {
+     "label": "grilled kafta",
+     "outcome": "match",
+     "accept": [
+      "dish:kafta mishwiye|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u053",
+   "split": "test",
+   "group": "fatteh",
+   "source": "user",
+   "query": "fatteh b hommus",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "fatteh with chickpeas",
+   "items": [
+    {
+     "label": "fatteh with chickpeas",
+     "outcome": "match",
+     "accept": [
+      "dish:fatteh with chickpeas|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u054",
+   "split": "test",
+   "group": "fatteh",
+   "source": "user",
+   "query": "fattet hummus",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "fatteh with chickpeas",
+   "items": [
+    {
+     "label": "fatteh with chickpeas",
+     "outcome": "match",
+     "accept": [
+      "dish:fatteh with chickpeas|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u055",
+   "split": "test",
+   "group": "fatteh",
+   "source": "user",
+   "query": "fatteh with chickpeas",
+   "country": "Lebanon",
+   "language": "en",
+   "tags": [],
+   "expected_text": "fatteh with chickpeas",
+   "items": [
+    {
+     "label": "fatteh with chickpeas",
+     "outcome": "match",
+     "accept": [
+      "dish:fatteh with chickpeas|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u056",
+   "split": "test",
+   "group": "fatteh",
+   "source": "user",
+   "query": "fattee",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "expected_text": "fatteh (generic)",
+   "items": [
+    {
+     "label": "fatteh",
+     "outcome": "family",
+     "family": "fatteh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u057",
+   "split": "test",
+   "group": "cheese-manoushe",
+   "source": "user",
+   "query": "man2ushet jebne",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "cheese manoushe",
+   "items": [
+    {
+     "label": "cheese manoushe",
+     "outcome": "match",
+     "accept": [
+      "dish:cheese manoushe|Lebanon",
+      "dish:manakish cheese|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u058",
+   "split": "test",
+   "group": "cheese-manoushe",
+   "source": "user",
+   "query": "manoushe jebne",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "cheese manoushe",
+   "items": [
+    {
+     "label": "cheese manoushe",
+     "outcome": "match",
+     "accept": [
+      "dish:cheese manoushe|Lebanon",
+      "dish:manakish cheese|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u059",
+   "split": "test",
+   "group": "cheese-manoushe",
+   "source": "user",
+   "query": "cheese mnoushe",
+   "country": "Lebanon",
+   "language": "mixed",
+   "tags": [],
+   "expected_text": "cheese manoushe",
+   "items": [
+    {
+     "label": "cheese manoushe",
+     "outcome": "match",
+     "accept": [
+      "dish:cheese manoushe|Lebanon",
+      "dish:manakish cheese|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u060",
+   "split": "test",
+   "group": "cheese-manoushe",
+   "source": "user",
+   "query": "منقوشة جبنة",
+   "country": "Lebanon",
+   "language": "ar",
+   "tags": [],
+   "expected_text": "cheese manoushe",
+   "items": [
+    {
+     "label": "cheese manoushe",
+     "outcome": "match",
+     "accept": [
+      "dish:cheese manoushe|Lebanon",
+      "dish:manakish cheese|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u061",
+   "split": "dev",
+   "group": "shawarma",
+   "source": "user",
+   "query": "شاورما دجاج",
+   "country": "Lebanon",
+   "language": "ar",
+   "tags": [],
+   "expected_text": "chicken shawarma",
+   "items": [
+    {
+     "label": "chicken shawarma",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma wrap|Lebanon",
+      "dish:chicken shawarma plate|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "No 'sandwich' or 'plate' given: wrap or plate both accepted."
+  },
+  {
+   "id": "u062",
+   "split": "dev",
+   "group": "shawarma",
+   "source": "user",
+   "query": "shawarma djej",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "chicken shawarma",
+   "items": [
+    {
+     "label": "chicken shawarma",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma wrap|Lebanon",
+      "dish:chicken shawarma plate|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "No 'sandwich' or 'plate' given: wrap or plate both accepted."
+  },
+  {
+   "id": "u063",
+   "split": "dev",
+   "group": "shawarma",
+   "source": "user",
+   "query": "shawarma chicker",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "chicken shawarma",
+   "items": [
+    {
+     "label": "chicken shawarma",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma wrap|Lebanon",
+      "dish:chicken shawarma plate|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "No 'sandwich' or 'plate' given: wrap or plate both accepted."
+  },
+  {
+   "id": "u064",
+   "split": "dev",
+   "group": "shawarma",
+   "source": "user",
+   "query": "shwrma",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "expected_text": "shawarma (generic)",
+   "items": [
+    {
+     "label": "shawarma",
+     "outcome": "family",
+     "family": "shawarma"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u065",
+   "split": "dev",
+   "group": "shawarma",
+   "source": "user",
+   "query": "showerma",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "expected_text": "shawarma (generic)",
+   "items": [
+    {
+     "label": "shawarma",
+     "outcome": "family",
+     "family": "shawarma"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u066",
+   "split": "test",
+   "group": "tabbouleh",
+   "source": "user",
+   "query": "taboule",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "tabbouleh",
+   "items": [
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u067",
+   "split": "test",
+   "group": "tabbouleh",
+   "source": "user",
+   "query": "tabouleh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "tabbouleh",
+   "items": [
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u068",
+   "split": "test",
+   "group": "tabbouleh",
+   "source": "user",
+   "query": "tabule",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "tabbouleh",
+   "items": [
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u069",
+   "split": "test",
+   "group": "tabbouleh",
+   "source": "user",
+   "query": "tabuli",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "tabbouleh",
+   "items": [
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u070",
+   "split": "test",
+   "group": "tabbouleh",
+   "source": "user",
+   "query": "taboli",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "tabbouleh",
+   "items": [
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u071",
+   "split": "test",
+   "group": "tabbouleh",
+   "source": "user",
+   "query": "tabole",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "tabbouleh",
+   "items": [
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u072",
+   "split": "test",
+   "group": "tabbouleh",
+   "source": "user",
+   "query": "تبولة",
+   "country": "Lebanon",
+   "language": "ar",
+   "tags": [],
+   "expected_text": "tabbouleh",
+   "items": [
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u073",
+   "split": "test",
+   "group": "tabbouleh",
+   "source": "user",
+   "query": "تبولي",
+   "country": "Lebanon",
+   "language": "ar",
+   "tags": [],
+   "expected_text": "tabbouleh",
+   "items": [
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u074",
+   "split": "test",
+   "group": "kibbeh-generic",
+   "source": "user",
+   "query": "كبة",
+   "country": "Lebanon",
+   "language": "ar",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "kibbeh (generic)",
+   "items": [
+    {
+     "label": "kibbeh",
+     "outcome": "family",
+     "family": "kibbeh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u075",
+   "split": "test",
+   "group": "kibbeh-generic",
+   "source": "user",
+   "query": "kibbeh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "kibbeh (generic)",
+   "items": [
+    {
+     "label": "kibbeh",
+     "outcome": "family",
+     "family": "kibbeh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u076",
+   "split": "test",
+   "group": "kibbeh-generic",
+   "source": "user",
+   "query": "kebe",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "kibbeh (generic)",
+   "items": [
+    {
+     "label": "kibbeh",
+     "outcome": "family",
+     "family": "kibbeh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u077",
+   "split": "test",
+   "group": "kibbeh-generic",
+   "source": "user",
+   "query": "kibi",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "kibbeh (generic)",
+   "items": [
+    {
+     "label": "kibbeh",
+     "outcome": "family",
+     "family": "kibbeh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u078",
+   "split": "test",
+   "group": "kibbeh-generic",
+   "source": "user",
+   "query": "kibe",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "kibbeh (generic)",
+   "items": [
+    {
+     "label": "kibbeh",
+     "outcome": "family",
+     "family": "kibbeh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u079",
+   "split": "test",
+   "group": "kibbeh-generic",
+   "source": "user",
+   "query": "kebbe",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "kibbeh (generic)",
+   "items": [
+    {
+     "label": "kibbeh",
+     "outcome": "family",
+     "family": "kibbeh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u080",
+   "split": "test",
+   "group": "kibbeh-nayyeh",
+   "source": "user",
+   "query": "kebbe nayye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "raw kibbeh (kibbeh nayyeh)",
+   "items": [
+    {
+     "label": "kibbeh nayyeh",
+     "outcome": "match",
+     "accept": [
+      "dish:kibbeh nayyeh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u081",
+   "split": "test",
+   "group": "kibbeh-nayyeh",
+   "source": "user",
+   "query": "kibe nayye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "raw kibbeh (kibbeh nayyeh)",
+   "items": [
+    {
+     "label": "kibbeh nayyeh",
+     "outcome": "match",
+     "accept": [
+      "dish:kibbeh nayyeh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u082",
+   "split": "test",
+   "group": "foul",
+   "source": "user",
+   "query": "sahen foul",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "expected_text": "1 plate of foul",
+   "items": [
+    {
+     "label": "foul",
+     "outcome": "family",
+     "family": "ful",
+     "quantity": {
+      "amount": 1,
+      "unit": "plate (sahen)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u083",
+   "split": "test",
+   "group": "foul",
+   "source": "user",
+   "query": "ful",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "foul",
+   "items": [
+    {
+     "label": "foul",
+     "outcome": "family",
+     "family": "ful"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u084",
+   "split": "test",
+   "group": "foul",
+   "source": "user",
+   "query": "foul w hommos",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "ambiguous",
+    "generic",
+    "family"
+   ],
+   "expected_text": "foul + hummus (2 items or one mixed plate; both accepted)",
+   "items": [
+    {
+     "label": "foul",
+     "outcome": "family",
+     "family": "ful"
+    },
+    {
+     "label": "hummus",
+     "outcome": "match",
+     "accept": [
+      "dish:hummus|Lebanon"
+     ]
+    }
+   ],
+   "alt_items": [
+    [
+     {
+      "label": "foul and hummus mixed plate",
+      "outcome": "estimated"
+     }
+    ]
+   ],
+   "status": "draft",
+   "notes": "Your rule: 2 items or one mixed plate, both accepted (no mixed-plate dish in the DB, so that form is estimated)."
+  },
+  {
+   "id": "u085",
+   "split": "test",
+   "group": "foul",
+   "source": "user",
+   "query": "fol w hummus",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "ambiguous",
+    "typo",
+    "generic",
+    "family"
+   ],
+   "expected_text": "foul + hummus (2 items or one mixed plate; both accepted)",
+   "items": [
+    {
+     "label": "foul",
+     "outcome": "family",
+     "family": "ful"
+    },
+    {
+     "label": "hummus",
+     "outcome": "match",
+     "accept": [
+      "dish:hummus|Lebanon"
+     ]
+    }
+   ],
+   "alt_items": [
+    [
+     {
+      "label": "foul and hummus mixed plate",
+      "outcome": "estimated"
+     }
+    ]
+   ],
+   "status": "draft",
+   "notes": "Your rule: 2 items or one mixed plate, both accepted (no mixed-plate dish in the DB, so that form is estimated)."
+  },
+  {
+   "id": "u086",
+   "split": "test",
+   "group": "hummus",
+   "source": "user",
+   "query": "humus",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "hummus",
+   "items": [
+    {
+     "label": "hummus",
+     "outcome": "match",
+     "accept": [
+      "dish:hummus|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u087",
+   "split": "dev",
+   "group": "shawarma-plate",
+   "source": "user",
+   "query": "shawarma pla",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "shawarma plate (generic)",
+   "items": [
+    {
+     "label": "shawarma plate",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma plate|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Only plate in the DB is the chicken one."
+  },
+  {
+   "id": "u088",
+   "split": "dev",
+   "group": "shawarma-plate",
+   "source": "user",
+   "query": "shawrma plate",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "shawarma plate (generic)",
+   "items": [
+    {
+     "label": "shawarma plate",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma plate|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Only plate in the DB is the chicken one."
+  },
+  {
+   "id": "u089",
+   "split": "dev",
+   "group": "shawarma-plate",
+   "source": "user",
+   "query": "sahen shwmra",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "shawarma plate (generic)",
+   "items": [
+    {
+     "label": "shawarma plate",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma plate|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Only plate in the DB is the chicken one."
+  },
+  {
+   "id": "u090",
+   "split": "dev",
+   "group": "lentil-soup",
+   "source": "user",
+   "query": "lentil soup",
+   "country": "Lebanon",
+   "language": "en",
+   "tags": [],
+   "expected_text": "lentil soup",
+   "items": [
+    {
+     "label": "lentil soup",
+     "outcome": "match",
+     "accept": [
+      "dish:shorbet adas|Lebanon",
+      "dish:lentil soup with lemon|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u091",
+   "split": "dev",
+   "group": "lentil-soup",
+   "source": "user",
+   "query": "shorbet aadas",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "lentil soup",
+   "items": [
+    {
+     "label": "lentil soup",
+     "outcome": "match",
+     "accept": [
+      "dish:shorbet adas|Lebanon",
+      "dish:lentil soup with lemon|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u092",
+   "split": "dev",
+   "group": "lentil-soup",
+   "source": "user",
+   "query": "3adas shorba",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "lentil soup",
+   "items": [
+    {
+     "label": "lentil soup",
+     "outcome": "match",
+     "accept": [
+      "dish:shorbet adas|Lebanon",
+      "dish:lentil soup with lemon|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u093",
+   "split": "dev",
+   "group": "halloumi",
+   "source": "user",
+   "query": "halloume mshwe",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "grilled halloumi",
+   "items": [
+    {
+     "label": "grilled halloumi",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Not the halloumi cheese plate (a different dish); halloumi is not in USDA."
+  },
+  {
+   "id": "u094",
+   "split": "dev",
+   "group": "halloumi",
+   "source": "user",
+   "query": "grilled hallumii",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo",
+    "not_in_db"
+   ],
+   "expected_text": "grilled halloumi",
+   "items": [
+    {
+     "label": "grilled halloumi",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Not the halloumi cheese plate (a different dish); halloumi is not in USDA."
+  },
+  {
+   "id": "u095",
+   "split": "dev",
+   "group": "halloumi",
+   "source": "user",
+   "query": "haloumi mshwi",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "grilled halloumi",
+   "items": [
+    {
+     "label": "grilled halloumi",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Not the halloumi cheese plate (a different dish); halloumi is not in USDA."
+  },
+  {
+   "id": "u096",
+   "split": "dev",
+   "group": "halloumi",
+   "source": "user",
+   "query": "meshwi halloumi",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "grilled halloumi",
+   "items": [
+    {
+     "label": "grilled halloumi",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Not the halloumi cheese plate (a different dish); halloumi is not in USDA."
+  },
+  {
+   "id": "u097",
+   "split": "test",
+   "group": "baba-ghanouj",
+   "source": "user",
+   "query": "baba ghanuj",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "baba ghanouj",
+   "items": [
+    {
+     "label": "baba ghanouj",
+     "outcome": "match",
+     "accept": [
+      "dish:baba ghanouj|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u098",
+   "split": "test",
+   "group": "baba-ghanouj",
+   "source": "user",
+   "query": "baba ghanouj",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "baba ghanouj",
+   "items": [
+    {
+     "label": "baba ghanouj",
+     "outcome": "match",
+     "accept": [
+      "dish:baba ghanouj|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u099",
+   "split": "dev",
+   "group": "mutabbal",
+   "source": "user",
+   "query": "mtbal batnjen",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "eggplant mutabbal",
+   "items": [
+    {
+     "label": "eggplant mutabbal",
+     "outcome": "match",
+     "accept": [
+      "dish:mutabbal|Lebanon",
+      "dish:eggplant dip|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "'eggplant dip' has the same ingredients (possible_duplicates.csv): both accepted."
+  },
+  {
+   "id": "u100",
+   "split": "dev",
+   "group": "mutabbal",
+   "source": "user",
+   "query": "mtbal baytenjen",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "eggplant mutabbal",
+   "items": [
+    {
+     "label": "eggplant mutabbal",
+     "outcome": "match",
+     "accept": [
+      "dish:mutabbal|Lebanon",
+      "dish:eggplant dip|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "'eggplant dip' has the same ingredients (possible_duplicates.csv): both accepted."
+  },
+  {
+   "id": "u101",
+   "split": "dev",
+   "group": "mutabbal",
+   "source": "user",
+   "query": "batnjen moutabbal",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "eggplant mutabbal",
+   "items": [
+    {
+     "label": "eggplant mutabbal",
+     "outcome": "match",
+     "accept": [
+      "dish:mutabbal|Lebanon",
+      "dish:eggplant dip|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "'eggplant dip' has the same ingredients (possible_duplicates.csv): both accepted."
+  },
+  {
+   "id": "u102",
+   "split": "dev",
+   "group": "kousa-mahshi",
+   "source": "user",
+   "query": "kousa m7shi",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "kousa mahshi (stuffed zucchini)",
+   "items": [
+    {
+     "label": "kousa mahshi",
+     "outcome": "match",
+     "accept": [
+      "dish:kousa mahshi|Lebanon",
+      "dish:stuffed zucchini|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "'stuffed zucchini' = kousa mahshi (possible_duplicates.csv): both accepted."
+  },
+  {
+   "id": "u103",
+   "split": "dev",
+   "group": "kousa-mahshi",
+   "source": "user",
+   "query": "stuffed zucchini",
+   "country": "Lebanon",
+   "language": "en",
+   "tags": [],
+   "expected_text": "kousa mahshi (stuffed zucchini)",
+   "items": [
+    {
+     "label": "kousa mahshi",
+     "outcome": "match",
+     "accept": [
+      "dish:kousa mahshi|Lebanon",
+      "dish:stuffed zucchini|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "'stuffed zucchini' = kousa mahshi (possible_duplicates.csv): both accepted."
+  },
+  {
+   "id": "u104",
+   "split": "dev",
+   "group": "mahshi-generic",
+   "source": "user",
+   "query": "ma7ashe",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "mahshi (generic)",
+   "items": [
+    {
+     "label": "mahshi",
+     "outcome": "family",
+     "family": "mahshi (stuffed vegetables)"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u105",
+   "split": "dev",
+   "group": "mahshi-generic",
+   "source": "user",
+   "query": "mahashi",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "mahshi (generic)",
+   "items": [
+    {
+     "label": "mahshi",
+     "outcome": "family",
+     "family": "mahshi (stuffed vegetables)"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u106",
+   "split": "dev",
+   "group": "mahshi-generic",
+   "source": "user",
+   "query": "ma7shi",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "mahshi (generic)",
+   "items": [
+    {
+     "label": "mahshi",
+     "outcome": "family",
+     "family": "mahshi (stuffed vegetables)"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u107",
+   "split": "dev",
+   "group": "mahshi-generic",
+   "source": "user",
+   "query": "mahshi",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "mahshi (generic)",
+   "items": [
+    {
+     "label": "mahshi",
+     "outcome": "family",
+     "family": "mahshi (stuffed vegetables)"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u108",
+   "split": "dev",
+   "group": "fattoush",
+   "source": "user",
+   "query": "fatoush",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "fattoush",
+   "items": [
+    {
+     "label": "fattoush",
+     "outcome": "match",
+     "accept": [
+      "dish:fattoush|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u109",
+   "split": "dev",
+   "group": "fattoush",
+   "source": "user",
+   "query": "fatush",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "fattoush",
+   "items": [
+    {
+     "label": "fattoush",
+     "outcome": "match",
+     "accept": [
+      "dish:fattoush|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u110",
+   "split": "dev",
+   "group": "fattoush",
+   "source": "user",
+   "query": "fatouch",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "fattoush",
+   "items": [
+    {
+     "label": "fattoush",
+     "outcome": "match",
+     "accept": [
+      "dish:fattoush|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u111",
+   "split": "dev",
+   "group": "fattoush",
+   "source": "user",
+   "query": "fatuch",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "fattoush",
+   "items": [
+    {
+     "label": "fattoush",
+     "outcome": "match",
+     "accept": [
+      "dish:fattoush|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u112",
+   "split": "dev",
+   "group": "fattoush",
+   "source": "user",
+   "query": "فتوش",
+   "country": "Lebanon",
+   "language": "ar",
+   "tags": [],
+   "expected_text": "fattoush",
+   "items": [
+    {
+     "label": "fattoush",
+     "outcome": "match",
+     "accept": [
+      "dish:fattoush|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u113",
+   "split": "test",
+   "group": "fried-kibbeh",
+   "source": "user",
+   "query": "kebbten m2lyin",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "2 fried kibbeh",
+   "items": [
+    {
+     "label": "fried kibbeh",
+     "outcome": "match",
+     "accept": [
+      "dish:fried kibbeh|Lebanon"
+     ],
+     "quantity": {
+      "amount": 2,
+      "unit": "piece"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u114",
+   "split": "test",
+   "group": "fried-kibbeh",
+   "source": "user",
+   "query": "kebbe m2leye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "fried kibbeh",
+   "items": [
+    {
+     "label": "fried kibbeh",
+     "outcome": "match",
+     "accept": [
+      "dish:fried kibbeh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u115",
+   "split": "test",
+   "group": "kebab",
+   "source": "user",
+   "query": "2 kebab mshweye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "2 grilled meat kebab skewers",
+   "items": [
+    {
+     "label": "grilled meat kebab",
+     "outcome": "match",
+     "accept": [
+      "dish:shish kebab|Lebanon"
+     ],
+     "quantity": {
+      "amount": 2,
+      "unit": "skewer"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: in Lebanon kebab = grilled meat"
+  },
+  {
+   "id": "u116",
+   "split": "dev",
+   "group": "shawarma-sandwich",
+   "source": "user",
+   "query": "shandwish shawerma",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "shawarma sandwich (generic)",
+   "items": [
+    {
+     "label": "shawarma sandwich",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma wrap|Lebanon",
+      "dish:beef shawarma wrap|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Generic sandwich: chicken or beef wrap both accepted."
+  },
+  {
+   "id": "u117",
+   "split": "dev",
+   "group": "shawarma-sandwich",
+   "source": "user",
+   "query": "nos sandwish sawarma djej",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "half a chicken shawarma sandwich",
+   "items": [
+    {
+     "label": "chicken shawarma sandwich",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma wrap|Lebanon"
+     ],
+     "quantity": {
+      "amount": 0.5,
+      "unit": "sandwich"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u118",
+   "split": "dev",
+   "group": "shawarma-sandwich",
+   "source": "user",
+   "query": "nos sandwichet shawrma",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "half a shawarma sandwich (generic)",
+   "items": [
+    {
+     "label": "shawarma sandwich",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma wrap|Lebanon",
+      "dish:beef shawarma wrap|Lebanon"
+     ],
+     "quantity": {
+      "amount": 0.5,
+      "unit": "sandwich"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u119",
+   "split": "test",
+   "group": "laban",
+   "source": "user",
+   "query": "kbbeyet laban",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "expected_text": "1 cup of yogurt",
+   "items": [
+    {
+     "label": "yogurt",
+     "outcome": "match",
+     "accept": [
+      "usda:171284",
+      "usda:2259793"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "cup (kbbeye)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u120",
+   "split": "test",
+   "group": "laban",
+   "source": "user",
+   "query": "laban 3iran",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "ayran (yogurt drink)",
+   "items": [
+    {
+     "label": "ayran",
+     "outcome": "match",
+     "accept": [
+      "dish:ayran|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u121",
+   "split": "test",
+   "group": "laban",
+   "source": "user",
+   "query": "laban kese",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "1 cup of ayran (yogurt drink)",
+   "items": [
+    {
+     "label": "ayran",
+     "outcome": "match",
+     "accept": [
+      "dish:ayran|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "cup (kese)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u122",
+   "split": "test",
+   "group": "laban",
+   "source": "user",
+   "query": "kes laban",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "1 cup of ayran (yogurt drink)",
+   "items": [
+    {
+     "label": "ayran",
+     "outcome": "match",
+     "accept": [
+      "dish:ayran|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "cup (kese)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u123",
+   "split": "dev",
+   "group": "olive-oil",
+   "source": "user",
+   "query": "3 mle2e3 zet zeitun",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "expected_text": "3 tablespoons of olive oil",
+   "items": [
+    {
+     "label": "olive oil",
+     "outcome": "match",
+     "accept": [
+      "usda:171413"
+     ],
+     "quantity": {
+      "amount": 3,
+      "unit": "tablespoon"
+     },
+     "grams": [
+      36,
+      45
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u124",
+   "split": "dev",
+   "group": "olive-oil",
+   "source": "user",
+   "query": "ml3et zayt zaytun",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "expected_text": "1 tablespoon of olive oil",
+   "items": [
+    {
+     "label": "olive oil",
+     "outcome": "match",
+     "accept": [
+      "usda:171413"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "tablespoon"
+     },
+     "grams": [
+      12,
+      15
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u125",
+   "split": "dev",
+   "group": "olive-oil",
+   "source": "user",
+   "query": "olive oil 3 table spoon",
+   "country": "Lebanon",
+   "language": "en",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "expected_text": "3 tablespoons of olive oil",
+   "items": [
+    {
+     "label": "olive oil",
+     "outcome": "match",
+     "accept": [
+      "usda:171413"
+     ],
+     "quantity": {
+      "amount": 3,
+      "unit": "tablespoon"
+     },
+     "grams": [
+      36,
+      45
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u126",
+   "split": "dev",
+   "group": "boiled-eggs",
+   "source": "user",
+   "query": "2 boiled egges",
+   "country": "Lebanon",
+   "language": "en",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "expected_text": "2 boiled eggs",
+   "items": [
+    {
+     "label": "boiled eggs",
+     "outcome": "match",
+     "accept": [
+      "usda:173424"
+     ],
+     "quantity": {
+      "amount": 2,
+      "unit": "egg"
+     },
+     "grams": [
+      88,
+      112
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u127",
+   "split": "dev",
+   "group": "boiled-eggs",
+   "source": "user",
+   "query": "bed maslu2",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "ingredient"
+   ],
+   "expected_text": "boiled eggs",
+   "items": [
+    {
+     "label": "boiled eggs",
+     "outcome": "match",
+     "accept": [
+      "usda:173424"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u128",
+   "split": "dev",
+   "group": "boiled-eggs",
+   "source": "user",
+   "query": "bayd maslou2",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "ingredient"
+   ],
+   "expected_text": "boiled eggs",
+   "items": [
+    {
+     "label": "boiled eggs",
+     "outcome": "match",
+     "accept": [
+      "usda:173424"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u129",
+   "split": "dev",
+   "group": "boiled-eggs",
+   "source": "user",
+   "query": "bayd malouk",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo",
+    "ingredient"
+   ],
+   "expected_text": "boiled eggs",
+   "items": [
+    {
+     "label": "boiled eggs",
+     "outcome": "match",
+     "accept": [
+      "usda:173424"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: typo of maslou2"
+  },
+  {
+   "id": "u130",
+   "split": "test",
+   "group": "falafel",
+   "source": "user",
+   "query": "3 ars falefel",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "expected_text": "3 falafel pieces",
+   "items": [
+    {
+     "label": "falafel",
+     "outcome": "match",
+     "accept": [
+      "usda:172455"
+     ],
+     "quantity": {
+      "amount": 3,
+      "unit": "piece (2ors)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u131",
+   "split": "test",
+   "group": "falafel",
+   "source": "user",
+   "query": "3 2ras falefel",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "expected_text": "3 falafel pieces",
+   "items": [
+    {
+     "label": "falafel",
+     "outcome": "match",
+     "accept": [
+      "usda:172455"
+     ],
+     "quantity": {
+      "amount": 3,
+      "unit": "piece (2ors)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u132",
+   "split": "test",
+   "group": "falafel",
+   "source": "user",
+   "query": "ors falfel",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "expected_text": "1 falafel piece",
+   "items": [
+    {
+     "label": "falafel",
+     "outcome": "match",
+     "accept": [
+      "usda:172455"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "piece (2ors)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u133",
+   "split": "test",
+   "group": "maghmour",
+   "source": "user",
+   "query": "maghmour",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "maghmour (eggplant/tomato/chickpea stew)",
+   "items": [
+    {
+     "label": "maghmour",
+     "outcome": "match",
+     "accept": [
+      "dish:makmor batinjan|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "In the DB as 'makmor batinjan' (only 30 g eggplant in the recipe: worth a look)."
+  },
+  {
+   "id": "u134",
+   "split": "test",
+   "group": "maghmour",
+   "source": "user",
+   "query": "mnazzale",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "mnazzaleh (eggplant/tomato/potato in tomato sauce with chickpeas)",
+   "items": [
+    {
+     "label": "mnazzaleh",
+     "outcome": "match",
+     "accept": [
+      "dish:makmor batinjan|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "mnazzaleh -> makmor batinjan, your answer."
+  },
+  {
+   "id": "u135",
+   "split": "test",
+   "group": "lunch-meat",
+   "source": "user",
+   "query": "lyom tghadet sikhen lahme mshweye m3 6 hzuz batata m2leye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "meal",
+    "quantity"
+   ],
+   "expected_text": "lunch: 2 grilled meat skewers + 6 french fry sticks",
+   "items": [
+    {
+     "label": "grilled meat skewers",
+     "outcome": "match",
+     "accept": [
+      "dish:shish kebab|Lebanon"
+     ],
+     "quantity": {
+      "amount": 2,
+      "unit": "skewer (sikh)"
+     }
+    },
+    {
+     "label": "french fries",
+     "outcome": "match",
+     "accept": [
+      "usda:170698",
+      "usda:169836"
+     ],
+     "quantity": {
+      "amount": 6,
+      "unit": "fry stick (hez)"
+     }
+    }
+   ],
+   "meal": "lunch",
+   "status": "draft",
+   "notes": "Your notes: quantity (hez = 1 fry stick)"
+  },
+  {
+   "id": "u136",
+   "split": "test",
+   "group": "lunch-meat",
+   "source": "user",
+   "query": "6 habbet batata m2leye w ml3et mtbal hommus w keser taboule",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "quantity"
+   ],
+   "expected_text": "6 french fry sticks + 1 spoon of hummus + a little tabbouleh",
+   "items": [
+    {
+     "label": "french fries",
+     "outcome": "match",
+     "accept": [
+      "usda:170698",
+      "usda:169836"
+     ],
+     "quantity": {
+      "amount": 6,
+      "unit": "fry stick"
+     }
+    },
+    {
+     "label": "hummus",
+     "outcome": "match",
+     "accept": [
+      "dish:hummus|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "spoon"
+     }
+    },
+    {
+     "label": "tabbouleh",
+     "outcome": "match",
+     "accept": [
+      "dish:tabbouleh|Lebanon"
+     ],
+     "quantity": {
+      "amount": null,
+      "unit": "a little"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: quantity (mtabbal hommus = hummus)"
+  },
+  {
+   "id": "u137",
+   "split": "test",
+   "group": "labneh-sandwich",
+   "source": "user",
+   "query": "sandiwhs labne w zaytoun m3 banadoura",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo",
+    "multi"
+   ],
+   "expected_text": "labneh sandwich with olives and tomato",
+   "items": [
+    {
+     "label": "labneh",
+     "outcome": "match",
+     "accept": [
+      "dish:labneh|Lebanon"
+     ]
+    },
+    {
+     "label": "pita",
+     "outcome": "match",
+     "accept": [
+      "usda:174915",
+      "dish:pita bread|Lebanon"
+     ]
+    },
+    {
+     "label": "olives and tomato",
+     "outcome": "match",
+     "accept": [
+      "usda:169094",
+      "usda:169095",
+      "usda:170457"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u138",
+   "split": "dev",
+   "group": "rice-chicken",
+   "source": "user",
+   "query": "rez m3 djej w salatet khas",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi"
+   ],
+   "expected_text": "rice with chicken + lettuce salad",
+   "items": [
+    {
+     "label": "rice with chicken and salad",
+     "outcome": "match",
+     "accept": [
+      "dish:rice with chicken and salad|Lebanon"
+     ]
+    }
+   ],
+   "alt_items": [
+    [
+     {
+      "label": "rice with chicken",
+      "outcome": "match",
+      "accept": [
+       "dish:rice with chicken and almonds|Lebanon"
+      ]
+     },
+     {
+      "label": "lettuce salad",
+      "outcome": "estimated"
+     }
+    ]
+   ],
+   "status": "draft",
+   "notes": "One dish or 2 items: both accepted (your answer)."
+  },
+  {
+   "id": "u139",
+   "split": "test",
+   "group": "eggs-awarma",
+   "source": "user",
+   "query": "alet baydten m3 awarma w ab3et khebez 3arabe",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "quantity",
+    "not_in_db"
+   ],
+   "expected_text": "2 fried eggs with awarma + a piece of pita (about half a loaf)",
+   "items": [
+    {
+     "label": "fried eggs",
+     "outcome": "match",
+     "accept": [
+      "usda:173423",
+      "dish:egg fried with olive oil|Lebanon"
+     ],
+     "quantity": {
+      "amount": 2,
+      "unit": "egg"
+     }
+    },
+    {
+     "label": "awarma",
+     "outcome": "estimated"
+    },
+    {
+     "label": "pita",
+     "outcome": "match",
+     "accept": [
+      "usda:174915",
+      "dish:pita bread|Lebanon"
+     ],
+     "quantity": {
+      "amount": 0.5,
+      "unit": "loaf (about)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": "Awarma (lamb confit) is not in USDA or the DB. The awarma dishes use ground beef / ground lamb instead."
+  },
+  {
+   "id": "u140",
+   "split": "test",
+   "group": "kibbeh-laban",
+   "source": "user",
+   "query": "kibbe b laban",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "kibbeh bil laban",
+   "items": [
+    {
+     "label": "kibbeh bil laban",
+     "outcome": "match",
+     "accept": [
+      "dish:kibbeh bil laban|Lebanon",
+      "dish:kibbeh in yogurt sauce|Lebanon",
+      "dish:kebbeh labanieh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "kibbeh in yogurt sauce / kebbeh labanieh have the same meaning (possible_duplicates.csv): accepted."
+  },
+  {
+   "id": "u141",
+   "split": "test",
+   "group": "kibbeh-laban",
+   "source": "user",
+   "query": "kebbeh b laban",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "kibbeh bil laban",
+   "items": [
+    {
+     "label": "kibbeh bil laban",
+     "outcome": "match",
+     "accept": [
+      "dish:kibbeh bil laban|Lebanon",
+      "dish:kibbeh in yogurt sauce|Lebanon",
+      "dish:kebbeh labanieh|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "kibbeh in yogurt sauce / kebbeh labanieh have the same meaning (possible_duplicates.csv): accepted."
+  },
+  {
+   "id": "u142",
+   "split": "test",
+   "group": "kibbeh-laban",
+   "source": "user",
+   "query": "aklt kebbe b laban habbten kebbe w kafkir laban b rez",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "quantity"
+   ],
+   "expected_text": "kibbeh bil laban: 2 kibbeh + 1 ladle of yogurt sauce with rice",
+   "items": [
+    {
+     "label": "kibbeh bil laban",
+     "outcome": "match",
+     "accept": [
+      "dish:kibbeh bil laban|Lebanon",
+      "dish:kibbeh in yogurt sauce|Lebanon",
+      "dish:kebbeh labanieh|Lebanon"
+     ],
+     "quantity": {
+      "amount": null,
+      "unit": "2 kibbeh + 1 ladle of yogurt sauce"
+     }
+    },
+    {
+     "label": "rice",
+     "outcome": "match",
+     "accept": [
+      "usda:168878",
+      "usda:169753",
+      "usda:168935",
+      "dish:rice with vermicelli|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u143",
+   "split": "dev",
+   "group": "shawarma-mod",
+   "source": "user",
+   "query": "shawarma bala toum",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "expected_text": "shawarma without garlic sauce",
+   "items": [
+    {
+     "label": "shawarma",
+     "outcome": "family",
+     "family": "shawarma",
+     "modifications": [
+      {
+       "action": "remove",
+       "label": "garlic sauce (toum)",
+       "accept": [
+        "dish:garlic sauce|Lebanon",
+        "usda:1104647",
+        "usda:171009"
+       ]
+      }
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u144",
+   "split": "dev",
+   "group": "shawarma-mod",
+   "source": "user",
+   "query": "shawrma bala fries",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "expected_text": "shawarma without fries",
+   "items": [
+    {
+     "label": "shawarma",
+     "outcome": "family",
+     "family": "shawarma",
+     "modifications": [
+      {
+       "action": "remove",
+       "label": "fries",
+       "accept": [
+        "usda:168445",
+        "usda:170698"
+       ]
+      }
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Chicken wrap has fries inside; the beef wrap has none -> nothing to remove, the answer should say so."
+  },
+  {
+   "id": "u145",
+   "split": "dev",
+   "group": "shawarma-mod",
+   "source": "user",
+   "query": "shawarma bala batata",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "expected_text": "shawarma without fries",
+   "items": [
+    {
+     "label": "shawarma",
+     "outcome": "family",
+     "family": "shawarma",
+     "modifications": [
+      {
+       "action": "remove",
+       "label": "fries",
+       "accept": [
+        "usda:168445",
+        "usda:170698"
+       ]
+      }
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Chicken wrap has fries inside; the beef wrap has none -> nothing to remove, the answer should say so."
+  },
+  {
+   "id": "u146",
+   "split": "test",
+   "group": "tawook-sandwich",
+   "source": "user",
+   "query": "sandiwsh tawu2 extra tum m3 aninet laban",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "modification"
+   ],
+   "expected_text": "tawook sandwich with extra garlic sauce + 1 bottle of ayran",
+   "items": [
+    {
+     "label": "tawook sandwich",
+     "outcome": "match",
+     "accept": [
+      "dish:shish taouk sandwich|Lebanon"
+     ],
+     "modifications": [
+      {
+       "action": "extra",
+       "label": "garlic sauce",
+       "accept": [
+        "dish:garlic sauce|Lebanon",
+        "usda:1104647",
+        "usda:171009"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "ayran",
+     "outcome": "match",
+     "accept": [
+      "dish:ayran|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "bottle (anine)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": "'extra' without a number = +50%, and the answer must say it was assumed."
+  },
+  {
+   "id": "u147",
+   "split": "test",
+   "group": "tawook-rice",
+   "source": "user",
+   "query": "sahen rez w tawouk hatet 150g djej w 150g rez",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity",
+    "multi"
+   ],
+   "expected_text": "rice and tawook plate: 150 g chicken + 150 g rice",
+   "items": [
+    {
+     "label": "chicken (tawook)",
+     "outcome": "match",
+     "accept": [
+      "dish:shish tawook|Lebanon",
+      "usda:171477"
+     ],
+     "grams": [
+      150,
+      150
+     ]
+    },
+    {
+     "label": "rice",
+     "outcome": "match",
+     "accept": [
+      "usda:168878",
+      "usda:169753",
+      "usda:168935",
+      "dish:rice with vermicelli|Lebanon"
+     ],
+     "grams": [
+      150,
+      150
+     ]
+    }
+   ],
+   "alt_items": [
+    [
+     {
+      "label": "tawook with rice",
+      "outcome": "match",
+      "accept": [
+       "dish:tawook with rice|Lebanon"
+      ],
+      "grams": [
+       300,
+       300
+      ]
+     }
+    ]
+   ],
+   "status": "draft",
+   "notes": "2 items with grams or one 300 g plate: both accepted (your answer)."
+  },
+  {
+   "id": "u148",
+   "split": "dev",
+   "group": "bamieh",
+   "source": "user",
+   "query": "yakhnet benye kafkir yakhne w 100g rez",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "expected_text": "1 ladle of okra stew (bamieh) + 100 g rice",
+   "items": [
+    {
+     "label": "okra stew",
+     "outcome": "family",
+     "family": "bamieh",
+     "quantity": {
+      "amount": 1,
+      "unit": "ladle (kafkir)"
+     }
+    },
+    {
+     "label": "rice",
+     "outcome": "match",
+     "accept": [
+      "usda:168878",
+      "usda:169753",
+      "usda:168935",
+      "dish:rice with vermicelli|Lebanon"
+     ],
+     "grams": [
+      100,
+      100
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u149",
+   "split": "test",
+   "group": "loubieh",
+   "source": "user",
+   "query": "loubi4u b zet",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "typo"
+   ],
+   "expected_text": "green beans in oil (loubieh bi zeit)",
+   "items": [
+    {
+     "label": "loubieh bi zeit",
+     "outcome": "match",
+     "accept": [
+      "dish:loubieh bi zeit|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u150",
+   "split": "test",
+   "group": "loubieh",
+   "source": "user",
+   "query": "loubia b zet",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "green beans in oil (loubieh bi zeit)",
+   "items": [
+    {
+     "label": "loubieh bi zeit",
+     "outcome": "match",
+     "accept": [
+      "dish:loubieh bi zeit|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u151",
+   "split": "test",
+   "group": "loubieh",
+   "source": "user",
+   "query": "loubieh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "green beans in oil (loubieh bi zeit)",
+   "items": [
+    {
+     "label": "loubieh bi zeit",
+     "outcome": "match",
+     "accept": [
+      "dish:loubieh bi zeit|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u152",
+   "split": "test",
+   "group": "loubieh",
+   "source": "user",
+   "query": "lobya",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "green beans in oil (loubieh bi zeit)",
+   "items": [
+    {
+     "label": "loubieh bi zeit",
+     "outcome": "match",
+     "accept": [
+      "dish:loubieh bi zeit|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u153",
+   "split": "test",
+   "group": "loubieh",
+   "source": "user",
+   "query": "lobieh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "green beans in oil (loubieh bi zeit)",
+   "items": [
+    {
+     "label": "loubieh bi zeit",
+     "outcome": "match",
+     "accept": [
+      "dish:loubieh bi zeit|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u154",
+   "split": "test",
+   "group": "grilled-kibbeh",
+   "source": "user",
+   "query": "kebbe mshweye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "grilled kibbeh (with fat inside)",
+   "items": [
+    {
+     "label": "grilled kibbeh (kibbeh mshwiye)",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u155",
+   "split": "dev",
+   "group": "kafta-sanieh",
+   "source": "user",
+   "query": "kafta bl sinieh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "kafta bil sanieh (oven kafta with tomato, onion, pepper)",
+   "items": [
+    {
+     "label": "kafta bil sanieh",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Not in the DB. Near miss: daoud basha."
+  },
+  {
+   "id": "u156",
+   "split": "dev",
+   "group": "kafta-sanieh",
+   "source": "user",
+   "query": "osba3 kafta",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "1 kafta finger",
+   "items": [
+    {
+     "label": "kafta finger",
+     "outcome": "match",
+     "accept": [
+      "dish:kafta mishwiye|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "finger (osba3)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u157",
+   "split": "dev",
+   "group": "kafta-sanieh",
+   "source": "user",
+   "query": "ot3et kafta",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "1 piece of kafta",
+   "items": [
+    {
+     "label": "kafta piece",
+     "outcome": "match",
+     "accept": [
+      "dish:kafta mishwiye|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "piece (2et3a)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u158",
+   "split": "dev",
+   "group": "kafta-stew",
+   "source": "user",
+   "query": "yakhnet kafta w batata",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "kafta and potato stew in tomato sauce",
+   "items": [
+    {
+     "label": "kafta and potato stew",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Not in the DB. Near miss: daoud basha (meatballs in tomato sauce, 20 g potato)."
+  },
+  {
+   "id": "u159",
+   "split": "dev",
+   "group": "kafta-stew",
+   "source": "user",
+   "query": "kafkir yakhnet kafta w btata m3 rez b sh3ireye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi",
+    "quantity",
+    "not_in_db"
+   ],
+   "expected_text": "1 ladle of kafta and potato stew + rice with vermicelli",
+   "items": [
+    {
+     "label": "kafta and potato stew",
+     "outcome": "estimated",
+     "quantity": {
+      "amount": 1,
+      "unit": "ladle (kafkir)"
+     }
+    },
+    {
+     "label": "rice with vermicelli",
+     "outcome": "match",
+     "accept": [
+      "dish:rice with vermicelli|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u160",
+   "split": "dev",
+   "group": "bamieh",
+   "source": "user",
+   "query": "bemye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "okra stew (bamieh)",
+   "items": [
+    {
+     "label": "okra stew",
+     "outcome": "family",
+     "family": "bamieh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u161",
+   "split": "dev",
+   "group": "bamieh",
+   "source": "user",
+   "query": "bemieh",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "expected_text": "okra stew (bamieh)",
+   "items": [
+    {
+     "label": "okra stew",
+     "outcome": "family",
+     "family": "bamieh"
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u162",
+   "split": "dev",
+   "group": "bamieh",
+   "source": "user",
+   "query": "bamie b lahme w rez",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "multi"
+   ],
+   "expected_text": "okra stew with meat + rice",
+   "items": [
+    {
+     "label": "okra stew with meat",
+     "outcome": "match",
+     "accept": [
+      "dish:okra stew with meat|Lebanon"
+     ]
+    },
+    {
+     "label": "rice",
+     "outcome": "match",
+     "accept": [
+      "usda:168878",
+      "usda:169753",
+      "usda:168935",
+      "dish:rice with vermicelli|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u163",
+   "split": "test",
+   "group": "rice",
+   "source": "user",
+   "query": "rez b sh3ireye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "rice with vermicelli",
+   "items": [
+    {
+     "label": "rice with vermicelli",
+     "outcome": "match",
+     "accept": [
+      "dish:rice with vermicelli|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u164",
+   "split": "test",
+   "group": "rice",
+   "source": "user",
+   "query": "sahen roz",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "1 plate of rice",
+   "items": [
+    {
+     "label": "rice",
+     "outcome": "match",
+     "accept": [
+      "usda:168878",
+      "usda:169753",
+      "usda:168935",
+      "dish:rice with vermicelli|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "plate (sahen)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u165",
+   "split": "dev",
+   "group": "pita",
+   "source": "user",
+   "query": "rghif khebez 3arabe",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "1 pita loaf",
+   "items": [
+    {
+     "label": "pita",
+     "outcome": "match",
+     "accept": [
+      "usda:174915",
+      "dish:pita bread|Lebanon"
+     ],
+     "quantity": {
+      "amount": 1,
+      "unit": "loaf (rghif)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u166",
+   "split": "dev",
+   "group": "pita",
+   "source": "user",
+   "query": "fal2et khebez",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "half a pita loaf",
+   "items": [
+    {
+     "label": "pita",
+     "outcome": "match",
+     "accept": [
+      "usda:174915",
+      "dish:pita bread|Lebanon"
+     ],
+     "quantity": {
+      "amount": 0.5,
+      "unit": "loaf (fal2a)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u167",
+   "split": "dev",
+   "group": "pita",
+   "source": "user",
+   "query": "nos rghif",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "half a pita loaf",
+   "items": [
+    {
+     "label": "pita",
+     "outcome": "match",
+     "accept": [
+      "usda:174915",
+      "dish:pita bread|Lebanon"
+     ],
+     "quantity": {
+      "amount": 0.5,
+      "unit": "loaf (nos rghif)"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": ""
+  },
+  {
+   "id": "u168",
+   "split": "dev",
+   "group": "rice-pudding",
+   "source": "user",
+   "query": "rez bl halib",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "rice pudding",
+   "items": [
+    {
+     "label": "rice pudding",
+     "outcome": "match",
+     "accept": [
+      "dish:rice pudding|Lebanon",
+      "dish:riz bi haleeb|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Two rice puddings in the DB (493 and 245 kcal): both accepted. Worth a duplicate check."
+  },
+  {
+   "id": "u169",
+   "split": "dev",
+   "group": "rice-pudding",
+   "source": "user",
+   "query": "roz b 7alib",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "rice pudding",
+   "items": [
+    {
+     "label": "rice pudding",
+     "outcome": "match",
+     "accept": [
+      "dish:rice pudding|Lebanon",
+      "dish:riz bi haleeb|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Two rice puddings in the DB (493 and 245 kcal): both accepted. Worth a duplicate check."
+  },
+  {
+   "id": "u170",
+   "split": "dev",
+   "group": "rice-pudding",
+   "source": "user",
+   "query": "riz bi halib",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "rice pudding",
+   "items": [
+    {
+     "label": "rice pudding",
+     "outcome": "match",
+     "accept": [
+      "dish:rice pudding|Lebanon",
+      "dish:riz bi haleeb|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Two rice puddings in the DB (493 and 245 kcal): both accepted. Worth a duplicate check."
+  },
+  {
+   "id": "u171",
+   "split": "test",
+   "group": "snails",
+   "source": "user",
+   "query": "halazoun",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "ingredient"
+   ],
+   "expected_text": "snails",
+   "items": [
+    {
+     "label": "snails",
+     "outcome": "match",
+     "accept": [
+      "usda:167744"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude No snail dish; USDA has raw snail only."
+  },
+  {
+   "id": "u172",
+   "split": "test",
+   "group": "snails",
+   "source": "user",
+   "query": "bzeze2 m2liye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "fried snails",
+   "items": [
+    {
+     "label": "fried snails",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude"
+  },
+  {
+   "id": "u173",
+   "split": "dev",
+   "group": "octopus",
+   "source": "user",
+   "query": "akhtabout",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "ingredient"
+   ],
+   "expected_text": "octopus",
+   "items": [
+    {
+     "label": "octopus",
+     "outcome": "match",
+     "accept": [
+      "usda:174249",
+      "usda:174218"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude No octopus dish; USDA has octopus (cooked / raw)."
+  },
+  {
+   "id": "u174",
+   "split": "dev",
+   "group": "octopus",
+   "source": "user",
+   "query": "akhtabout m2li b toum w kezbra",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "fried octopus with garlic and coriander",
+   "items": [
+    {
+     "label": "fried octopus with garlic and coriander",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude"
+  },
+  {
+   "id": "u175",
+   "split": "dev",
+   "group": "burbara",
+   "source": "user",
+   "query": "amhiye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "burbara (boiled wheat with sugar and nuts)",
+   "items": [
+    {
+     "label": "burbara (2am7iyye)",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude"
+  },
+  {
+   "id": "u176",
+   "split": "dev",
+   "group": "burbara",
+   "source": "user",
+   "query": "burbara",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "burbara (boiled wheat with sugar and nuts)",
+   "items": [
+    {
+     "label": "burbara (2am7iyye)",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude"
+  },
+  {
+   "id": "u177",
+   "split": "test",
+   "group": "zalabia",
+   "source": "user",
+   "query": "zlebye",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "zalabia (fried dough)",
+   "items": [
+    {
+     "label": "zlebye (fried dough)",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude Not in the DB. Near miss: luqaimat (Gulf fried dough balls): not the same."
+  },
+  {
+   "id": "u178",
+   "split": "dev",
+   "group": "maakaroun",
+   "source": "user",
+   "query": "ma3karoun",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "not_in_db"
+   ],
+   "expected_text": "maakaroun (fried semolina sweet)",
+   "items": [
+    {
+     "label": "maakaroun",
+     "outcome": "estimated"
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude"
+  },
+  {
+   "id": "u179",
+   "split": "dev",
+   "group": "maamoul",
+   "source": "user",
+   "query": "ma3moul bl tamer",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "maamoul with dates",
+   "items": [
+    {
+     "label": "maamoul with dates",
+     "outcome": "match",
+     "accept": [
+      "dish:maamoul with dates|Lebanon"
+     ]
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude"
+  },
+  {
+   "id": "u180",
+   "split": "dev",
+   "group": "maamoul",
+   "source": "user",
+   "query": "2 ma3moul joz",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [
+    "quantity"
+   ],
+   "expected_text": "2 maamoul with walnuts",
+   "items": [
+    {
+     "label": "maamoul with walnuts",
+     "outcome": "match",
+     "accept": [
+      "dish:maamoul with walnuts|Lebanon"
+     ],
+     "quantity": {
+      "amount": 2,
+      "unit": "piece"
+     }
+    }
+   ],
+   "status": "draft",
+   "notes": "Your notes: added by Claude"
   }
  ]
 }

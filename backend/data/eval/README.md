@@ -37,7 +37,13 @@ USDA food, family, or "not in the database".
   the database: recipe fallback).
 - `accept`: `dish:<name>|<country>` or `usda:<fdc_id>`. Names, not database ids, because ids
   change when the database is rebuilt.
-- `grams` (optional): accepted range for the portion, when the query gives a quantity.
+- `grams` (optional): accepted range for the portion, only when the user gave grams or a standard
+  measure (USDA tablespoon, egg); other units (ladle, plate, skewer) wait for the portions step.
+- `quantity` (optional): what the user stated, `{"amount": 0.5, "unit": "sandwich"}`.
+- `alt_items` (optional): other item lists that are also correct (e.g. "foul w hommos" as
+  2 items or one mixed plate).
+- `meal` (optional): the meal stated in the text (e.g. "tghadet" = lunch).
+- `expected_text`: for `source: user`, your own words from `my_queries.csv`.
 
 ## Adding your own queries
 
