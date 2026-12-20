@@ -3,7 +3,7 @@
     python -m app.evaluation.run_matching --system current --split dev --note "baseline"
     python -m app.evaluation.run_matching --system vector --split dev
     python -m app.evaluation.run_matching --system current --provider deepseek --split dev
-    python -m app.evaluation.run_matching --rescore   # re-score saved runs, rewrite summary.csv
+    python -m app.evaluation.run_matching --rescore   # re-score saved runs on current data
 
 Tune on dev only; run test only for final numbers. Every run writes
 data/eval/results/<run>.json (per-case predictions) and appends one row to
@@ -181,38 +181,42 @@ async def run(args: argparse.Namespace) -> dict:
 
 
 def rescore_all() -> None:
-    """Re-score every saved run from its stored predictions (no LLM calls) and rewrite
-    summary.csv. For scoring changes only: a run made on other eval data keeps its numbers."""
+    """Re-score every saved run against the current eval data, from its stored predictions
+    (no LLM calls), and rewrite summary.csv. A system's predictions don't depend on the eval
+    data, so after a data or scoring fix all runs stay comparable."""
     current_sha = eval_data_sha()
     families = load_families()
     cases_by_id = {c["id"]: c for c in load_cases()}
     results = []
     for path in sorted(RESULTS_DIR.glob("*.json")):
         result = json.loads(path.read_text(encoding="utf-8"))
-        if result.get("eval_data_sha", current_sha) != current_sha:
-            print(f"kept (other eval data): {path.name}")
-        else:
-            scores = []
-            for old in result["cases"]:
-                pred = Prediction(
-                    items=[PredItem(**p) for p in old["predicted"]],
-                    candidates=old["trace"].get("candidates", []),
-                    trace=old["trace"],
-                )
-                s = score_case(cases_by_id[old["id"]], pred, families)
-                if "candidates" not in old["trace"]:  # older runs stored only the outcome
-                    s.recall_at_k = old["recall_at_k"]
-                scores.append(s)
-            result["summary"] = summarize(scores)
-            result["cases"] = [asdict(s) for s in scores]
-            result.setdefault("eval_data_sha", current_sha)
-            result.setdefault("note", "")
-            path.write_text(
-                json.dumps(result, ensure_ascii=False, indent=1, default=str) + "\n",
-                encoding="utf-8",
+        split = result["split"].removesuffix("-partial")
+        expected_ids = {i for i, c in cases_by_id.items() if split == "all" or c["split"] == split}
+        scores = []
+        for old in result["cases"]:
+            if old["id"] not in cases_by_id:
+                continue  # case deleted since the run
+            pred = Prediction(
+                items=[PredItem(**p) for p in old["predicted"]],
+                candidates=old["trace"].get("candidates", []),
+                trace=old["trace"],
             )
-            _match_owner(path)
-            print(f"rescored: {path.name}")
+            s = score_case(cases_by_id[old["id"]], pred, families)
+            if "candidates" not in old["trace"]:  # older runs stored only the outcome
+                s.recall_at_k = old["recall_at_k"]
+            scores.append(s)
+        missing = expected_ids - {s.id for s in scores}
+        if missing and not result["split"].endswith("-partial"):
+            print(f"{path.name}: {len(missing)} newer cases not in this run")
+        result["summary"] = summarize(scores)
+        result["cases"] = [asdict(s) for s in scores]
+        result["eval_data_sha"] = current_sha
+        result.setdefault("note", "")
+        path.write_text(
+            json.dumps(result, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8"
+        )
+        _match_owner(path)
+        print(f"rescored: {path.name}")
         if not result["split"].endswith("-partial"):
             results.append(result)
     SUMMARY_PATH.unlink(missing_ok=True)

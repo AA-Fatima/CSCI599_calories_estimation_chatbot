@@ -105,7 +105,8 @@ Metrics (headline = **strict**):
 
 Each run also records `note` (what changed, `--note "after normalize()"`) and `eval_data_sha`
 (hash of the cases + families files): compare runs with the same hash, or know that the data
-changed between them. `--rescore` re-scores saved runs after a scoring change (no LLM calls).
+changed between them. `--rescore` re-scores every saved run against the current data and scoring, from its stored
+predictions (no LLM calls), so all rows in `summary.csv` stay comparable.
 After each pipeline step, run the dev eval with a `--note`, so `summary.csv` shows what each
 change improved.
 
