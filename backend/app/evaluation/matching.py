@@ -113,6 +113,7 @@ class CaseScore:
     case_correct: bool  # every expected item matched and no extra items
     count_correct: bool
     recall_at_k: bool | None  # single-item "match" cases only
+    expects_estimated: bool  # some expected item is "not in the DB" (scored leniently)
     predicted: list[dict]
     trace: dict
 
@@ -147,21 +148,41 @@ def score_case(
         case_correct=exact,
         count_correct=len(pred.items) == len(items),
         recall_at_k=recall,
+        expects_estimated=any(it["outcome"] == "estimated" for it in case["items"]),
         predicted=[asdict(p) for p in pred.items],
         trace=pred.trace,
     )
 
 
 def summarize(scores: list[CaseScore]) -> dict:
-    """Aggregate metrics, overall and per tag."""
+    """Aggregate metrics, overall and per tag.
+
+    "estimated" items are scored leniently: any "not in the DB" answer counts, even if
+    the system misunderstood the food. So the headline metrics are *strict*: computed
+    only on cases with no estimated item. The *lenient* ones include every case.
+    """
 
     def agg(rows: list[CaseScore]) -> dict:
-        n_items = sum(r.n_expected for r in rows)
+        strict = [r for r in rows if not r.expects_estimated]
+        est = [r for r in rows if r.expects_estimated]
         rec = [r.recall_at_k for r in rows if r.recall_at_k is not None]
         return {
             "cases": len(rows),
-            "case_accuracy": _ratio(sum(r.case_correct for r in rows), len(rows)),
-            "item_accuracy": _ratio(sum(r.items_correct for r in rows), n_items),
+            "case_accuracy_strict": _ratio(sum(r.case_correct for r in strict), len(strict)),
+            "item_accuracy_strict": _ratio(
+                sum(r.items_correct for r in strict), sum(r.n_expected for r in strict)
+            ),
+            "strict_cases": len(strict),
+            "case_accuracy_lenient": _ratio(sum(r.case_correct for r in rows), len(rows)),
+            "item_accuracy_lenient": _ratio(
+                sum(r.items_correct for r in rows), sum(r.n_expected for r in rows)
+            ),
+            "estimated_cases": len(est),
+            "estimated_accuracy_lenient": _ratio(sum(r.case_correct for r in est), len(est)),
+            # How often the system answered "not in the DB", over all cases.
+            "estimated_rate": _ratio(
+                sum(any(p["kind"] == "estimated" for p in r.predicted) for r in rows), len(rows)
+            ),
             "item_count_accuracy": _ratio(sum(r.count_correct for r in rows), len(rows)),
             "recall_at_5": _ratio(sum(rec), len(rec)),
             "recall_cases": len(rec),

@@ -108,3 +108,16 @@ def test_alt_items_accepted():
     est = {"label": "plate", "outcome": "estimated"}
     s = score_case(_case([TABB, OIL], alt=[[est]]), Prediction([PredItem("estimated")]), FAMS)
     assert s.case_correct and s.n_expected == 1
+
+
+def test_summary_strict_excludes_estimated_cases():
+    from app.evaluation.matching import summarize
+
+    est = {"label": "e", "outcome": "estimated"}
+    ok_est = score_case(_case([est]), Prediction([PredItem("estimated")]), FAMS)
+    bad_dish = score_case(_case([TABB]), Prediction([PredItem("dish", "dish:x|Lebanon")]), FAMS)
+    o = summarize([ok_est, bad_dish])["overall"]
+    assert o["case_accuracy_lenient"] == 0.5
+    assert o["case_accuracy_strict"] == 0.0 and o["strict_cases"] == 1
+    assert o["estimated_cases"] == 1 and o["estimated_accuracy_lenient"] == 1.0
+    assert o["estimated_rate"] == 0.5

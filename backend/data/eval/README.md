@@ -73,7 +73,7 @@ What the real Lebanese queries do not cover yet:
 ```bash
 # from the repo root; GIT_COMMIT is recorded with the result (the container has no .git)
 docker compose exec -e GIT_COMMIT=$(git rev-parse --short HEAD) backend \
-    python -m app.evaluation.run_matching --system current --split dev
+    python -m app.evaluation.run_matching --system current --split dev --note "what changed"
 docker compose exec backend python -m app.evaluation.run_matching --system vector --split dev
 # options: --provider openai|deepseek, --limit N (smoke test), --ids u001 u002, --verbose
 ```
@@ -88,13 +88,26 @@ history or missing dishes. Results: `results/<run>.json` (every case: predicted 
 output, top-5 candidates) and one row per run in `results/summary.csv` (provider, model,
 date, git commit, split, metrics).
 
-Metrics:
+Metrics (headline = **strict**):
 
-- `case_accuracy`: every expected item matched and no extra items (any `alt_items` list counts).
-- `item_accuracy`: share of expected items matched (one-to-one).
+- `case_accuracy_strict` / `item_accuracy_strict`: only cases with no `estimated` item. Use
+  these in the paper.
+- `case_accuracy_lenient` / `item_accuracy_lenient`: every case, `estimated` scored leniently
+  (any "not in the DB" answer counts, even when the system misunderstood the food, e.g.
+  "ma3karoun" -> "Macaroni"). Report only next to the strict numbers, clearly labeled.
+- `estimated_cases`, `estimated_accuracy_lenient`: the not-in-DB cases on their own.
+- `estimated_rate`: how often the system answered "not in the DB", over all cases.
 - `item_count_accuracy`: the system returned the right number of items.
 - `recall_at_5`: single-item `match` cases only; an accepted target is in the top 5
   retrieval candidates (for `current`: the embedding search on the LLM's dish name).
+- `case_accuracy` means every expected item matched and no extra items (any `alt_items` list
+  counts); `item_accuracy` is the share of expected items matched one-to-one.
+
+Each run also records `note` (what changed, `--note "after normalize()"`) and `eval_data_sha`
+(hash of the cases + families files): compare runs with the same hash, or know that the data
+changed between them. `--rescore` re-scores saved runs after a scoring change (no LLM calls).
+After each pipeline step, run the dev eval with a `--note`, so `summary.csv` shows what each
+change improved.
 
 Scoring rules: `family` counts as correct if the system asks about that family or returns any
 member of it (lenient until the family defaults are filled in); `estimated` needs the system to

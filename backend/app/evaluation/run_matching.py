@@ -1,12 +1,15 @@
 """Run the matching evaluation.
 
-    python -m app.evaluation.run_matching --system current --split dev
+    python -m app.evaluation.run_matching --system current --split dev --note "baseline"
     python -m app.evaluation.run_matching --system vector --split dev
     python -m app.evaluation.run_matching --system current --provider deepseek --split dev
+    python -m app.evaluation.run_matching --rescore   # re-score saved runs, rewrite summary.csv
 
 Tune on dev only; run test only for final numbers. Every run writes
 data/eval/results/<run>.json (per-case predictions) and appends one row to
-data/eval/results/summary.csv with provider, model, date and git commit.
+data/eval/results/summary.csv with provider, model, date, git commit and a hash of
+the eval data (cases + families), so numbers from different data are not mixed up.
+One provider per run: the evaluation never falls back to another provider.
 """
 
 from __future__ import annotations
@@ -14,6 +17,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import csv
+import hashlib
 import json
 import os
 import subprocess
@@ -24,10 +28,36 @@ from datetime import UTC, datetime
 
 from loguru import logger
 
-from app.evaluation.matching import EVAL_DIR, load_cases, load_families, score_case, summarize
+from app.evaluation.matching import (
+    EVAL_DIR,
+    EVAL_FILE,
+    FAMILIES_FILE,
+    Prediction,
+    PredItem,
+    load_cases,
+    load_families,
+    score_case,
+    summarize,
+)
 from app.evaluation.systems import SYSTEMS
 
 RESULTS_DIR = EVAL_DIR / "results"
+SUMMARY_PATH = RESULTS_DIR / "summary.csv"
+METRICS = [
+    "cases",
+    "case_accuracy_strict",
+    "item_accuracy_strict",
+    "strict_cases",
+    "case_accuracy_lenient",
+    "item_accuracy_lenient",
+    "estimated_cases",
+    "estimated_accuracy_lenient",
+    "estimated_rate",
+    "item_count_accuracy",
+    "recall_at_5",
+    "recall_cases",
+    "errors",
+]
 SUMMARY_FIELDS = [
     "run",
     "date",
@@ -36,14 +66,10 @@ SUMMARY_FIELDS = [
     "provider",
     "model",
     "split",
-    "cases",
-    "case_accuracy",
-    "item_accuracy",
-    "item_count_accuracy",
-    "recall_at_5",
-    "recall_cases",
-    "errors",
+    "note",
+    *METRICS,
     "seconds",
+    "eval_data_sha",
 ]
 
 
@@ -66,18 +92,51 @@ def _git_commit() -> str:
         return "unknown"
 
 
-async def run(
-    system_name: str, split: str, provider: str | None, limit: int | None, ids: list[str] | None
-) -> dict:
+def eval_data_sha() -> str:
+    h = hashlib.sha256()
+    for path in (EVAL_FILE, FAMILIES_FILE):
+        h.update(path.read_bytes())
+    return h.hexdigest()[:12]
+
+
+def summary_row(result: dict) -> dict:
+    o = result["summary"]["overall"]
+    return {
+        **{k: result.get(k, "") for k in SUMMARY_FIELDS if k not in METRICS},
+        **{k: o.get(k) for k in METRICS},
+    }
+
+
+def _match_owner(path) -> None:
+    """Files written in the container belong to root; give them the results folder's owner."""
+    st = RESULTS_DIR.stat()
+    try:
+        os.chown(path, st.st_uid, st.st_gid)
+    except PermissionError:
+        pass
+
+
+def append_summary(result: dict) -> None:
+    new_file = not SUMMARY_PATH.exists()
+    with SUMMARY_PATH.open("a", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=SUMMARY_FIELDS)
+        if new_file:
+            w.writeheader()
+        w.writerow(summary_row(result))
+    _match_owner(SUMMARY_PATH)
+
+
+async def run(args: argparse.Namespace) -> dict:
     from app.database import AsyncSessionLocal
 
-    cases = load_cases(split)
-    if ids:
-        cases = [c for c in cases if c["id"] in ids]
-    if limit:
-        cases = cases[:limit]
+    cases = load_cases(args.split)
+    if args.ids:
+        cases = [c for c in cases if c["id"] in args.ids]
+    if args.limit:
+        cases = cases[: args.limit]
     families = load_families()
-    system = SYSTEMS[system_name](provider) if system_name == "current" else SYSTEMS[system_name]()
+    system_cls = SYSTEMS[args.system]
+    system = system_cls(args.provider) if args.system == "current" else system_cls()
     info = system.describe()
 
     scores = []
@@ -89,55 +148,89 @@ async def run(
             finally:
                 await db.rollback()  # never keep what the pipeline writes
         s = score_case(case, pred, families)
+        s.trace["candidates"] = pred.candidates
         scores.append(s)
         mark = "ok " if s.case_correct else "BAD"
         got = ", ".join(p["key"] or f"{p['kind']}:{p['label'][:40]}" for p in s.predicted)
         logger.info(f"[{i}/{len(cases)}] {mark} {case['id']} {case['query']!r} -> {got}")
-    seconds = round(time.monotonic() - t0, 1)
 
     now = datetime.now(UTC)
-    run_id = f"{now:%Y-%m-%d_%H%M%S}_{system_name}_{info['provider']}_{split}"
-    summary = summarize(scores)
+    run_id = f"{now:%Y-%m-%d_%H%M%S}_{args.system}_{info['provider']}_{args.split}"
+    partial = bool(args.ids or args.limit)
     result = {
         "run": run_id,
         "date": now.isoformat(timespec="seconds"),
         "git_commit": _git_commit(),
-        "system": system_name,
+        "system": args.system,
         **info,
-        "split": split,
-        "eval_file": "data/eval/matching_eval.json",
-        "summary": summary,
+        "split": args.split + ("-partial" if partial else ""),
+        "note": args.note,
+        "seconds": round(time.monotonic() - t0, 1),
+        "eval_data_sha": eval_data_sha(),
+        "summary": summarize(scores),
         "cases": [asdict(s) for s in scores],
     }
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     (RESULTS_DIR / f"{run_id}.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8"
     )
-    summary_path = RESULTS_DIR / "summary.csv"
-    new_file = not summary_path.exists()
-    with summary_path.open("a", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=SUMMARY_FIELDS)
-        if new_file:
-            w.writeheader()
-        w.writerow(
-            {
-                "run": run_id,
-                "date": result["date"],
-                "git_commit": result["git_commit"],
-                "system": system_name,
-                "provider": info["provider"],
-                "model": info["model"],
-                "split": split,
-                **{k: summary["overall"][k] for k in SUMMARY_FIELDS if k in summary["overall"]},
-                "seconds": seconds,
-            }
-        )
+    _match_owner(RESULTS_DIR / f"{run_id}.json")
+    if not partial:  # smoke tests don't go into the summary
+        append_summary(result)
     return result
+
+
+def rescore_all() -> None:
+    """Re-score every saved run from its stored predictions (no LLM calls) and rewrite
+    summary.csv. For scoring changes only: a run made on other eval data keeps its numbers."""
+    current_sha = eval_data_sha()
+    families = load_families()
+    cases_by_id = {c["id"]: c for c in load_cases()}
+    results = []
+    for path in sorted(RESULTS_DIR.glob("*.json")):
+        result = json.loads(path.read_text(encoding="utf-8"))
+        if result.get("eval_data_sha", current_sha) != current_sha:
+            print(f"kept (other eval data): {path.name}")
+        else:
+            scores = []
+            for old in result["cases"]:
+                pred = Prediction(
+                    items=[PredItem(**p) for p in old["predicted"]],
+                    candidates=old["trace"].get("candidates", []),
+                    trace=old["trace"],
+                )
+                s = score_case(cases_by_id[old["id"]], pred, families)
+                if "candidates" not in old["trace"]:  # older runs stored only the outcome
+                    s.recall_at_k = old["recall_at_k"]
+                scores.append(s)
+            result["summary"] = summarize(scores)
+            result["cases"] = [asdict(s) for s in scores]
+            result.setdefault("eval_data_sha", current_sha)
+            result.setdefault("note", "")
+            path.write_text(
+                json.dumps(result, ensure_ascii=False, indent=1, default=str) + "\n",
+                encoding="utf-8",
+            )
+            _match_owner(path)
+            print(f"rescored: {path.name}")
+        if not result["split"].endswith("-partial"):
+            results.append(result)
+    SUMMARY_PATH.unlink(missing_ok=True)
+    for r in sorted(results, key=lambda r: r["date"]):
+        append_summary(r)
+
+
+def _check_provider(provider: str | None) -> None:
+    from app.ai.llm import get_llm_client
+
+    client = get_llm_client(provider)
+    if getattr(client.provider, "_client", None) is None:
+        sys.exit(f"No API key for provider '{client.provider.name}': set it in backend/.env.")
 
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    p.add_argument("--system", choices=sorted(SYSTEMS), required=True)
+    p.add_argument("--system", choices=sorted(SYSTEMS))
     p.add_argument("--split", choices=["dev", "test", "all"], default="dev")
     p.add_argument(
         "--provider",
@@ -145,11 +238,20 @@ def main() -> None:
         default=None,
         help="LLM provider for --system current (default: settings.llm_provider)",
     )
+    p.add_argument("--note", default="", help="what changed, e.g. 'after normalize()'")
     p.add_argument("--limit", type=int, default=None, help="only the first N cases (smoke test)")
     p.add_argument("--ids", nargs="*", default=None, help="only these case ids")
     p.add_argument("--verbose", action="store_true", help="show the pipeline's own logs")
+    p.add_argument("--rescore", action="store_true", help="re-score saved runs, rewrite summary")
     args = p.parse_args()
 
+    if args.rescore:
+        rescore_all()
+        return
+    if not args.system:
+        p.error("--system is required")
+    if args.system == "current":
+        _check_provider(args.provider)
     if args.split == "test":
         print("Running the TEST split: final numbers only, never tune on it.", file=sys.stderr)
     logger.remove()
@@ -162,24 +264,15 @@ def main() -> None:
             filter=lambda r: r["name"] == "__main__" or r["name"].endswith("run_matching"),
         )
 
-    result = asyncio.run(run(args.system, args.split, args.provider, args.limit, args.ids))
+    result = asyncio.run(run(args))
     o = result["summary"]["overall"]
-    print(
-        f"\n{result['run']}  ({result['provider']} / {result['model']}, commit {result['git_commit']})"
-    )
-    for k in (
-        "cases",
-        "case_accuracy",
-        "item_accuracy",
-        "item_count_accuracy",
-        "recall_at_5",
-        "recall_cases",
-        "errors",
-    ):
-        print(f"  {k:20} {o[k]}")
-    print("\n  by tag (cases, case_accuracy):")
+    print(f"\n{result['run']}  ({result['provider']} / {result['model']})")
+    print(f"commit {result['git_commit']}, eval data {result['eval_data_sha']}")
+    for k in METRICS:
+        print(f"  {k:28} {o[k]}")
+    print("\n  by tag (cases, case_accuracy_lenient):")
     for t, v in result["summary"]["by_tag"].items():
-        print(f"    {t:14} {v['cases']:4}  {v['case_accuracy']}")
+        print(f"    {t:14} {v['cases']:4}  {v['case_accuracy_lenient']}")
 
 
 if __name__ == "__main__":

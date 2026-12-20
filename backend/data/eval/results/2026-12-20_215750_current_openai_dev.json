@@ -12,8 +12,14 @@
  "summary": {
   "overall": {
    "cases": 108,
-   "case_accuracy": 0.4259,
-   "item_accuracy": 0.3898,
+   "case_accuracy_strict": 0.4457,
+   "item_accuracy_strict": 0.4141,
+   "strict_cases": 92,
+   "case_accuracy_lenient": 0.4259,
+   "item_accuracy_lenient": 0.3898,
+   "estimated_cases": 16,
+   "estimated_accuracy_lenient": 0.3125,
+   "estimated_rate": 0.3333,
    "item_count_accuracy": 0.9167,
    "recall_at_5": 0.661,
    "recall_cases": 59,
@@ -22,8 +28,14 @@
   "by_tag": {
    "family": {
     "cases": 30,
-    "case_accuracy": 0.3333,
-    "item_accuracy": 0.303,
+    "case_accuracy_strict": 0.3333,
+    "item_accuracy_strict": 0.303,
+    "strict_cases": 30,
+    "case_accuracy_lenient": 0.3333,
+    "item_accuracy_lenient": 0.303,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.6333,
     "item_count_accuracy": 0.9,
     "recall_at_5": null,
     "recall_cases": 0,
@@ -31,8 +43,14 @@
    },
    "generic": {
     "cases": 30,
-    "case_accuracy": 0.3333,
-    "item_accuracy": 0.303,
+    "case_accuracy_strict": 0.3333,
+    "item_accuracy_strict": 0.303,
+    "strict_cases": 30,
+    "case_accuracy_lenient": 0.3333,
+    "item_accuracy_lenient": 0.303,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.6333,
     "item_count_accuracy": 0.9,
     "recall_at_5": null,
     "recall_cases": 0,
@@ -40,8 +58,14 @@
    },
    "ingredient": {
     "cases": 9,
-    "case_accuracy": 0.7778,
-    "item_accuracy": 0.7778,
+    "case_accuracy_strict": 0.7778,
+    "item_accuracy_strict": 0.7778,
+    "strict_cases": 9,
+    "case_accuracy_lenient": 0.7778,
+    "item_accuracy_lenient": 0.7778,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.0,
     "item_count_accuracy": 1.0,
     "recall_at_5": 0.8889,
     "recall_cases": 9,
@@ -49,8 +73,14 @@
    },
    "modification": {
     "cases": 6,
-    "case_accuracy": 0.0,
-    "item_accuracy": 0.0,
+    "case_accuracy_strict": 0.0,
+    "item_accuracy_strict": 0.0,
+    "strict_cases": 5,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 1,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.5,
     "item_count_accuracy": 0.8333,
     "recall_at_5": 0.0,
     "recall_cases": 2,
@@ -58,8 +88,14 @@
    },
    "multi": {
     "cases": 10,
-    "case_accuracy": 0.1,
-    "item_accuracy": 0.05,
+    "case_accuracy_strict": 0.1429,
+    "item_accuracy_strict": 0.0714,
+    "strict_cases": 7,
+    "case_accuracy_lenient": 0.1,
+    "item_accuracy_lenient": 0.05,
+    "estimated_cases": 3,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.3,
     "item_count_accuracy": 0.1,
     "recall_at_5": 1.0,
     "recall_cases": 1,
@@ -67,8 +103,14 @@
    },
    "not_in_db": {
     "cases": 16,
-    "case_accuracy": 0.3125,
-    "item_accuracy": 0.2632,
+    "case_accuracy_strict": null,
+    "item_accuracy_strict": null,
+    "strict_cases": 0,
+    "case_accuracy_lenient": 0.3125,
+    "item_accuracy_lenient": 0.2632,
+    "estimated_cases": 16,
+    "estimated_accuracy_lenient": 0.3125,
+    "estimated_rate": 0.3125,
     "item_count_accuracy": 0.8125,
     "recall_at_5": null,
     "recall_cases": 0,
@@ -76,8 +118,14 @@
    },
    "quantity": {
     "cases": 18,
-    "case_accuracy": 0.4444,
-    "item_accuracy": 0.381,
+    "case_accuracy_strict": 0.4667,
+    "item_accuracy_strict": 0.4118,
+    "strict_cases": 15,
+    "case_accuracy_lenient": 0.4444,
+    "item_accuracy_lenient": 0.381,
+    "estimated_cases": 3,
+    "estimated_accuracy_lenient": 0.3333,
+    "estimated_rate": 0.3333,
     "item_count_accuracy": 0.8333,
     "recall_at_5": 0.5385,
     "recall_cases": 13,
@@ -85,8 +133,14 @@
    },
    "spelling": {
     "cases": 4,
-    "case_accuracy": 0.0,
-    "item_accuracy": 0.0,
+    "case_accuracy_strict": 0.0,
+    "item_accuracy_strict": 0.0,
+    "strict_cases": 4,
+    "case_accuracy_lenient": 0.0,
+    "item_accuracy_lenient": 0.0,
+    "estimated_cases": 0,
+    "estimated_accuracy_lenient": null,
+    "estimated_rate": 0.25,
     "item_count_accuracy": 1.0,
     "recall_at_5": 0.0,
     "recall_cases": 4,
@@ -94,8 +148,14 @@
    },
    "typo": {
     "cases": 14,
-    "case_accuracy": 0.3571,
-    "item_accuracy": 0.3333,
+    "case_accuracy_strict": 0.3846,
+    "item_accuracy_strict": 0.3571,
+    "strict_cases": 13,
+    "case_accuracy_lenient": 0.3571,
+    "item_accuracy_lenient": 0.3333,
+    "estimated_cases": 1,
+    "estimated_accuracy_lenient": 0.0,
+    "estimated_rate": 0.2857,
     "item_count_accuracy": 0.9286,
     "recall_at_5": 0.6,
     "recall_cases": 10,
@@ -116,6 +176,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -180,6 +241,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -234,6 +296,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -298,6 +361,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -359,6 +423,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -420,6 +485,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -483,6 +549,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -560,6 +627,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -628,6 +696,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -676,6 +745,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -720,6 +790,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -761,6 +832,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -818,6 +890,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -875,6 +948,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -932,6 +1006,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -997,6 +1072,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "estimated",
@@ -1062,6 +1138,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -1131,6 +1208,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -1200,6 +1278,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -1265,6 +1344,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -1330,6 +1410,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -1391,6 +1472,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -1462,6 +1544,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -1520,6 +1603,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -1591,6 +1675,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -1645,6 +1730,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -1711,6 +1797,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -1784,6 +1871,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -1853,6 +1941,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -1922,6 +2011,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -1991,6 +2081,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -2060,6 +2151,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -2130,6 +2222,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -2199,6 +2292,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -2245,6 +2339,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -2307,6 +2402,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -2369,6 +2465,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -2431,6 +2528,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -2493,6 +2591,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -2555,6 +2654,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -2623,6 +2723,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -2679,6 +2780,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -2737,6 +2839,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -2791,6 +2894,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -2865,6 +2969,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -2941,6 +3046,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -3019,6 +3125,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -3097,6 +3204,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -3165,6 +3273,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -3223,6 +3332,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -3283,6 +3393,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "none",
@@ -3316,6 +3427,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -3382,6 +3494,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -3448,6 +3561,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -3516,6 +3630,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -3557,6 +3672,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -3601,6 +3717,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -3645,6 +3762,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -3699,6 +3817,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -3757,6 +3876,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -3819,6 +3939,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -3877,6 +3998,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -3947,6 +4069,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4020,6 +4143,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -4097,6 +4221,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -4170,6 +4295,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -4235,6 +4361,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4307,6 +4434,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4391,6 +4519,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4475,6 +4604,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4559,6 +4689,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4641,6 +4772,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4725,6 +4857,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4781,6 +4914,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4841,6 +4975,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -4898,6 +5033,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -4939,6 +5075,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -4980,6 +5117,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -5021,6 +5159,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -5061,6 +5200,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -5101,6 +5241,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -5142,6 +5283,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -5198,6 +5340,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -5260,6 +5403,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -5328,6 +5472,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -5396,6 +5541,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -5465,6 +5611,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -5521,6 +5668,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "estimated",
@@ -5585,6 +5733,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -5645,6 +5794,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -5705,6 +5855,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -5771,6 +5922,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -5848,6 +6000,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -5909,6 +6062,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -5969,6 +6123,7 @@
    "case_correct": false,
    "count_correct": false,
    "recall_at_k": null,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -6033,6 +6188,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -6073,6 +6229,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -6161,6 +6318,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": false,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "estimated",
@@ -6215,6 +6373,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -6269,6 +6428,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -6323,6 +6483,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -6379,6 +6540,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "usda",
@@ -6419,6 +6581,7 @@
    "case_correct": false,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "dish",
@@ -6475,6 +6638,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "estimated",
@@ -6531,6 +6695,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "estimated",
@@ -6595,6 +6760,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": null,
+   "expects_estimated": true,
    "predicted": [
     {
      "kind": "estimated",
@@ -6649,6 +6815,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -6705,6 +6872,7 @@
    "case_correct": true,
    "count_correct": true,
    "recall_at_k": true,
+   "expects_estimated": false,
    "predicted": [
     {
      "kind": "dish",
@@ -6749,5 +6917,7 @@
     "candidates_from": "llm"
    }
   }
- ]
+ ],
+ "eval_data_sha": "4029bb62f563",
+ "note": "baseline"
 }
