@@ -201,6 +201,82 @@ class UserProfile(Base):
     )
 
 
+MEALS = ("breakfast", "lunch", "dinner", "snack")
+# How an entry's meal was decided: the user chose it, a keyword in the text, the parse
+# step's meal, the classifier, or the time-only rule.
+MEAL_SOURCES = ("user", "keyword", "parse", "model", "time_rule")
+
+
+class MealEntry(Base):
+    """One "log it" from the client: what was eaten at one time, with its meal.
+
+    Logging is explicit (never automatic from the chat). ``local_date`` is the date in the
+    user's time zone at ``eaten_at``, so a day's log does not depend on UTC."""
+
+    __tablename__ = "meal_entries"
+
+    id = Column(Integer, primary_key=True)
+    user_id = Column(UUID(as_uuid=True), ForeignKey("users.id", ondelete="CASCADE"),
+                     nullable=False)  # fmt: skip
+    eaten_at = Column(DateTime(timezone=True), nullable=False)
+    local_date = Column(Date, nullable=False)
+    meal = Column(String(10), nullable=True)  # None only until meal detection exists
+    meal_source = Column(String(10), nullable=True)
+    meal_confidence = Column(Float, nullable=True)
+    message = Column(Text, nullable=True)  # the user's original chat message
+    session_id = Column(String(36), nullable=True)
+    calories = Column(Float, nullable=False)
+    carbs = Column(Float, nullable=False)
+    protein = Column(Float, nullable=False)
+    fat = Column(Float, nullable=False)
+    created_at = Column(DateTime(timezone=True), default=utcnow, nullable=False)
+    updated_at = Column(DateTime(timezone=True), default=utcnow, onupdate=utcnow, nullable=False)
+
+    items = relationship(
+        "MealEntryItem",
+        back_populates="entry",
+        cascade="all, delete-orphan",
+        order_by="MealEntryItem.position",
+    )
+
+    __table_args__ = (
+        Index("ix_meal_entries_user_date", "user_id", "local_date"),
+        CheckConstraint(f"meal IS NULL OR meal IN {MEALS!r}", name="ck_meal_entries_meal"),
+        CheckConstraint(
+            f"meal_source IS NULL OR meal_source IN {MEAL_SOURCES!r}",
+            name="ck_meal_entries_meal_source",
+        ),
+    )
+
+
+class MealEntryItem(Base):
+    """One food of an entry, as the v2 chat answer linked it (a copy, so later changes to
+    a dish do not rewrite what the user logged)."""
+
+    __tablename__ = "meal_entry_items"
+
+    id = Column(Integer, primary_key=True)
+    entry_id = Column(Integer, ForeignKey("meal_entries.id", ondelete="CASCADE"),
+                      nullable=False, index=True)  # fmt: skip
+    position = Column(Integer, nullable=False)
+    text = Column(Text, nullable=False)  # the user's words
+    name = Column(Text, nullable=False)
+    status = Column(String(10), nullable=False)  # matched | estimated
+    source = Column(String(10), nullable=True)  # dish | usda | recipe
+    match_id = Column(String(30), nullable=True)  # D<id> / U<fdc>
+    matched_name = Column(Text, nullable=True)
+    servings = Column(Float, nullable=True)
+    grams = Column(Float, nullable=True)
+    calories = Column(Float, nullable=False)
+    carbs = Column(Float, nullable=False)
+    protein = Column(Float, nullable=False)
+    fat = Column(Float, nullable=False)
+    ingredients = Column(JSON, nullable=False, default=list)
+    assumptions = Column(JSON, nullable=False, default=list)
+
+    entry = relationship("MealEntry", back_populates="items")
+
+
 class ConversationHistory(Base):
     """One user message and the bot's response."""
 
