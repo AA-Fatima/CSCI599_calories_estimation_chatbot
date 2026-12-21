@@ -20,6 +20,7 @@ family resolution come later in the pipeline.
 from __future__ import annotations
 
 import asyncio
+import re
 from dataclasses import dataclass, field
 from typing import Literal
 
@@ -87,6 +88,16 @@ def _vec(v: list[float]) -> str:
     return "[" + ",".join(f"{x:.7g}" for x in v) + "]"
 
 
+def _vector_from(table: str, kind: str) -> str:
+    """Vector ranking from a comparison table (kind, ref_id, embedding): one row per name or
+    approved alias, exact search (no index). Used only by the embedding comparison, so the
+    live embeddings are never touched."""
+    if not re.fullmatch(r"[a-z_][a-z0-9_.]*", table):
+        raise ValueError(f"bad table name: {table!r}")
+    return f"""SELECT ref_id, min(embedding <=> CAST(:e AS vector)) AS d FROM {table}
+               WHERE kind = '{kind}' GROUP BY ref_id ORDER BY d, ref_id LIMIT :n"""
+
+
 async def retrieve_dishes(
     db: AsyncSession,
     query: str,
@@ -94,6 +105,7 @@ async def retrieve_dishes(
     k: int = 10,
     cfg: RetrievalConfig = DEFAULT_CONFIG,
     embedding: list[float] | None = None,
+    vector_table: str | None = None,
 ) -> list[Candidate]:
     q = normalize(query)
     if not q:
@@ -124,7 +136,9 @@ async def retrieve_dishes(
     )
     vector = await db.execute(
         text(
-            """SELECT id, min(d) AS d FROM (
+            _vector_from(vector_table, "dish")
+            if vector_table
+            else """SELECT id, min(d) AS d FROM (
                  (SELECT id, embedding <=> CAST(:e AS vector) AS d FROM dishes
                   WHERE embedding IS NOT NULL ORDER BY d LIMIT :n)
                  UNION ALL
@@ -167,6 +181,7 @@ async def retrieve_usda(
     k: int = 10,
     cfg: RetrievalConfig = DEFAULT_CONFIG,
     embedding: list[float] | None = None,
+    vector_table: str | None = None,
 ) -> list[Candidate]:
     q = normalize(query)
     if not q:
@@ -199,7 +214,9 @@ async def retrieve_usda(
     )
     vector = await db.execute(
         text(
-            """SELECT fdc_id, min(d) AS d FROM (
+            _vector_from(vector_table, "usda")
+            if vector_table
+            else """SELECT fdc_id, min(d) AS d FROM (
                  (SELECT fdc_id, embedding <=> CAST(:e AS vector) AS d FROM usda_foods
                   WHERE embedding IS NOT NULL ORDER BY d LIMIT :n)
                  UNION ALL
@@ -236,12 +253,17 @@ async def retrieve(
     country: str | None,
     k: int = 10,
     cfg: RetrievalConfig = DEFAULT_CONFIG,
+    embedding: list[float] | None = None,
+    vector_table: str | None = None,
 ) -> list[Candidate]:
-    """Dishes and USDA foods in one list, by fused score (dishes first on ties)."""
-    emb = await encode_query(normalize(query)) if normalize(query) else None
-    if emb is None:
+    """Dishes and USDA foods in one list, by fused score (dishes first on ties).
+
+    ``embedding`` + ``vector_table``: a query embedding and comparison table from another
+    model (embedding comparison only); by default the live model and tables."""
+    if not normalize(query):
         return []
-    dishes = await retrieve_dishes(db, query, country, k, cfg, emb)
-    usda = await retrieve_usda(db, query, k, cfg, emb)
+    emb = embedding if embedding is not None else await encode_query(normalize(query))
+    dishes = await retrieve_dishes(db, query, country, k, cfg, emb, vector_table)
+    usda = await retrieve_usda(db, query, k, cfg, emb, vector_table)
     both = sorted(dishes + usda, key=lambda c: (-c.score, c.kind != "dish"))
     return both[:k]

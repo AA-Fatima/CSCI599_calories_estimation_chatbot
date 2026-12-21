@@ -1,0 +1,2 @@
+run,date,git_commit,model,prefixes,dim,split,cases,hybrid_top1_strict,strict_cases,hybrid_recall_at_5,vector_recall_at_5,vector_top1_strict,recall_cases,passages,embed_seconds,eval_seconds,eval_data_sha
+2026-12-21_141649_embcmp_paraphrase_multilingual_minilm_l12_v2_dev,2026-12-21T14:16:49+00:00,1a06abb+wip,paraphrase-multilingual-MiniLM-L12-v2,none,384,dev,110,0.4255,94,0.6066,0.4426,0.2872,61,9204,105.7,15.4,abe45982ee36

@@ -1,0 +1,4642 @@
+{
+ "run": "2026-12-21_141649_embcmp_paraphrase_multilingual_minilm_l12_v2_dev",
+ "date": "2026-12-21T14:16:49+00:00",
+ "git_commit": "1a06abb+wip",
+ "model": "paraphrase-multilingual-MiniLM-L12-v2",
+ "prefixes": "none",
+ "dim": 384,
+ "split": "dev",
+ "cases": 110,
+ "hybrid_top1_strict": 0.4255,
+ "strict_cases": 94,
+ "hybrid_recall_at_5": 0.6066,
+ "vector_recall_at_5": 0.4426,
+ "vector_top1_strict": 0.2872,
+ "recall_cases": 61,
+ "passages": 9204,
+ "embed_seconds": 105.7,
+ "eval_seconds": 15.4,
+ "eval_data_sha": "abe45982ee36",
+ "hybrid_cases": [
+  {
+   "id": "m001",
+   "split": "dev",
+   "tags": [
+    "spelling"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m002",
+   "split": "dev",
+   "tags": [
+    "spelling"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m003",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m004",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sujuk sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m005",
+   "split": "dev",
+   "tags": [
+    "spelling",
+    "modification"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:french fries sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m006",
+   "split": "dev",
+   "tags": [
+    "spelling",
+    "modification"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:french fries sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m007",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shawarma|Egypt",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m013",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m017",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 3,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:boiled eggs with bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m019",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fatteh with chickpeas|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "m033",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shanklish with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u006",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mjadara hamra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u007",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u008",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mujadara|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u012",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:moussaka|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u013",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta mishwiye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u015",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:molokhia with chicken|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u016",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:moussaka|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u017",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:molokhia with chicken|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u018",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:molokhia with chicken|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u019",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:molokhia with chicken|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u020",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:molokhia with chicken|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u021",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u022",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shorbet djaj|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u023",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:tawook with rice|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u024",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u025",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u026",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u027",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u028",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u029",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:warak enab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u030",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:vegetarian stuffed grape leaves|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u031",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "modification",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:maamoul with almonds|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u032",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken burger with potato|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u033",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:green bean stew|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u034",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:green bean stew|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u035",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:green bean stew|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u036",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lahm bil-basal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u037",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sfeeha baalbak|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u038",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sfeeha baalbak|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u050",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shish kebab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u051",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u052",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta mishwiye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u061",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u062",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u063",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u064",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shuwa|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u065",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shish barak|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u087",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u088",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u089",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mjadara safra|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u090",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:lentil soup with lemon|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u091",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shorbet djaj|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u092",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shorbet adas|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u093",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:halloumi cheese plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u094",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:grilled halloumi wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u095",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u096",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:halloumi cheese plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u099",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:makmor batinjan|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u100",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:mutabbal|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u101",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:makmor batinjan|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u102",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u103",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:stuffed zucchini|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u104",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u105",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u106",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u107",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u108",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u109",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u110",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u111",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:fattoush|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u112",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:falafel plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u116",
+   "split": "dev",
+   "tags": [
+    "typo"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:beef shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u117",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u118",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:chicken shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u123",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:egg fried with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u124",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:ful with olive oil and bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u125",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:shanklish with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u126",
+   "split": "dev",
+   "tags": [
+    "quantity",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:boiled eggs with bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u127",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:egg fried with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u128",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:egg fried with olive oil|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u129",
+   "split": "dev",
+   "tags": [
+    "typo",
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:makmor batinjan|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u138",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:rice with chicken and salad|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u143",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:beef shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u144",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:french fries sandwich|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u145",
+   "split": "dev",
+   "tags": [
+    "modification",
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:beef shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u148",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "generic",
+    "family"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sambousek bi jibneh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u155",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sambousek bi lahmeh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u156",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u157",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kafta plate|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u158",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:baked potato with cheese|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u159",
+   "split": "dev",
+   "tags": [
+    "multi",
+    "quantity",
+    "not_in_db"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:cooked beef with bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u160",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:biryani|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u161",
+   "split": "dev",
+   "tags": [
+    "generic",
+    "family"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:biryani|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u162",
+   "split": "dev",
+   "tags": [
+    "multi"
+   ],
+   "n_expected": 2,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": false,
+   "recall_at_k": null,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sambousek bi lahmeh|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u165",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:cooked beef with bread|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u166",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kousa mahshi|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u167",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:sahlab|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u168",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi halib|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u169",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:kaak bi halib|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u170",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:riz bi haleeb|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u173",
+   "split": "dev",
+   "tags": [
+    "ingredient"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": false,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:akkawi cheese pan-fried|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u174",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:garlic sauce|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u175",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:osmalliye|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u176",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:rashi bil-burghul|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u178",
+   "split": "dev",
+   "tags": [
+    "not_in_db"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": null,
+   "expects_estimated": true,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:maamoul with walnuts|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u179",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:maamoul with dates|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u180",
+   "split": "dev",
+   "tags": [
+    "quantity"
+   ],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:maamoul with walnuts|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u181",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 1,
+   "case_correct": true,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:beef shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  },
+  {
+   "id": "u182",
+   "split": "dev",
+   "tags": [],
+   "n_expected": 1,
+   "n_predicted": 1,
+   "items_correct": 0,
+   "case_correct": false,
+   "count_correct": true,
+   "recall_at_k": true,
+   "expects_estimated": false,
+   "predicted": [
+    {
+     "kind": "dish",
+     "key": "dish:beef shawarma wrap|Lebanon",
+     "family": null,
+     "label": ""
+    }
+   ],
+   "trace": {}
+  }
+ ],
+ "per_case": [
+  {
+   "id": "m001",
+   "query": "Fahita Sandwich",
+   "hybrid_top5": [
+    "dish:sujuk sandwich|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:tuna sandwich|Lebanon",
+    "dish:awarma sandwich|Lebanon",
+    "dish:raheb sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sujuk sandwich|Lebanon",
+    "usda:173305",
+    "dish:awarma sandwich|Lebanon",
+    "usda:170724",
+    "dish:falafel burger|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m002",
+   "query": "Fahita",
+   "hybrid_top5": [
+    "dish:fattoush|Lebanon",
+    "dish:falafel plate|Lebanon",
+    "dish:falafel wrap|Lebanon",
+    "dish:falafel burger|Lebanon",
+    "dish:chicken fajita wrap|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:falafel plate|Lebanon",
+    "usda:172452",
+    "dish:fattoush|Lebanon",
+    "usda:172455",
+    "dish:falafel burger|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m003",
+   "query": "Fajita Sandwich",
+   "hybrid_top5": [
+    "dish:sujuk sandwich|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:tuna sandwich|Lebanon",
+    "dish:brain sandwich|Lebanon",
+    "dish:french fries sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sujuk sandwich|Lebanon",
+    "usda:173305",
+    "dish:brain sandwich|Lebanon",
+    "usda:170770",
+    "dish:tuna sandwich|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m004",
+   "query": "Fhita Sandwich",
+   "hybrid_top5": [
+    "dish:sujuk sandwich|Lebanon",
+    "dish:tuna sandwich|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:liver sandwich|Lebanon",
+    "dish:french fries sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sujuk sandwich|Lebanon",
+    "usda:173305",
+    "dish:tuna sandwich|Lebanon",
+    "usda:174983",
+    "dish:liver sandwich|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m005",
+   "query": "Fahita Sandwich with Potatoes",
+   "hybrid_top5": [
+    "dish:french fries sandwich|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:tuna sandwich|Lebanon",
+    "dish:chicken burger with potato|Lebanon",
+    "dish:sujuk sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:french fries sandwich|Lebanon",
+    "usda:170699",
+    "dish:kafta sandwich|Lebanon",
+    "usda:167943",
+    "dish:grilled halloumi wrap|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m006",
+   "query": "Sandwich, fahita with added fries",
+   "hybrid_top5": [
+    "dish:french fries sandwich|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:brain sandwich|Lebanon",
+    "dish:tuna sandwich|Lebanon",
+    "dish:sujuk sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:french fries sandwich|Lebanon",
+    "usda:170327",
+    "dish:chicken burger with potato|Lebanon",
+    "usda:170726",
+    "dish:brain sandwich|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m007",
+   "query": "Shawarma",
+   "hybrid_top5": [
+    "dish:shawarma|Egypt",
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:awarma manoushe|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shawarma|Egypt",
+    "usda:171372",
+    "dish:beef shawarma wrap|Lebanon",
+    "usda:168106",
+    "dish:chicken shawarma wrap|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m013",
+   "query": "Mahashi",
+   "hybrid_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "dish:vegetarian stuffed zucchini|Lebanon",
+    "dish:kafta mishwiye|Lebanon",
+    "dish:hindbeh|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:hindbeh|Lebanon",
+    "usda:172452",
+    "dish:kousa mahshi|Lebanon",
+    "usda:168106",
+    "dish:sayadiya|Egypt"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "m017",
+   "query": "Boiled Eggs with Turkey and Cheddar",
+   "hybrid_top5": [
+    "dish:boiled eggs with bread|Lebanon",
+    "dish:egg with cheddar and oatmeal bread|Lebanon",
+    "dish:turkey with cheddar|Lebanon",
+    "dish:rice with chicken and almonds|Lebanon",
+    "dish:egg fried with olive oil|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:boiled eggs with bread|Lebanon",
+    "usda:173424",
+    "dish:egg with cheddar and oatmeal bread|Lebanon",
+    "usda:172192",
+    "dish:egg fried with olive oil|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m019",
+   "query": "Chickpeas and Bread",
+   "hybrid_top5": [
+    "dish:fatteh with chickpeas|Lebanon",
+    "dish:saj bread|Lebanon",
+    "dish:chickpeas with olives and cucumber|Lebanon",
+    "dish:garlic bread|Lebanon",
+    "dish:oatmeal bread with thyme|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:saj bread|Lebanon",
+    "usda:170350",
+    "dish:oatmeal bread with thyme|Lebanon",
+    "usda:169830",
+    "dish:garlic bread|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "m033",
+   "query": "Olive Oil",
+   "hybrid_top5": [
+    "dish:shanklish with olive oil|Lebanon",
+    "dish:okra stew with olive oil|Lebanon",
+    "dish:ful with olive oil and bread|Lebanon",
+    "dish:egg fried with olive oil|Lebanon",
+    "dish:loubieh bi zeit|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shanklish with olive oil|Lebanon",
+    "usda:171443",
+    "dish:ful with olive oil and bread|Lebanon",
+    "usda:173573",
+    "dish:okra stew with olive oil|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u006",
+   "query": "mjadra",
+   "hybrid_top5": [
+    "dish:mjadara hamra|Lebanon",
+    "dish:mjadara safra|Lebanon",
+    "dish:mujadara|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:pasta with vegetables|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mjadara safra|Lebanon",
+    "usda:172452",
+    "dish:mjadara hamra|Lebanon",
+    "usda:174272",
+    "dish:ma'amoul|Saudi Arabia"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u007",
+   "query": "majadara",
+   "hybrid_top5": [
+    "dish:mujadara|Lebanon",
+    "dish:mjadara hamra|Lebanon",
+    "dish:maqluba|Lebanon",
+    "dish:luqaimat|Lebanon",
+    "dish:mjadara safra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mjadara hamra|Lebanon",
+    "usda:168106",
+    "dish:mujadara|Lebanon",
+    "usda:170431",
+    "dish:luqaimat|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u008",
+   "query": "mjadara",
+   "hybrid_top5": [
+    "dish:mujadara|Lebanon",
+    "dish:mjadara hamra|Lebanon",
+    "dish:mjadara safra|Lebanon",
+    "dish:pesto sauce|Lebanon",
+    "dish:mutabbal|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mujadara|Lebanon",
+    "usda:172452",
+    "dish:zarb|Jordan",
+    "usda:170431",
+    "dish:pesto sauce|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u012",
+   "query": "kese msabba7a",
+   "hybrid_top5": [
+    "dish:moussaka|Lebanon",
+    "dish:sfeeha baalbak|Lebanon",
+    "dish:manakish cheese|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:cheese manoushe|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sfeeha baalbak|Lebanon",
+    "usda:169642",
+    "dish:mixed grill platter|Lebanon",
+    "usda:172452",
+    "dish:mhalabiye|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u013",
+   "query": "kafkir msabbaha",
+   "hybrid_top5": [
+    "dish:kafta mishwiye|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:kaak bi ajweh|Lebanon",
+    "dish:shish kebab|Lebanon",
+    "dish:kaak bil mahalabia|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:kousa mahshi b khodra|Lebanon",
+    "usda:168424",
+    "dish:kaak bi ajweh|Lebanon",
+    "usda:172452",
+    "dish:kafta mishwiye|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u015",
+   "query": "mlokheye",
+   "hybrid_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "dish:chickpeas with olives and cucumber|Lebanon",
+    "dish:awarma manoushe|Lebanon",
+    "dish:fried cheese sambousek|Lebanon",
+    "dish:luqaimat|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "usda:172452",
+    "dish:makhlama|Iraq",
+    "usda:168106",
+    "dish:mugalgal|Saudi Arabia"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u016",
+   "query": "molokheye",
+   "hybrid_top5": [
+    "dish:moussaka|Lebanon",
+    "dish:molokhia with chicken|Lebanon",
+    "dish:mutabbal|Lebanon",
+    "dish:mozzarella sticks|Lebanon",
+    "dish:monk's kibbeh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:moussaka|Lebanon",
+    "usda:172452",
+    "dish:mutabbal|Lebanon",
+    "usda:168820",
+    "dish:molokhia with chicken|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u017",
+   "query": "mlukheia",
+   "hybrid_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "dish:mjadara safra|Lebanon",
+    "dish:coleslaw|Lebanon",
+    "dish:luqaimat|Lebanon",
+    "dish:baklava|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:ma'amoul|Saudi Arabia",
+    "usda:174272",
+    "dish:mjadara safra|Lebanon",
+    "usda:168106",
+    "dish:coleslaw|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u018",
+   "query": "mlukhieh",
+   "hybrid_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "dish:fried kibbeh|Lebanon",
+    "dish:mulukhiyah|Egypt",
+    "dish:loubieh bi zeit|Lebanon",
+    "dish:fried cheese sambousek|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "usda:172452",
+    "dish:mulukhiyah|Egypt",
+    "usda:174272",
+    "dish:makhlama|Iraq"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u019",
+   "query": "mlo5eye",
+   "hybrid_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "dish:pita bread|Lebanon",
+    "dish:mjadara safra|Lebanon",
+    "dish:mhalabiye|Lebanon",
+    "dish:mjadara hamra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "usda:174272",
+    "dish:pita bread|Lebanon",
+    "usda:171372",
+    "dish:mjadara safra|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u020",
+   "query": "mlo5eyeh",
+   "hybrid_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "dish:green bean stew|Lebanon",
+    "dish:cooked beef with bread|Lebanon",
+    "dish:pita bread|Lebanon",
+    "dish:fried kibbeh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:molokhia with chicken|Lebanon",
+    "usda:171372",
+    "dish:pita bread|Lebanon",
+    "usda:174272",
+    "dish:mhalabiye|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u021",
+   "query": "aklt lyom sahen mlokhiehw rez",
+   "hybrid_top5": [
+    "dish:lahm bil-basal|Lebanon",
+    "dish:cheese manoushe|Lebanon",
+    "dish:znoud el sit|Lebanon",
+    "dish:makmor batinjan|Lebanon",
+    "dish:awarma manoushe|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:lahm bil-basal|Lebanon",
+    "usda:171372",
+    "dish:cheese manoushe|Lebanon",
+    "usda:172666",
+    "dish:znoud el sit|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u022",
+   "query": "mlokheyet djej",
+   "hybrid_top5": [
+    "dish:shorbet djaj|Lebanon",
+    "dish:bulgur with chicken|Lebanon",
+    "dish:rice with chicken and almonds|Lebanon",
+    "dish:zaatar manoushe|Lebanon",
+    "dish:freekeh with chicken|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shorbet djaj|Lebanon",
+    "usda:171372",
+    "dish:bulgur with chicken|Lebanon",
+    "usda:170431",
+    "dish:zaatar manoushe|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u023",
+   "query": "hatet kafkir mlikheye w t2riban shi ml3ten rice",
+   "hybrid_top5": [
+    "dish:tawook with rice|Lebanon",
+    "dish:rice and meat|Lebanon",
+    "dish:pea stew with rice|Lebanon",
+    "dish:riz bi dfeen|Lebanon",
+    "dish:mansaf|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:tawook with rice|Lebanon",
+    "usda:169713",
+    "dish:rice and meat|Lebanon",
+    "usda:167966",
+    "dish:pea stew with rice|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u024",
+   "query": "wara2 3enab b zet",
+   "hybrid_top5": [
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:warak enab|Lebanon",
+    "dish:ful with olive oil and bread|Lebanon",
+    "dish:lentil soup with lemon|Lebanon",
+    "dish:loubieh bi zeit|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:warak enab|Lebanon",
+    "usda:171935",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "usda:169718",
+    "dish:lentil soup with lemon|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u025",
+   "query": "wara2 enab b lahme",
+   "hybrid_top5": [
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:warak enab|Lebanon",
+    "dish:green bean stew|Lebanon",
+    "dish:lahm bil-basal|Lebanon",
+    "dish:sabanekh bi lahmeh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "usda:172666",
+    "dish:warak enab|Lebanon",
+    "usda:171372",
+    "dish:luqaimat|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u026",
+   "query": "waraa enab",
+   "hybrid_top5": [
+    "dish:warak enab|Lebanon",
+    "dish:pasta alfredo|Lebanon",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:kousa bi laban|Lebanon",
+    "dish:zucchini soup|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:pasta alfredo|Lebanon",
+    "usda:172452",
+    "dish:kousa bi laban|Lebanon",
+    "usda:168106",
+    "dish:zucchini soup|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u027",
+   "query": "wara2 3enab",
+   "hybrid_top5": [
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:warak enab|Lebanon",
+    "dish:greek yogurt with blueberries|Lebanon",
+    "dish:pita bread|Lebanon",
+    "dish:maamoul with almonds|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:warak enab|Lebanon",
+    "usda:171935",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "usda:175220",
+    "dish:greek yogurt with blueberries|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u028",
+   "query": "wara2 3inab",
+   "hybrid_top5": [
+    "dish:warak enab|Lebanon",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:greek yogurt with blueberries|Lebanon",
+    "dish:pita bread|Lebanon",
+    "dish:mhalabiye bil shair|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:warak enab|Lebanon",
+    "usda:171935",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "usda:175220",
+    "dish:greek yogurt with blueberries|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u029",
+   "query": "wara2 aarish",
+   "hybrid_top5": [
+    "dish:warak enab|Lebanon",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:aish al saraya|Lebanon",
+    "dish:awarma manoushe|Lebanon",
+    "dish:shanklish with olive oil|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:warak enab|Lebanon",
+    "usda:172452",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "usda:174272",
+    "dish:awarma manoushe|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u030",
+   "query": "stuffed grape leaves",
+   "hybrid_top5": [
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:stuffed zucchini|Lebanon",
+    "dish:vegetarian stuffed zucchini|Lebanon",
+    "usda:168575",
+    "dish:nutella crepe with banana|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "usda:168575",
+    "dish:nutella crepe with banana|Lebanon",
+    "usda:169393",
+    "dish:stuffed zucchini|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u031",
+   "query": "lyom 3mlna 3ejje bl m2leye hatet shwyet zet w tabboule",
+   "hybrid_top5": [
+    "dish:maamoul with almonds|Lebanon",
+    "dish:maamoul with dates|Lebanon",
+    "dish:maamoul with pistachios|Lebanon",
+    "dish:maamoul with walnuts|Lebanon",
+    "dish:chard kibbeh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:maamoul with almonds|Lebanon",
+    "usda:171715",
+    "dish:maamoul with dates|Lebanon",
+    "usda:171613",
+    "dish:maamoul with pistachios|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u032",
+   "query": "aklt 3ejje m2leye w batata m2leye",
+   "hybrid_top5": [
+    "dish:chicken burger with potato|Lebanon",
+    "dish:french fries sandwich|Lebanon",
+    "dish:baked potato|Lebanon",
+    "dish:baked potato with cheese|Lebanon",
+    "dish:batata harra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:chicken burger with potato|Lebanon",
+    "usda:2512378",
+    "dish:batata harra|Lebanon",
+    "usda:170443",
+    "dish:baked potato|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u033",
+   "query": "lahme b aajin",
+   "hybrid_top5": [
+    "dish:green bean stew|Lebanon",
+    "dish:sambousek bi lahmeh|Lebanon",
+    "dish:laban bi khyar|Lebanon",
+    "dish:kaak bi ajweh|Lebanon",
+    "dish:kousa bi laban|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:rice with tomato|Lebanon",
+    "usda:170431",
+    "dish:mjadara safra|Lebanon",
+    "usda:172452",
+    "dish:green bean stew|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u034",
+   "query": "la7me b 3ajin",
+   "hybrid_top5": [
+    "dish:green bean stew|Lebanon",
+    "dish:sambousek bi lahmeh|Lebanon",
+    "dish:sabanekh bi lahmeh|Lebanon",
+    "dish:lahm bil-basal|Lebanon",
+    "dish:fried meat sambousek|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:green bean stew|Lebanon",
+    "usda:170676",
+    "dish:lentil soup with lemon|Lebanon",
+    "usda:171401",
+    "dish:sambousek bi lahmeh|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u035",
+   "query": "lahmi b aajeen",
+   "hybrid_top5": [
+    "dish:green bean stew|Lebanon",
+    "dish:sambousek bi lahmeh|Lebanon",
+    "dish:kousa bi laban|Lebanon",
+    "dish:sabanekh bi lahmeh|Lebanon",
+    "dish:laban bi khyar|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:rice with tomato|Lebanon",
+    "usda:172452",
+    "dish:green bean stew|Lebanon",
+    "usda:170431",
+    "dish:halloumi cheese plate|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u036",
+   "query": "la7mi b 3ajin",
+   "hybrid_top5": [
+    "dish:lahm bil-basal|Lebanon",
+    "dish:green bean stew|Lebanon",
+    "dish:sambousek bi lahmeh|Lebanon",
+    "dish:sabanekh bi lahmeh|Lebanon",
+    "dish:lentil soup with lemon|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:lahm bil-basal|Lebanon",
+    "usda:170676",
+    "dish:lentil soup with lemon|Lebanon",
+    "usda:171401",
+    "dish:mhalabiye bil shair|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u037",
+   "query": "sfiha baalbakeye",
+   "hybrid_top5": [
+    "dish:sfeeha baalbak|Lebanon",
+    "dish:sfiha|Lebanon",
+    "dish:fried meat sambousek|Lebanon",
+    "dish:kibbeh bil sanieh|Lebanon",
+    "dish:baklava|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sfeeha baalbak|Lebanon",
+    "usda:171372",
+    "dish:fried meat sambousek|Lebanon",
+    "usda:172666",
+    "dish:murtabak|Saudi Arabia"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u038",
+   "query": "sfi7a baalbakieh",
+   "hybrid_top5": [
+    "dish:sfeeha baalbak|Lebanon",
+    "dish:sambousek bi lahmeh|Lebanon",
+    "dish:okra stew with olive oil|Lebanon",
+    "dish:fried meat sambousek|Lebanon",
+    "dish:okra stew with meat|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sfeeha baalbak|Lebanon",
+    "usda:172452",
+    "dish:sambousek bi lahmeh|Lebanon",
+    "usda:171372",
+    "dish:fried meat sambousek|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u050",
+   "query": "shikh kafta",
+   "hybrid_top5": [
+    "dish:shish kebab|Lebanon",
+    "dish:kafta mishwiye|Lebanon",
+    "dish:shish barak|Lebanon",
+    "dish:shish tawook|Lebanon",
+    "dish:kafta sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shish kebab|Lebanon",
+    "usda:172452",
+    "dish:kafta mishwiye|Lebanon",
+    "usda:168106",
+    "dish:shish barak|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u051",
+   "query": "ot3tek kafta bl frn",
+   "hybrid_top5": [
+    "dish:kafta plate|Lebanon",
+    "dish:lahm bil-basal|Lebanon",
+    "dish:pasta alfredo|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:kafta mishwiye|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:lahm bil-basal|Lebanon",
+    "usda:171428",
+    "dish:pasta alfredo|Lebanon",
+    "usda:170676",
+    "dish:brik|Tunisia"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u052",
+   "query": "kafta mshweye",
+   "hybrid_top5": [
+    "dish:kafta mishwiye|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:kafta plate|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:kafta sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:kafta mishwiye|Lebanon",
+    "usda:172452",
+    "dish:mixed grill platter|Lebanon",
+    "usda:168424",
+    "dish:kousa mahshi b khodra|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u061",
+   "query": "شاورما دجاج",
+   "hybrid_top5": [
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:shorbet djaj|Lebanon",
+    "dish:fatteh djaj|Lebanon",
+    "dish:tawook with rice|Lebanon",
+    "dish:zaatar crusted chicken|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shorbet djaj|Lebanon",
+    "usda:173564",
+    "dish:chicken shawarma plate|Lebanon",
+    "usda:173858",
+    "dish:fatteh djaj|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u062",
+   "query": "shawarma djej",
+   "hybrid_top5": [
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:bulgur with chicken|Lebanon",
+    "dish:awarma sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "usda:172666",
+    "dish:shawarma|Egypt",
+    "usda:171372",
+    "dish:chicken shawarma wrap|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u063",
+   "query": "shawarma chicker",
+   "hybrid_top5": [
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:shawarma|Egypt",
+    "dish:znoud el sit|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "usda:171372",
+    "dish:shawarma|Egypt",
+    "usda:172666",
+    "dish:chicken shawarma wrap|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u064",
+   "query": "shwrma",
+   "hybrid_top5": [
+    "dish:shuwa|Lebanon",
+    "dish:shuwaa|Lebanon",
+    "dish:shish barak|Lebanon",
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:sfeeha|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sfeeha|Lebanon",
+    "usda:168106",
+    "dish:shakshouka|Tunisia",
+    "usda:171372",
+    "dish:sfouf|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u065",
+   "query": "showerma",
+   "hybrid_top5": [
+    "dish:shish barak|Lebanon",
+    "dish:shawarma pizza|Lebanon",
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:rice and meat|Lebanon",
+    "dish:labneh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mandi|Yemen",
+    "usda:174272",
+    "dish:rice and meat|Lebanon",
+    "usda:170882",
+    "dish:labneh|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u087",
+   "query": "shawarma pla",
+   "hybrid_top5": [
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:halloumi cheese plate|Lebanon",
+    "dish:awarma manoushe|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shawarma|Egypt",
+    "usda:168106",
+    "dish:beef shawarma wrap|Lebanon",
+    "usda:171372",
+    "dish:chicken shawarma wrap|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u088",
+   "query": "shawrma plate",
+   "hybrid_top5": [
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:shish tawook plate|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:halloumi cheese plate|Lebanon",
+    "dish:beef shawarma wrap|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:chicken shawarma plate|Lebanon",
+    "usda:168041",
+    "dish:shish tawook plate|Lebanon",
+    "usda:175029",
+    "dish:beef shawarma wrap|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u089",
+   "query": "sahen shwmra",
+   "hybrid_top5": [
+    "dish:mjadara safra|Lebanon",
+    "dish:sahlab|Lebanon",
+    "dish:sambousek bi jibneh|Lebanon",
+    "dish:chicken sandwich|Lebanon",
+    "dish:mjadara hamra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mjadara safra|Lebanon",
+    "usda:172452",
+    "dish:sambousek bi jibneh|Lebanon",
+    "usda:168106",
+    "dish:jalamah|Saudi Arabia"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u090",
+   "query": "lentil soup",
+   "hybrid_top5": [
+    "dish:lentil soup with lemon|Lebanon",
+    "dish:zucchini soup|Lebanon",
+    "dish:shorbet djaj|Lebanon",
+    "dish:freekeh soup|Lebanon",
+    "usda:171549"
+   ],
+   "vector_top5": [
+    "dish:zucchini soup|Lebanon",
+    "usda:171577",
+    "dish:lentil soup with lemon|Lebanon",
+    "usda:171549",
+    "dish:shorbet djaj|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u091",
+   "query": "shorbet aadas",
+   "hybrid_top5": [
+    "dish:shorbet djaj|Lebanon",
+    "dish:zucchini soup|Lebanon",
+    "dish:fish kibbeh|Lebanon",
+    "dish:shorbet adas|Lebanon",
+    "dish:makanek|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shorbet djaj|Lebanon",
+    "usda:171372",
+    "dish:zucchini soup|Lebanon",
+    "usda:168106",
+    "dish:makanek|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u092",
+   "query": "3adas shorba",
+   "hybrid_top5": [
+    "dish:shorbet adas|Lebanon",
+    "dish:zucchini soup|Lebanon",
+    "dish:shorbet djaj|Lebanon",
+    "dish:sahlab|Lebanon",
+    "dish:kaak bil mahalabia|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shorbet adas|Lebanon",
+    "usda:171372",
+    "dish:sahlab|Lebanon",
+    "usda:168106",
+    "dish:kaak bil mahalabia|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u093",
+   "query": "halloume mshwe",
+   "hybrid_top5": [
+    "dish:halloumi cheese plate|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:grilled halloumi wrap|Lebanon",
+    "dish:riz bi haleeb|Lebanon",
+    "dish:shish tawook|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mixed grill platter|Lebanon",
+    "usda:172452",
+    "dish:halloumi cheese plate|Lebanon",
+    "usda:170431",
+    "dish:grilled halloumi wrap|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u094",
+   "query": "grilled hallumii",
+   "hybrid_top5": [
+    "dish:grilled halloumi wrap|Lebanon",
+    "dish:kafta mishwiye|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:halloumi cheese plate|Lebanon",
+    "dish:pasta alfredo|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:kafta mishwiye|Lebanon",
+    "usda:169006",
+    "dish:grilled halloumi wrap|Lebanon",
+    "usda:169030",
+    "dish:pasta alfredo|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u095",
+   "query": "haloumi mshwi",
+   "hybrid_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "dish:halloumi cheese plate|Lebanon",
+    "dish:grilled halloumi wrap|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:fried kibbeh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "usda:172452",
+    "dish:makhlama|Iraq",
+    "usda:172442",
+    "dish:fried kibbeh|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u096",
+   "query": "meshwi halloumi",
+   "hybrid_top5": [
+    "dish:halloumi cheese plate|Lebanon",
+    "dish:grilled halloumi wrap|Lebanon",
+    "dish:kafta mishwiye|Lebanon",
+    "dish:akkawi cheese pan-fried|Lebanon",
+    "dish:white toast and apricot jam|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:grilled halloumi wrap|Lebanon",
+    "usda:172452",
+    "dish:halloumi cheese plate|Lebanon",
+    "usda:170431",
+    "dish:akkawi cheese pan-fried|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u099",
+   "query": "mtbal batnjen",
+   "hybrid_top5": [
+    "dish:makmor batinjan|Lebanon",
+    "dish:mutabbal|Lebanon",
+    "dish:fattet batinjan|Lebanon",
+    "dish:baked potato|Lebanon",
+    "dish:avocado mutabbal|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:makmor batinjan|Lebanon",
+    "usda:172666",
+    "dish:fattet batinjan|Lebanon",
+    "usda:171372",
+    "dish:shorbet adas|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u100",
+   "query": "mtbal baytenjen",
+   "hybrid_top5": [
+    "dish:mutabbal|Lebanon",
+    "dish:fattet batinjan|Lebanon",
+    "dish:makmor batinjan|Lebanon",
+    "dish:shorbet adas|Lebanon",
+    "dish:mjadara hamra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mutabbal|Lebanon",
+    "usda:168106",
+    "dish:shorbet adas|Lebanon",
+    "usda:174272",
+    "dish:mjadara hamra|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u101",
+   "query": "batnjen moutabbal",
+   "hybrid_top5": [
+    "dish:makmor batinjan|Lebanon",
+    "dish:mozzarella sticks|Lebanon",
+    "dish:mutabbal|Lebanon",
+    "dish:fattet batinjan|Lebanon",
+    "dish:avocado mutabbal|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mozzarella sticks|Lebanon",
+    "usda:172666",
+    "dish:fattet batinjan|Lebanon",
+    "usda:171372",
+    "dish:makmor batinjan|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u102",
+   "query": "kousa m7shi",
+   "hybrid_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:vegetarian stuffed zucchini|Lebanon",
+    "dish:mhalabiye|Lebanon",
+    "dish:mjadara hamra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:mhalabiye|Lebanon",
+    "usda:172452",
+    "dish:kousa mahshi|Lebanon",
+    "usda:168424",
+    "dish:kousa mahshi b khodra|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u103",
+   "query": "stuffed zucchini",
+   "hybrid_top5": [
+    "dish:stuffed zucchini|Lebanon",
+    "dish:vegetarian stuffed zucchini|Lebanon",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:zucchini soup|Lebanon",
+    "usda:168565"
+   ],
+   "vector_top5": [
+    "dish:stuffed zucchini|Lebanon",
+    "usda:168565",
+    "dish:vegetarian stuffed zucchini|Lebanon",
+    "usda:2685568",
+    "dish:vegetarian stuffed grape leaves|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u104",
+   "query": "ma7ashe",
+   "hybrid_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:mafroukeh|Lebanon",
+    "dish:maqluba|Lebanon",
+    "dish:samke harra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "usda:172452",
+    "dish:samke harra|Lebanon",
+    "usda:168106",
+    "dish:mjadara hamra|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u105",
+   "query": "mahashi",
+   "hybrid_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "dish:vegetarian stuffed zucchini|Lebanon",
+    "dish:kafta mishwiye|Lebanon",
+    "dish:hindbeh|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:hindbeh|Lebanon",
+    "usda:172452",
+    "dish:kousa mahshi|Lebanon",
+    "usda:168106",
+    "dish:sayadiya|Egypt"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u106",
+   "query": "ma7shi",
+   "hybrid_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:rashi bil-burghul|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:vegetarian stuffed zucchini|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "usda:172452",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "usda:168905",
+    "dish:hamam mahshi|Egypt"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u107",
+   "query": "mahshi",
+   "hybrid_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:vegetarian stuffed zucchini|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:maqluba|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "usda:172452",
+    "dish:makhlama|Iraq",
+    "usda:171959",
+    "dish:hamam mahshi|Egypt"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u108",
+   "query": "fatoush",
+   "hybrid_top5": [
+    "dish:fattoush|Lebanon",
+    "dish:awarma manoushe|Lebanon",
+    "dish:fesenjan|Lebanon",
+    "dish:coleslaw|Lebanon",
+    "dish:fatteh djaj|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:fattoush|Lebanon",
+    "usda:168106",
+    "dish:fesenjan|Lebanon",
+    "usda:171372",
+    "dish:coleslaw|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u109",
+   "query": "fatush",
+   "hybrid_top5": [
+    "dish:fattoush|Lebanon",
+    "dish:fatteh with chickpeas|Lebanon",
+    "dish:fatteh djaj|Lebanon",
+    "dish:fattah|Egypt",
+    "dish:makanek|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:fattoush|Lebanon",
+    "usda:2346387",
+    "dish:fattah|Egypt",
+    "usda:173444",
+    "dish:thareed|Saudi Arabia"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u110",
+   "query": "fatouch",
+   "hybrid_top5": [
+    "dish:fattoush|Lebanon",
+    "dish:fatteh djaj|Lebanon",
+    "dish:sfeeha|Lebanon",
+    "dish:fatteh with chickpeas|Lebanon",
+    "dish:sfiha|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:fattoush|Lebanon",
+    "usda:168106",
+    "dish:brik|Tunisia",
+    "usda:172452",
+    "dish:sfeeha|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u111",
+   "query": "fatuch",
+   "hybrid_top5": [
+    "dish:fattoush|Lebanon",
+    "dish:fatteh with chickpeas|Lebanon",
+    "dish:fatteh djaj|Lebanon",
+    "dish:makanek|Lebanon",
+    "dish:fatayer bi lahmeh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:fattoush|Lebanon",
+    "usda:2346387",
+    "dish:fatteh with chickpeas|Lebanon",
+    "usda:173444",
+    "dish:makanek|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u112",
+   "query": "فتوش",
+   "hybrid_top5": [
+    "dish:falafel plate|Lebanon",
+    "dish:fatteh with chickpeas|Lebanon",
+    "dish:makanek|Lebanon",
+    "dish:fatteh djaj|Lebanon",
+    "dish:mutabbal|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:makanek|Lebanon",
+    "usda:170431",
+    "dish:mutabbal|Lebanon",
+    "usda:171372",
+    "dish:riz bi dfeen|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u116",
+   "query": "shandwish shawerma",
+   "hybrid_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:chicken sandwich|Lebanon",
+    "dish:shish barak|Lebanon",
+    "dish:shish tawook|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shakshouka|Tunisia",
+    "usda:173777",
+    "dish:kafta mishwiye|Lebanon",
+    "usda:173776",
+    "dish:beef shawarma wrap|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u117",
+   "query": "nos sandwish sawarma djej",
+   "hybrid_top5": [
+    "dish:chicken sandwich|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:jajik sandwich|Lebanon",
+    "dish:awarma manoushe|Lebanon",
+    "dish:chicken shawarma wrap|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:chicken sandwich|Lebanon",
+    "usda:172666",
+    "dish:kafta sandwich|Lebanon",
+    "usda:171372",
+    "dish:mhalabiye bil shair|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u118",
+   "query": "nos sandwichet shawrma",
+   "hybrid_top5": [
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:awarma sandwich|Lebanon",
+    "dish:sujuk sandwich|Lebanon",
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:tuna sandwich|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:chicken shawarma wrap|Lebanon",
+    "usda:173305",
+    "dish:sujuk sandwich|Lebanon",
+    "usda:170297",
+    "dish:awarma sandwich|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u123",
+   "query": "3 mle2e3 zet zeitun",
+   "hybrid_top5": [
+    "dish:egg fried with olive oil|Lebanon",
+    "dish:warak enab|Lebanon",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "dish:ful with olive oil and bread|Lebanon",
+    "dish:loubieh bi zeit|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:warak enab|Lebanon",
+    "usda:169718",
+    "dish:vegetarian stuffed grape leaves|Lebanon",
+    "usda:170676",
+    "dish:pita bread|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u124",
+   "query": "ml3et zayt zaytun",
+   "hybrid_top5": [
+    "dish:ful with olive oil and bread|Lebanon",
+    "dish:makmor batinjan|Lebanon",
+    "dish:egg fried with olive oil|Lebanon",
+    "dish:lahm bil-basal|Lebanon",
+    "dish:chickpeas with olives and cucumber|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:makmor batinjan|Lebanon",
+    "usda:172666",
+    "dish:lahm bil-basal|Lebanon",
+    "usda:171372",
+    "dish:cheese manoushe|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u125",
+   "query": "olive oil 3 table spoon",
+   "hybrid_top5": [
+    "dish:shanklish with olive oil|Lebanon",
+    "dish:okra stew with olive oil|Lebanon",
+    "dish:ful with olive oil and bread|Lebanon",
+    "dish:egg fried with olive oil|Lebanon",
+    "dish:chickpeas with olives and cucumber|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shanklish with olive oil|Lebanon",
+    "usda:171443",
+    "dish:okra stew with olive oil|Lebanon",
+    "usda:167737",
+    "dish:ful with olive oil and bread|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u126",
+   "query": "2 boiled egges",
+   "hybrid_top5": [
+    "dish:boiled eggs with bread|Lebanon",
+    "dish:egg fried with olive oil|Lebanon",
+    "dish:egg with cheddar and oatmeal bread|Lebanon",
+    "dish:eggplant dip|Lebanon",
+    "usda:173424"
+   ],
+   "vector_top5": [
+    "dish:boiled eggs with bread|Lebanon",
+    "usda:173424",
+    "dish:egg fried with olive oil|Lebanon",
+    "usda:169904",
+    "dish:egg with cheddar and oatmeal bread|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u127",
+   "query": "bed maslu2",
+   "hybrid_top5": [
+    "dish:egg fried with olive oil|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:warak enab|Lebanon",
+    "dish:masoob|Yemen",
+    "dish:maqluba|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:warak enab|Lebanon",
+    "usda:168150",
+    "dish:masoob|Yemen",
+    "usda:174556",
+    "dish:maqluba|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u128",
+   "query": "bayd maslou2",
+   "hybrid_top5": [
+    "dish:egg fried with olive oil|Lebanon",
+    "dish:egg with cheddar and oatmeal bread|Lebanon",
+    "dish:white coffee|Lebanon",
+    "dish:mixed grill platter|Lebanon",
+    "dish:warak enab|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:egg fried with olive oil|Lebanon",
+    "usda:173578",
+    "dish:egg with cheddar and oatmeal bread|Lebanon",
+    "usda:169829",
+    "dish:warak enab|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u129",
+   "query": "bayd malouk",
+   "hybrid_top5": [
+    "dish:makmor batinjan|Lebanon",
+    "dish:sambousek bi lahmeh|Lebanon",
+    "dish:egg fried with olive oil|Lebanon",
+    "dish:egg with cheddar and oatmeal bread|Lebanon",
+    "dish:kaak bi ajweh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sambousek bi lahmeh|Lebanon",
+    "usda:168106",
+    "dish:kaak bi ajweh|Lebanon",
+    "usda:171372",
+    "dish:zucchini soup|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u138",
+   "query": "rez m3 djej w salatet khas",
+   "hybrid_top5": [
+    "dish:rice with chicken and salad|Lebanon",
+    "dish:roca salad|Lebanon",
+    "dish:quinoa salad|Lebanon",
+    "dish:coleslaw|Lebanon",
+    "dish:rice with chicken and almonds|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shanklish salad|Lebanon",
+    "usda:173866",
+    "dish:roca salad|Lebanon",
+    "usda:169056",
+    "dish:rice with chicken and salad|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u143",
+   "query": "shawarma bala toum",
+   "hybrid_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:garlic sauce|Lebanon",
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:awarma manoushe|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "usda:172463",
+    "dish:garlic sauce|Lebanon",
+    "usda:172464",
+    "dish:shawarma|Egypt"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u144",
+   "query": "shawrma bala fries",
+   "hybrid_top5": [
+    "dish:french fries sandwich|Lebanon",
+    "dish:fried meat sambousek|Lebanon",
+    "dish:fried cheese sambousek|Lebanon",
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:akkawi cheese pan-fried|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:french fries sandwich|Lebanon",
+    "usda:170726",
+    "dish:fried cheese sambousek|Lebanon",
+    "usda:167672",
+    "dish:fried meat sambousek|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u145",
+   "query": "shawarma bala batata",
+   "hybrid_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:french fries sandwich|Lebanon",
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:potato kibbeh|Lebanon",
+    "dish:chicken shawarma wrap|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:french fries sandwich|Lebanon",
+    "usda:175029",
+    "dish:beef shawarma wrap|Lebanon",
+    "usda:171240",
+    "dish:potato kibbeh|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u148",
+   "query": "yakhnet benye kafkir yakhne w 100g rez",
+   "hybrid_top5": [
+    "dish:sambousek bi jibneh|Lebanon",
+    "dish:fried cheese sambousek|Lebanon",
+    "dish:kaak bi ajweh|Lebanon",
+    "dish:kousa mahshi|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sambousek bi jibneh|Lebanon",
+    "usda:170071",
+    "dish:fried cheese sambousek|Lebanon",
+    "usda:170073",
+    "dish:kaak bi ajweh|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u155",
+   "query": "kafta bl sinieh",
+   "hybrid_top5": [
+    "dish:sambousek bi lahmeh|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:pasta with vegetables|Lebanon",
+    "dish:kafta plate|Lebanon",
+    "dish:vegetarian stuffed grape leaves|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sambousek bi lahmeh|Lebanon",
+    "usda:168106",
+    "dish:pasta with vegetables|Lebanon",
+    "usda:171372",
+    "dish:vegetarian stuffed grape leaves|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u156",
+   "query": "osba3 kafta",
+   "hybrid_top5": [
+    "dish:kafta plate|Lebanon",
+    "dish:pita bread|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:maamoul with walnuts|Lebanon",
+    "dish:warak enab|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:pita bread|Lebanon",
+    "usda:167577",
+    "dish:maamoul with walnuts|Lebanon",
+    "usda:168819",
+    "dish:warak enab|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u157",
+   "query": "ot3et kafta",
+   "hybrid_top5": [
+    "dish:kafta plate|Lebanon",
+    "dish:arayes|Lebanon",
+    "dish:kafta sandwich|Lebanon",
+    "dish:ayran|Lebanon",
+    "dish:rice with vermicelli|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:arayes|Lebanon",
+    "usda:171428",
+    "dish:ayran|Lebanon",
+    "usda:173563",
+    "dish:rice with vermicelli|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u158",
+   "query": "yakhnet kafta w batata",
+   "hybrid_top5": [
+    "dish:baked potato with cheese|Lebanon",
+    "dish:potato kibbeh|Lebanon",
+    "dish:batata harra|Lebanon",
+    "dish:french fries sandwich|Lebanon",
+    "dish:chicken burger with potato|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:baked potato with cheese|Lebanon",
+    "usda:170072",
+    "dish:chicken burger with potato|Lebanon",
+    "usda:170551",
+    "dish:potato kibbeh|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u159",
+   "query": "kafkir yakhnet kafta w btata m3 rez b sh3ireye",
+   "hybrid_top5": [
+    "dish:cooked beef with bread|Lebanon",
+    "dish:rice with vermicelli|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:egg with cheddar and oatmeal bread|Lebanon",
+    "dish:kaak bi ajweh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:cooked beef with bread|Lebanon",
+    "usda:168424",
+    "dish:rice with vermicelli|Lebanon",
+    "usda:168154",
+    "dish:kousa mahshi b khodra|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u160",
+   "query": "bemye",
+   "hybrid_top5": [
+    "dish:biryani|Lebanon",
+    "dish:pasta alfredo|Lebanon",
+    "dish:bamia with beef|Lebanon",
+    "dish:loubieh bi zeit|Lebanon",
+    "dish:sahlab|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:biryani|Lebanon",
+    "usda:172452",
+    "dish:pasta alfredo|Lebanon",
+    "usda:168106",
+    "dish:sahlab|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u161",
+   "query": "bemieh",
+   "hybrid_top5": [
+    "dish:biryani|Lebanon",
+    "dish:okra stew with olive oil|Lebanon",
+    "dish:mujadara|Lebanon",
+    "dish:okra stew with meat|Lebanon",
+    "dish:kibbeh bil sanieh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:biryani|Lebanon",
+    "usda:172452",
+    "dish:mujadara|Lebanon",
+    "usda:174272",
+    "dish:basbousa|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u162",
+   "query": "bamie b lahme w rez",
+   "hybrid_top5": [
+    "dish:sambousek bi lahmeh|Lebanon",
+    "dish:lahm bil-basal|Lebanon",
+    "dish:green bean stew|Lebanon",
+    "dish:fried meat sambousek|Lebanon",
+    "dish:rice with chicken and almonds|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sambousek bi lahmeh|Lebanon",
+    "usda:171372",
+    "dish:fried meat sambousek|Lebanon",
+    "usda:172666",
+    "dish:zaatar sticks|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u165",
+   "query": "rghif khebez 3arabe",
+   "hybrid_top5": [
+    "dish:cooked beef with bread|Lebanon",
+    "dish:pita bread|Lebanon",
+    "dish:arayes|Lebanon",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "dish:ayran|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:cooked beef with bread|Lebanon",
+    "usda:168424",
+    "dish:kousa mahshi b khodra|Lebanon",
+    "usda:167758",
+    "dish:ayran|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u166",
+   "query": "fal2et khebez",
+   "hybrid_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "dish:saj bread|Lebanon",
+    "dish:falafel wrap|Lebanon",
+    "dish:sujuk sandwich|Lebanon",
+    "dish:falafel plate|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:kousa mahshi|Lebanon",
+    "usda:172666",
+    "dish:sujuk sandwich|Lebanon",
+    "usda:173477",
+    "dish:shorbet djaj|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u167",
+   "query": "nos rghif",
+   "hybrid_top5": [
+    "dish:sahlab|Lebanon",
+    "dish:baklava|Lebanon",
+    "dish:kousa mahshi|Lebanon",
+    "dish:kousa bi laban|Lebanon",
+    "dish:mujadara|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:sahlab|Lebanon",
+    "usda:171372",
+    "dish:baklava|Lebanon",
+    "usda:168106",
+    "dish:kousa mahshi|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u168",
+   "query": "rez bl halib",
+   "hybrid_top5": [
+    "dish:kaak bi halib|Lebanon",
+    "dish:spinach stew|Lebanon",
+    "dish:riz bi haleeb|Lebanon",
+    "dish:kousa bi laban|Lebanon",
+    "dish:sambousek bi jibneh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:spinach stew|Lebanon",
+    "usda:172452",
+    "dish:kousa bi laban|Lebanon",
+    "usda:170431",
+    "dish:sambousek bi jibneh|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u169",
+   "query": "roz b 7alib",
+   "hybrid_top5": [
+    "dish:kaak bi halib|Lebanon",
+    "dish:rice pudding|Lebanon",
+    "dish:lentil soup with lemon|Lebanon",
+    "dish:riz bi haleeb|Lebanon",
+    "dish:hindbeh|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:hindbeh|Lebanon",
+    "usda:170431",
+    "dish:tamarind drink|Lebanon",
+    "usda:171372",
+    "dish:hummus|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u170",
+   "query": "riz bi halib",
+   "hybrid_top5": [
+    "dish:riz bi haleeb|Lebanon",
+    "dish:riz bi dfeen|Lebanon",
+    "dish:rice with yogurt|Lebanon",
+    "dish:rice pudding|Lebanon",
+    "dish:rice with almonds|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:riz bi haleeb|Lebanon",
+    "usda:168897",
+    "dish:rice with yogurt|Lebanon",
+    "usda:169726",
+    "dish:riz bi dfeen|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u173",
+   "query": "akhtabout",
+   "hybrid_top5": [
+    "dish:akkawi cheese pan-fried|Lebanon",
+    "dish:tabbouleh|Lebanon",
+    "dish:osmalliye|Lebanon",
+    "dish:baklava|Lebanon",
+    "dish:rice with green fava beans|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:osmalliye|Lebanon",
+    "usda:171372",
+    "dish:baklava|Lebanon",
+    "usda:172452",
+    "dish:sahlab|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u174",
+   "query": "akhtabout m2li b toum w kezbra",
+   "hybrid_top5": [
+    "dish:garlic sauce|Lebanon",
+    "dish:maamoul with pistachios|Lebanon",
+    "dish:green bean stew|Lebanon",
+    "dish:kaak bil mahalabia|Lebanon",
+    "dish:maamoul with almonds|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:garlic sauce|Lebanon",
+    "usda:172468",
+    "dish:maamoul with pistachios|Lebanon",
+    "usda:174292",
+    "dish:green bean stew|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u175",
+   "query": "amhiye",
+   "hybrid_top5": [
+    "dish:osmalliye|Lebanon",
+    "dish:kafta mishwiye|Lebanon",
+    "dish:amba|Iraq",
+    "dish:ayran|Lebanon",
+    "dish:mhalabiye|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:amba|Iraq",
+    "usda:172452",
+    "dish:ayran|Lebanon",
+    "usda:174272",
+    "dish:ma'amoul|Saudi Arabia"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u176",
+   "query": "burbara",
+   "hybrid_top5": [
+    "dish:rashi bil-burghul|Lebanon",
+    "dish:mjadara safra|Lebanon",
+    "dish:baklava|Lebanon",
+    "dish:burghul bi banadoura|Lebanon",
+    "dish:bulgur with chicken|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:baklava|Lebanon",
+    "usda:172452",
+    "dish:basbousa|Lebanon",
+    "usda:174272",
+    "dish:biryani|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u178",
+   "query": "ma3karoun",
+   "hybrid_top5": [
+    "dish:maamoul with walnuts|Lebanon",
+    "dish:maamoul with dates|Lebanon",
+    "dish:maamoul with almonds|Lebanon",
+    "dish:maamoul with pistachios|Lebanon",
+    "dish:cooked beef with bread|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:maamoul with walnuts|Lebanon",
+    "usda:175220",
+    "dish:maamoul with dates|Lebanon",
+    "usda:172452",
+    "dish:maamoul with pistachios|Lebanon"
+   ],
+   "hybrid_ok": false
+  },
+  {
+   "id": "u179",
+   "query": "ma3moul bl tamer",
+   "hybrid_top5": [
+    "dish:maamoul with dates|Lebanon",
+    "dish:maamoul with walnuts|Lebanon",
+    "dish:maamoul with almonds|Lebanon",
+    "dish:maamoul with pistachios|Lebanon",
+    "dish:greek yogurt with blueberries|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:maamoul with dates|Lebanon",
+    "usda:175220",
+    "dish:maamoul with walnuts|Lebanon",
+    "usda:170676",
+    "dish:maamoul with almonds|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u180",
+   "query": "2 ma3moul joz",
+   "hybrid_top5": [
+    "dish:maamoul with walnuts|Lebanon",
+    "dish:maamoul with almonds|Lebanon",
+    "dish:maamoul with dates|Lebanon",
+    "dish:maamoul with pistachios|Lebanon",
+    "dish:cooked beef with bread|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:maamoul with walnuts|Lebanon",
+    "usda:169718",
+    "dish:maamoul with almonds|Lebanon",
+    "usda:170772",
+    "dish:maamoul with dates|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u181",
+   "query": "shawarma lahme",
+   "hybrid_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:awarma sandwich|Lebanon",
+    "dish:shawarma pizza|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "usda:173775",
+    "dish:shawarma|Egypt",
+    "usda:173776",
+    "dish:chicken shawarma wrap|Lebanon"
+   ],
+   "hybrid_ok": true
+  },
+  {
+   "id": "u182",
+   "query": "sahen shawarma",
+   "hybrid_top5": [
+    "dish:beef shawarma wrap|Lebanon",
+    "dish:chicken shawarma wrap|Lebanon",
+    "dish:chicken shawarma plate|Lebanon",
+    "dish:awarma manoushe|Lebanon",
+    "dish:sahlab|Lebanon"
+   ],
+   "vector_top5": [
+    "dish:shawarma|Egypt",
+    "usda:171372",
+    "dish:beef shawarma wrap|Lebanon",
+    "usda:168106",
+    "dish:chicken shawarma wrap|Lebanon"
+   ],
+   "hybrid_ok": false
+  }
+ ]
+}

@@ -95,7 +95,7 @@ class ChatItem(BaseModel):
     ingredients: list[IngredientWithNutrition] = []
     totals: NutritionTotals | None = None
     options: list[FoodOption] = []  # choices when asking, "did you mean" otherwise
-    modifications: list[dict[str, Any]] = []  # recorded, not applied yet
+    modifications: list[dict[str, Any]] = []  # as applied (modify.py), with an "applied" flag
     assumptions: list[str] = []
 
 

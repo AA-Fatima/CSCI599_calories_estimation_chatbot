@@ -90,3 +90,56 @@ def test_dev_recall_at_5_floor(has_data):
         return hits / len(cases)
 
     assert _retrieve(recall) >= 0.45
+
+
+def test_comparison_table_matches_live_vectors(has_data):
+    """The embedding comparison's table path ranks like the live path when the table holds
+    the live vectors (a temporary copy, gone with the rollback)."""
+    from sqlalchemy import text
+
+    from app.matching.link import encode_query, retrieve
+
+    async def go(db):
+        try:
+            await db.execute(
+                text(
+                    """CREATE TEMP TABLE emb_cmp_test ON COMMIT DROP AS
+                       SELECT 'dish' AS kind, id AS ref_id, embedding FROM dishes
+                         WHERE embedding IS NOT NULL
+                       UNION ALL SELECT 'dish', dish_id, embedding FROM dish_aliases
+                         WHERE status = 'approved' AND embedding IS NOT NULL
+                       UNION ALL SELECT 'usda', fdc_id, embedding FROM usda_foods
+                         WHERE embedding IS NOT NULL
+                       UNION ALL SELECT 'usda', fdc_id, embedding FROM usda_aliases
+                         WHERE status = 'approved' AND embedding IS NOT NULL"""
+                )
+            )
+            out = []
+            for q in ("tabouli", "grilled chicken", "kebbe"):
+                emb = await encode_query(q)
+                live = await retrieve(db, q, "Lebanon", 5, embedding=emb)
+                table = await retrieve(db, q, "Lebanon", 5, embedding=emb,
+                                       vector_table="emb_cmp_test")  # fmt: skip
+                out.append(([c.key for c in live][:3], [c.key for c in table][:3]))
+            return out
+        finally:
+            await db.rollback()
+
+    for live, table in _retrieve(go):
+        assert live == table
+
+
+def test_vector_table_name_is_checked():
+    from app.matching.link import _vector_from
+
+    with pytest.raises(ValueError):
+        _vector_from("dishes; DROP TABLE dishes", "dish")
+
+
+def test_comparison_table_names():
+    from app.evaluation.compare_embeddings import table_name
+
+    assert table_name("intfloat/multilingual-e5-small") == "emb_cmp_multilingual_e5_small"
+    assert table_name("paraphrase-multilingual-MiniLM-L12-v2") == (
+        "emb_cmp_paraphrase_multilingual_minilm_l12_v2"
+    )
