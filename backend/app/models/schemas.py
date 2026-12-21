@@ -103,7 +103,8 @@ class ChatResponse(BaseModel):
     """Chat message response.
 
     The first fields are the original single-dish response (the v1 pipeline and the
-    current frontend); ``status``, ``items``, ``meal`` and ``assumptions`` come from v2.
+    current frontend); ``status``, ``items``, ``meal``, ``assumptions`` and ``provider`` come
+    from v2.
     """
 
     session_id: str
@@ -117,6 +118,9 @@ class ChatResponse(BaseModel):
     items: list[ChatItem] = []
     meal: str | None = None
     assumptions: list[str] = []
+    # Which LLM provider answered ("openai", "deepseek", "openai+deepseek"); "none" = the
+    # answer came from the database only.
+    provider: str | None = None
 
 
 class DishBase(BaseModel):

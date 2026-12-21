@@ -12,6 +12,10 @@ NOT_FOOD = (
     "Tell me what you ate, e.g. '2 kebbe w tabbouleh'."
 )
 TRY_AGAIN = "Sorry, I couldn't process that right now. Please try again in a moment."
+DB_ONLY = (
+    "Our AI service is not available right now, so I could only look up exact dish names. "
+    "Please try again in a moment."
+)
 
 
 def _amount(i: ChatItem) -> str:
@@ -44,7 +48,7 @@ def build_message(a: Analysis) -> str:
     if a.status == "not_food":
         return NOT_FOOD
     if a.status == "error":
-        return TRY_AGAIN
+        return DB_ONLY if a.parse_failed else TRY_AGAIN
     counted = [i for i in a.items if i.totals]
     lines = [_line(i) for i in a.items]
     if len(counted) > 1:
@@ -52,6 +56,8 @@ def build_message(a: Analysis) -> str:
     notes = [n for i in a.items for n in i.assumptions]
     if notes:
         lines.append("Notes: " + "; ".join(dict.fromkeys(notes)) + ".")
+    if a.parse_failed and any(i.status == "error" for i in a.items):
+        lines.append(DB_ONLY)
     return "\n".join(lines)
 
 
@@ -72,6 +78,7 @@ def build_response(a: Analysis, session_id: str) -> ChatResponse:
         items=a.items,
         meal=a.meal,
         assumptions=list(dict.fromkeys(n for i in a.items for n in i.assumptions)),
+        provider=a.provider,
     )
 
 

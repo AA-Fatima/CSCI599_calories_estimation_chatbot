@@ -241,7 +241,7 @@ def test_chat_route_v2_never_500(monkeypatch):
 
     fake = FakeProvider(_parse(_item("shawarma")))
     monkeypatch.setattr(settings, "chat_pipeline", "v2")
-    monkeypatch.setattr(chat_v2, "get_llm_client", lambda: type("C", (), {"provider": fake}))
+    monkeypatch.setattr(chat_v2, "build_chat_chain", lambda: fake)
 
     async def rolled_back_db():
         async with AsyncSessionLocal() as db:
@@ -275,6 +275,7 @@ def test_chat_route_v2_never_500(monkeypatch):
     body = ok.json()
     assert body["status"] == "ok" and body["items"][0]["matched_name"] == "chicken shawarma wrap"
     assert body["totals"]["calories"] > 0 and body["dish_name"]
+    assert body["provider"] == "fake"  # who answered is in the response
     assert bad.status_code == 200
 
 

@@ -43,7 +43,17 @@ class Settings(BaseSettings):
     chat_pipeline: str = "v2"
     llm_temperature: float = 0.0
     llm_timeout_seconds: float = 30.0
+    # Our own retries (the SDK's are off): only for timeouts, connection errors, 5xx and
+    # rate-limit 429. Quota (429 insufficient_quota), 401/403 and 400 fail at once.
     llm_max_retries: int = 2
+    # Live chat only (evaluation runs never fall back): tried after llm_provider fails,
+    # if its API key is set. Empty = no fallback.
+    llm_fallback_provider: str = "deepseek"
+    # Live chat: total LLM time for one message, all providers and retries included;
+    # past it the answer comes from the database only.
+    llm_message_budget_seconds: float = 45.0
+    # A provider that failed with quota / auth errors is skipped for this long.
+    llm_down_seconds: float = 300.0
 
     # App
     environment: str = "development"

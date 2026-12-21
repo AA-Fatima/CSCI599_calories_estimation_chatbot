@@ -1,6 +1,8 @@
 """Chat service for the v2 pipeline (``CHAT_PIPELINE=v2``): session, analysis, response.
 
-Never raises to the route: any failure becomes a status="error" response."""
+Never raises to the route: any failure becomes a status="error" response. LLM calls go
+through a ProviderChain (primary -> fallback -> database only); evaluation runs call the
+pipeline with a single provider instead."""
 
 from __future__ import annotations
 
@@ -9,7 +11,7 @@ import uuid
 from loguru import logger
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.ai.llm import get_llm_client
+from app.ai.llm import build_chat_chain
 from app.matching.pipeline import Pipeline
 from app.matching.respond import build_response, error_response
 from app.models.schemas import ChatRequest, ChatResponse
@@ -25,7 +27,8 @@ async def process_message(request: ChatRequest, db: AsyncSession) -> ChatRespons
             session = await sessions.create(session_id, request.country)
         # The user's choice; None when unknown (no default country).
         country = request.country or session.country
-        pipeline = Pipeline(get_llm_client().provider)
+        # Primary -> fallback provider -> database only, within one time budget.
+        pipeline = Pipeline(build_chat_chain())
         analysis = await pipeline.analyze(db, request.message, country, session_id)
         response = build_response(analysis, session_id)
         await sessions.add_to_history(session_id, request.message, response.message)

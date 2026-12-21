@@ -47,6 +47,8 @@ class Analysis:
     parse_failed: bool = False
     candidates: list[str] = field(default_factory=list)  # first item's ranked keys (eval)
     trace: dict = field(default_factory=dict)
+    provider: str = "none"  # who answered the LLM calls ("none": database only)
+    model: str = "none"
 
 
 @dataclass
@@ -124,7 +126,8 @@ class Pipeline:
             parsed = ParsedMessage(items=[ParsedItem(text=message, name=message)])
         elif not parsed.is_food or not parsed.items:
             if not looks_like_food(message):
-                return Analysis("not_food", meal=parsed.meal, trace={"parse": parsed.model_dump()})
+                return Analysis("not_food", meal=parsed.meal, trace={"parse": parsed.model_dump()},
+                                provider=self.provider.name, model=self.provider.model)  # fmt: skip
             # The LLM rejected a short, food-like message ("akhtabout"): one item, continue.
             logger.info(f"parse said not food, kept as one item: {message!r}")
             parsed = ParsedMessage(items=[ParsedItem(text=message, name=message)], meal=parsed.meal)
@@ -158,11 +161,16 @@ class Pipeline:
             else:
                 links[n] = _Link("llm_select", "error", reason=ch.reason)
 
-        items = []
+        items, logs = [], []
         for n, item in enumerate(parsed.items, 1):
             chat = await self._build_item(db, item, links[n], country, message)
             items.append(chat)
-            self._log(db, session_id, message, country, item, links[n], chat, cands[n])
+            logs.append(self._log(session_id, message, country, item, links[n], chat, cands[n]))
+        # Who answered is known only after every call (parse, select, recipes).
+        provider, model = self.provider.name, self.provider.model
+        for row in logs:
+            row.provider, row.model = provider, model
+            db.add(row)
         await db.flush()
 
         statuses = {i.status for i in items}
@@ -179,7 +187,10 @@ class Pipeline:
             parsed.meal,
             parse_failed,
             candidates=[c.key for c in first],
+            provider=provider,
+            model=model,
             trace={
+                "llm_calls": getattr(self.provider, "calls", None),
                 "parse": None if parse_failed else parsed.model_dump(),
                 "not_food_override": not_food_override,
                 "links": {
@@ -321,24 +332,20 @@ class Pipeline:
                         totals=totals(ingredients),
                         assumptions=assumptions + p.assumptions + notes, **base)  # fmt: skip
 
-    def _log(self, db, session_id, message, country, item, link: _Link, chat: ChatItem, cands):
+    def _log(self, session_id, message, country, item, link: _Link, chat: ChatItem, cands):
         chosen = chat.match_id
-        db.add(
-            SelectionLog(
-                session_id=session_id,
-                message=message,
-                country=country,
-                item_text=item.text,
-                item_name=item.name,
-                method=link.method,
-                decision=link.decision if chat.status != "error" else "error",
-                chosen_key=chosen or (f"family:{link.family}" if link.family else None),
-                candidates=[
-                    {"id": cand_id(c), "key": c.key, "score": round(c.score, 5)}
-                    for c in cands.ranked()[:12]
-                ],
-                reason=link.reason[:2000] if link.reason else None,
-                provider=self.provider.name,
-                model=self.provider.model,
-            )
+        return SelectionLog(
+            session_id=session_id,
+            message=message,
+            country=country,
+            item_text=item.text,
+            item_name=item.name,
+            method=link.method,
+            decision=link.decision if chat.status != "error" else "error",
+            chosen_key=chosen or (f"family:{link.family}" if link.family else None),
+            candidates=[
+                {"id": cand_id(c), "key": c.key, "score": round(c.score, 5)}
+                for c in cands.ranked()[:12]
+            ],
+            reason=link.reason[:2000] if link.reason else None,
         )
