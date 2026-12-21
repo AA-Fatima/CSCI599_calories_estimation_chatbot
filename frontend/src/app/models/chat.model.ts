@@ -75,9 +75,20 @@ export interface ChatResponse {
   assumptions?: string[];
 }
 
+/** "Log it" on one answer: detect the meal → the user confirms or changes it → logged. */
+export interface LogState {
+  phase: 'detecting' | 'choosing' | 'saving' | 'logged' | 'error';
+  meal: string | null; // selected meal
+  detected?: { meal: string; source: string; needs_confirmation: boolean } | null;
+  loggedKcal?: number;
+  error?: string;
+}
+
 export interface Message {
   type: 'user' | 'bot';
   content: string;
   response?: ChatResponse;
   timestamp: Date;
+  query?: string; // bot answers: the user's message they answer
+  log?: LogState;
 }

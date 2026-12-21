@@ -98,3 +98,24 @@ def test_entries_belong_to_their_user():
         assert (await c.post("/api/meals", json={"items": [USDA]})).status_code == 401
 
     _api(steps)
+
+
+def test_detect_preview_saves_nothing():
+    async def steps(c):
+        h = await _new_user(c, timezone="Asia/Beirut")
+        at = "2026-12-21T06:00:00Z"  # 08:00 in Beirut
+        r = await c.post("/api/meals/detect", headers=h,
+                         json={"items": [_item()], "eaten_at": at})  # fmt: skip
+        assert r.status_code == 200, r.text
+        assert r.json() == {"meal": "breakfast", "source": "time_rule", "confidence": None,
+                            "needs_confirmation": False}  # fmt: skip
+        r = await c.post("/api/meals/detect", headers=h, json={
+            "items": [_item()], "eaten_at": at, "message": "kebbe for dinner"})  # fmt: skip
+        assert (r.json()["meal"], r.json()["source"]) == ("dinner", "keyword")
+        bad = await c.post("/api/meals/detect", headers=h,
+                           json={"items": [_item(status="ask")], "eaten_at": at})  # fmt: skip
+        assert bad.status_code == 422
+        day = (await c.get("/api/meals", headers=h, params={"day": "2026-12-21"})).json()
+        assert day["entries"] == []
+
+    _api(steps)

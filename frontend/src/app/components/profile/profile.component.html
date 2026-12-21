@@ -1,0 +1,90 @@
+<div class="page">
+  <header class="page-header">
+    <h1>Profile</h1>
+    <app-nav></app-nav>
+  </header>
+
+  <div class="page-body">
+    <p *ngIf="loading" class="muted">Loading…</p>
+
+    <form *ngIf="!loading" #f="ngForm" class="card" (ngSubmit)="save(f)">
+      <h2>About you</h2>
+      <div class="grid">
+        <label>
+          <span>Sex</span>
+          <select name="sex" [(ngModel)]="form.sex" required>
+            <option *ngFor="let s of sexes" [ngValue]="s.value">{{ s.label }}</option>
+          </select>
+        </label>
+        <label>
+          <span>Birth date</span>
+          <input type="date" name="birth_date" [(ngModel)]="form.birth_date" required [min]="minBirthDate"
+            [max]="maxBirthDate">
+        </label>
+        <label>
+          <span>Height (cm)</span>
+          <input type="number" name="height_cm" [(ngModel)]="form.height_cm" required
+            [min]="limits.height[0]" [max]="limits.height[1]" step="0.5" inputmode="decimal">
+        </label>
+        <label>
+          <span>Weight (kg)</span>
+          <input type="number" name="weight_kg" [(ngModel)]="form.weight_kg" required
+            [min]="limits.weight[0]" [max]="limits.weight[1]" step="0.1" inputmode="decimal">
+        </label>
+        <label class="wide">
+          <span>Activity</span>
+          <select name="activity_level" [(ngModel)]="form.activity_level" required>
+            <option *ngFor="let a of activities" [ngValue]="a.value">{{ a.label }}</option>
+          </select>
+        </label>
+        <label class="wide">
+          <span>Goal</span>
+          <select name="goal" [(ngModel)]="form.goal" required>
+            <option *ngFor="let g of goals" [ngValue]="g.value">{{ g.label }}</option>
+          </select>
+        </label>
+      </div>
+      <p class="muted">Height {{ limits.height[0] }}–{{ limits.height[1] }} cm, weight {{ limits.weight[0] }}–{{ limits.weight[1] }} kg,
+        adults ({{ limits.minAge }}+) only.</p>
+      <div class="actions">
+        <button class="btn-main" type="submit" [disabled]="f.invalid || saving">{{ saving ? 'Saving…' : 'Save' }}</button>
+        <span *ngIf="saved" class="saved">✓ Saved</span>
+      </div>
+      <p *ngIf="error" class="error-text">{{ error }}</p>
+    </form>
+
+    <section *ngIf="targets" class="card">
+      <h2>Your daily targets</h2>
+      <div class="stats">
+        <div class="stat">
+          <span class="value">{{ targets.bmi | number:'1.1-1' }}</span>
+          <span class="label">BMI · {{ bmiLabel(targets.bmi_category) }}</span>
+        </div>
+        <div class="stat main">
+          <span class="value">{{ targets.calories | number:'1.0-0' }}</span>
+          <span class="label">kcal a day</span>
+        </div>
+        <div class="stat">
+          <span class="value">{{ targets.protein_g | number:'1.0-0' }} g</span>
+          <span class="label">protein</span>
+        </div>
+        <div class="stat">
+          <span class="value">{{ targets.carbs_g | number:'1.0-0' }} g</span>
+          <span class="label">carbs</span>
+        </div>
+        <div class="stat">
+          <span class="value">{{ targets.fat_g | number:'1.0-0' }} g</span>
+          <span class="label">fat</span>
+        </div>
+      </div>
+      <p class="muted">Resting energy (BMR) {{ targets.bmr | number:'1.0-0' }} kcal · with activity (TDEE)
+        {{ targets.tdee | number:'1.0-0' }} kcal · age {{ targets.age }}</p>
+      <ul *ngIf="targets.notes.length" class="notes">
+        <li *ngFor="let n of targets.notes">{{ n }}</li>
+      </ul>
+      <p class="disclaimer">{{ targets.estimate_note }}</p>
+    </section>
+
+    <p *ngIf="!loading && !targets" class="muted">Fill in your profile to see your daily targets.</p>
+  </div>
+</div>

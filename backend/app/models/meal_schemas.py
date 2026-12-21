@@ -23,6 +23,15 @@ class MealLogIn(BaseModel):
     eaten_at: AwareDatetime | None = None  # default: now
 
 
+class MealDetectOut(BaseModel):
+    """The meal "log it" would pick now; the client pre-selects it and lets the user change it."""
+
+    meal: Meal
+    source: str  # user | keyword | parse | model | time_rule
+    confidence: float | None = None
+    needs_confirmation: bool = False
+
+
 class MealUpdate(BaseModel):
     meal: Meal | None = None  # a user correction (saved as a label)
     eaten_at: AwareDatetime | None = None

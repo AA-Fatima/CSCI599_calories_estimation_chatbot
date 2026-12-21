@@ -34,10 +34,11 @@
           <p>Loading countries...</p>
         </div>
 
-        <button class="btn btn-primary btn-large" (click)="startChat()" [disabled]="!selectedCountry || loading">
+        <button class="btn btn-primary btn-large" (click)="startChat()" [disabled]="!selectedCountry || loading || starting">
           Get Started
           <span class="arrow">→</span>
         </button>
+        <p *ngIf="startError" class="start-error">{{ startError }}</p>
       </div>
     </div>
   </div>

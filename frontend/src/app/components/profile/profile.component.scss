@@ -1,0 +1,110 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 10px;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.85rem;
+    color: var(--text-dark);
+  }
+
+  .wide {
+    grid-column: span 2;
+  }
+
+  input,
+  select {
+    padding: 9px 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background: white;
+    font-family: inherit;
+
+    &:focus {
+      outline: none;
+      border-color: var(--secondary-color);
+    }
+
+    &.ng-invalid.ng-touched {
+      border-color: var(--error-color);
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.saved {
+  color: var(--secondary-color);
+  font-size: 0.9rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #f1f7f4;
+  border-radius: 10px;
+  padding: 10px 6px;
+
+  .value {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--primary-color);
+  }
+
+  .label {
+    font-size: 0.75rem;
+    color: var(--text-light);
+    text-transform: capitalize;
+  }
+
+  &.main {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+
+    .value,
+    .label {
+      color: white;
+    }
+  }
+}
+
+.disclaimer {
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+
+    .wide {
+      grid-column: span 1;
+    }
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+
+    .main {
+      grid-column: span 2;
+      order: -1;
+    }
+  }
+}

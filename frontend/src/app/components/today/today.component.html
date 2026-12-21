@@ -1,0 +1,105 @@
+<div class="page">
+  <header class="page-header">
+    <h1>Today</h1>
+    <app-nav></app-nav>
+  </header>
+
+  <div class="page-body">
+    <div class="day-nav">
+      <button class="arrow-btn" (click)="go(-1)" [disabled]="loading" aria-label="Previous day">‹</button>
+      <span class="day-label">{{ isToday ? 'Today' : (day?.date | date:'EEE d MMM') }}</span>
+      <button class="arrow-btn" (click)="go(1)" [disabled]="loading || isToday" aria-label="Next day">›</button>
+    </div>
+
+    <p *ngIf="error" class="error-text">{{ error }}</p>
+    <p *ngIf="loading && !day" class="muted">Loading…</p>
+
+    <ng-container *ngIf="day">
+      <!-- Targets vs eaten -->
+      <section *ngIf="day.gap as gap; else noProfile" class="card">
+        <div class="card-head">
+          <h2>{{ dayStatus() }}</h2>
+          <span class="remaining" *ngIf="macro('calories') as k">
+            <ng-container *ngIf="k.remaining >= 0">{{ k.remaining | number:'1.0-0' }} kcal left</ng-container>
+            <ng-container *ngIf="k.remaining < 0">{{ -k.remaining | number:'1.0-0' }} kcal above</ng-container>
+          </span>
+        </div>
+        <div *ngFor="let r of macroRows" class="bar-row">
+          <ng-container *ngIf="macro(r.key) as g">
+            <div class="bar-label">
+              <span>{{ r.label }}</span>
+              <span class="muted">{{ g.eaten | number:'1.0-0' }} / {{ g.target | number:'1.0-0' }} {{ r.unit }}
+                · {{ g.remaining >= 0 ? (g.remaining | number:'1.0-0') + ' left' : (-g.remaining | number:'1.0-0') + ' above' }}</span>
+            </div>
+            <div class="bar" [class.main]="r.key === 'calories'">
+              <div class="fill" [class.over]="g.percent > 110" [style.width.%]="barWidth(g)"></div>
+            </div>
+          </ng-container>
+        </div>
+
+        <div *ngIf="gap.excess" class="excess">
+          <p>No food suggestions today. Tomorrow is a new day.</p>
+          <p *ngIf="gap.activity as a">
+            If you feel like it: a {{ a.minutes }}-minute {{ a.name }} uses about {{ a.kcal | number:'1.0-0' }} kcal.
+          </p>
+        </div>
+
+        <ul *ngIf="gap.notes.length || day.notes.length" class="notes">
+          <li *ngFor="let n of gap.notes">{{ n }}</li>
+          <li *ngFor="let n of day.notes">{{ n }}</li>
+        </ul>
+        <p *ngIf="day.targets" class="disclaimer">{{ day.targets.estimate_note }}</p>
+      </section>
+      <ng-template #noProfile>
+        <section class="card">
+          <p class="muted">Add your profile to see your targets and what's left today.
+            <a routerLink="/profile">Go to Profile</a></p>
+          <ul *ngIf="day.notes.length" class="notes">
+            <li *ngFor="let n of day.notes">{{ n }}</li>
+          </ul>
+        </section>
+      </ng-template>
+
+      <!-- The log, by meal -->
+      <section *ngFor="let m of meals" class="card meal">
+        <div class="card-head">
+          <h2 class="meal-name">{{ m }}</h2>
+          <span class="meal-status" *ngIf="mealStatus(m)" [ngClass]="'st-' + mealGap(m)!.status">{{ mealStatus(m) }}</span>
+          <span class="muted" *ngIf="mealGap(m) as g">
+            {{ g.eaten_kcal | number:'1.0-0' }}<ng-container *ngIf="g.expected_kcal"> / ~{{ g.expected_kcal | number:'1.0-0' }}</ng-container> kcal
+          </span>
+        </div>
+        <ng-container *ngTemplateOutlet="entryList; context: { $implicit: entriesOf(m) }"></ng-container>
+        <p *ngIf="!entriesOf(m).length" class="muted empty">Nothing logged.</p>
+      </section>
+
+      <section *ngIf="unassigned.length" class="card meal">
+        <div class="card-head"><h2>Not assigned</h2></div>
+        <ng-container *ngTemplateOutlet="entryList; context: { $implicit: unassigned }"></ng-container>
+      </section>
+
+      <p *ngIf="!day.log.entries.length" class="muted center">
+        Nothing logged {{ isToday ? 'yet today' : 'on this day' }}. Ask about a food in the chat, then tap “Log it”.
+      </p>
+    </ng-container>
+  </div>
+</div>
+
+<ng-template #entryList let-entries>
+  <div *ngFor="let e of entries" class="entry" [class.busy]="busy.has(e.id)">
+    <div class="entry-main">
+      <span class="entry-time">{{ e.eaten_at | date:'HH:mm' }}</span>
+      <span class="entry-items">{{ itemNames(e) }}</span>
+      <span class="entry-kcal">{{ e.totals.calories | number:'1.0-0' }} kcal</span>
+    </div>
+    <div class="entry-actions">
+      <select [ngModel]="e.meal" (ngModelChange)="changeMeal(e, $event)" [disabled]="busy.has(e.id)"
+        aria-label="Meal">
+        <option *ngIf="!e.meal" [ngValue]="null" disabled>meal…</option>
+        <option *ngFor="let m of meals" [ngValue]="m">{{ m }}</option>
+      </select>
+      <span *ngIf="e.meal_needs_confirmation" class="muted">is this right?</span>
+      <button class="delete-btn" (click)="remove(e)" [disabled]="busy.has(e.id)" aria-label="Delete">🗑</button>
+    </div>
+  </div>
+</ng-template>

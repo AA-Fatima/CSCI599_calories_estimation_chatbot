@@ -118,11 +118,18 @@ async def save_label(db: AsyncSession, user: User, e: MealEntry) -> None:
     await db.flush()
 
 
-async def create_entry(db: AsyncSession, user: User, body: MealLogIn) -> MealEntry:
-    entry = build_entry(user, body)
+async def detect_meal(db: AsyncSession, user: User, entry: MealEntry, body: MealLogIn):
+    """The meal decision for an (unsaved) entry: the same code for "log it" and its preview."""
     model = load_model(settings.meal_model_path)
     habits = await user_habits(db, user, entry.eaten_at) if model is not None else None
-    d = decide(example_for(user, entry), body.message, body.meal, body.parsed_meal, model, habits)
+    return decide(
+        example_for(user, entry), body.message, body.meal, body.parsed_meal, model, habits
+    )
+
+
+async def create_entry(db: AsyncSession, user: User, body: MealLogIn) -> MealEntry:
+    entry = build_entry(user, body)
+    d = await detect_meal(db, user, entry, body)
     entry.meal, entry.meal_source, entry.meal_confidence = d.meal, d.source, d.confidence
     entry = await MealsRepository(db).add(entry)
     if d.source == "user":

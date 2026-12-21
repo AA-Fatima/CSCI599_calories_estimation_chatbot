@@ -5,6 +5,7 @@
       <h1>
         <img alt="logo" width="20px" src="../../../assets/mini-logo.svg"> Calorie Calculator
       </h1>
+      <app-nav></app-nav>
 
     </div>
     <div class="country-badge" *ngIf="country">
@@ -97,6 +98,33 @@
           <ul *ngIf="message.response!.assumptions?.length" class="assumptions">
             <li *ngFor="let a of message.response!.assumptions">{{ a }}</li>
           </ul>
+
+          <!-- "Log it": explicit, with the detected meal pre-selected and changeable -->
+          <div *ngIf="canLog(message)" class="log-box">
+            <button *ngIf="!message.log" class="log-btn" (click)="startLog(message)">＋ Log it</button>
+            <span *ngIf="message.log?.phase === 'detecting'" class="log-note">…</span>
+            <ng-container *ngIf="message.log?.phase === 'choosing' || message.log?.phase === 'saving'">
+              <div class="log-meals">
+                <span class="log-label">Meal:</span>
+                <button *ngFor="let m of meals" class="meal-chip" [class.selected]="message.log!.meal === m"
+                  [disabled]="message.log!.phase === 'saving'" (click)="message.log!.meal = m">{{ m }}</button>
+              </div>
+              <div class="log-actions">
+                <span class="log-note">{{ detectedText(message) }}</span>
+                <button class="link-btn" (click)="cancelLog(message)" [disabled]="message.log!.phase === 'saving'">Cancel</button>
+                <button class="log-btn" (click)="confirmLog(message)"
+                  [disabled]="!message.log!.meal || message.log!.phase === 'saving'">Log</button>
+              </div>
+            </ng-container>
+            <div *ngIf="message.log?.phase === 'logged'" class="log-done">
+              ✓ Logged as {{ message.log!.meal }} · {{ message.log!.loggedKcal | number:'1.0-0' }} kcal ·
+              <a routerLink="/today">See today</a>
+            </div>
+            <div *ngIf="message.log?.phase === 'error'" class="log-error">
+              {{ message.log!.error }}
+              <button class="link-btn" (click)="confirmLog(message)">Retry</button>
+            </div>
+          </div>
         </div>
 
         <!-- old pipeline (v1) answer -->

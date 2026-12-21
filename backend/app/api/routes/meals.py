@@ -10,13 +10,22 @@ from fastapi import APIRouter, Depends, HTTPException, Response, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.deps import get_current_user, get_database
+from app.meals.detect import needs_confirmation
 from app.models.database import User
-from app.models.meal_schemas import DayLogOut, MealEntryOut, MealLogIn, MealUpdate
+from app.models.meal_schemas import (
+    DayLogOut,
+    MealDetectOut,
+    MealEntryOut,
+    MealLogIn,
+    MealUpdate,
+)
 from app.repositories.meals import MealsRepository
 from app.services.meal_log import (
     MAX_FUTURE,
+    build_entry,
     create_entry,
     day_out,
+    detect_meal,
     entry_out,
     save_label,
     user_zone,
@@ -33,6 +42,18 @@ async def log_meal(
 ) -> MealEntryOut:
     entry = await create_entry(db, user, body)
     return entry_out(await MealsRepository(db).get(user.id, entry.id))
+
+
+@router.post("/detect", response_model=MealDetectOut)
+async def detect(
+    body: MealLogIn,
+    user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_database),
+) -> MealDetectOut:
+    """Preview of the meal "log it" would choose (nothing is saved)."""
+    d = await detect_meal(db, user, build_entry(user, body), body)
+    return MealDetectOut(meal=d.meal, source=d.source, confidence=d.confidence,
+                         needs_confirmation=needs_confirmation(d.source, d.confidence))  # fmt: skip
 
 
 @router.get("", response_model=DayLogOut)

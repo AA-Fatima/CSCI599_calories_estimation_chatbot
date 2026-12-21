@@ -764,3 +764,93 @@
   font-size: 0.78rem;
   color: var(--text-light);
 }
+
+// "Log it"
+.log-box {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.log-btn {
+  align-self: flex-start;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border: none;
+  border-radius: 16px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 0.85rem;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+}
+
+.log-meals {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.log-label {
+  color: var(--text-light);
+}
+
+.meal-chip {
+  border: 1px solid #cbd5e0;
+  background: white;
+  border-radius: 14px;
+  padding: 4px 10px;
+  cursor: pointer;
+  text-transform: capitalize;
+  font-size: 0.8rem;
+
+  &.selected {
+    border-color: var(--secondary-color);
+    background: #e6f2ec;
+    color: var(--primary-color);
+    font-weight: 600;
+  }
+}
+
+.log-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  .log-note {
+    flex: 1;
+  }
+}
+
+.log-note {
+  color: var(--text-light);
+  font-size: 0.8rem;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--secondary-color);
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 0.85rem;
+}
+
+.log-done {
+  color: var(--secondary-color);
+  font-weight: 500;
+
+  a {
+    color: var(--secondary-color);
+  }
+}
+
+.log-error {
+  color: var(--error-color);
+}
