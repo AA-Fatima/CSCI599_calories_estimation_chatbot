@@ -53,7 +53,7 @@ def test_embedding_service_normalizes():
             out = np.zeros((n, 3))
             return out[0] if isinstance(texts, str) else out
 
-    svc = object.__new__(EmbeddingService)
+    svc = EmbeddingService()
     svc._model = FakeModel()
     svc.encode("Chicken SHAWARMA")
     svc.encode_batch(["Ma'amoul", "كِبَّة"])

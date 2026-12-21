@@ -1,31 +1,43 @@
-"""Embedding service - singleton for sentence-transformers model."""
+"""Embedding service for the sentence-transformers model.
+
+The model is loaded lazily, on the first ``encode`` / ``encode_batch`` call, never at
+import: importing the app (tests, CI, alembic, scripts) must not load or download it,
+and ``sentence_transformers`` (which imports torch) is imported only then too.
+"""
+
+import threading
 
 import numpy as np
 from loguru import logger
-from sentence_transformers import SentenceTransformer
 
 from app.config import settings
 from app.matching.normalize import normalize
 
 
 class EmbeddingService:
-    """Singleton service for generating embeddings."""
+    """Generates embeddings; the model is loaded on first use (thread-safe, once)."""
 
-    _instance = None
-    _model = None
+    def __init__(self, model_name: str | None = None):
+        self.model_name = model_name or settings.embedding_model
+        self._model = None
+        self._lock = threading.Lock()
 
-    def __new__(cls):
-        """Ensure singleton pattern."""
-        if cls._instance is None:
-            cls._instance = super().__new__(cls)
-        return cls._instance
+    @property
+    def loaded(self) -> bool:
+        return self._model is not None
 
-    def __init__(self):
-        """Initialize embedding service."""
+    @property
+    def model(self):
+        # encode() runs in worker threads (asyncio.to_thread), so guard the first load.
         if self._model is None:
-            logger.info(f"Loading embedding model: {settings.embedding_model}")
-            self._model = SentenceTransformer(settings.embedding_model)
-            logger.info("Embedding model loaded successfully")
+            with self._lock:
+                if self._model is None:
+                    from sentence_transformers import SentenceTransformer
+
+                    logger.info(f"Loading embedding model: {self.model_name}")
+                    self._model = SentenceTransformer(self.model_name)
+                    logger.info("Embedding model loaded successfully")
+        return self._model
 
     # Every text is normalized here (app/matching/normalize.py), so the seed, the chat
     # pipeline and the admin routes always embed the same form of a name.
@@ -40,7 +52,7 @@ class EmbeddingService:
         Returns:
             Embedding vector as list of floats
         """
-        embedding = self._model.encode(
+        embedding = self.model.encode(
             normalize(text), convert_to_numpy=True, show_progress_bar=False
         )
         return embedding.tolist()
@@ -59,7 +71,7 @@ class EmbeddingService:
         if not texts:
             return []
 
-        embeddings = self._model.encode(
+        embeddings = self.model.encode(
             [normalize(t) for t in texts],
             convert_to_numpy=True,
             batch_size=batch_size,
@@ -91,9 +103,5 @@ class EmbeddingService:
         return float(dot_product / (norm1 * norm2))
 
 
-def __getattr__(name: str):
-    """``embedding_service`` is created on first use, not at import (the model is large:
-    importing this module, e.g. in tests, must not load or download it)."""
-    if name == "embedding_service":
-        return EmbeddingService()  # singleton: same instance every time
-    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+# One shared instance; creating it is cheap (no model until the first encode).
+embedding_service = EmbeddingService()

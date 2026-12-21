@@ -204,7 +204,7 @@ Status (20 Dec 2026): 1 and 2 fixed. Extraction by nutrient id lives in `backend
 13. `_process_single_ingredient` and `_fallback_search` don't update session context / history consistently with `_process_dish`.
 
 ### Infrastructure
-14. The embedding model is loaded at import time and `encode()` is synchronous CPU work inside async handlers (blocks the event loop). Load it in the app lifespan and run encode in a thread pool (`asyncio.to_thread`) or batch.
+14. ✅ (fixed 21 Dec 2026: model loads on first encode, `tests/test_lazy_embedding.py`) The embedding model is loaded at import time and `encode()` is synchronous CPU work inside async handlers (blocks the event loop). Load it in the app lifespan and run encode in a thread pool (`asyncio.to_thread`) or batch.
 15. Rate limiting is not active: `main.py` creates a slowapi `Limiter` but never adds `SlowAPIMiddleware` or decorators.
 16. Admin auth is one shared password sent in a header and kept in the browser's sessionStorage. Replace with real users + JWT when auth is added.
 17. `debug=True` by default turns on SQL echo (prints full vectors). `secret_key` has a default value.
