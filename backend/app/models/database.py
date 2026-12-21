@@ -10,7 +10,9 @@ from pgvector.sqlalchemy import Vector
 from sqlalchemy import (
     JSON,
     Boolean,
+    CheckConstraint,
     Column,
+    Date,
     DateTime,
     Float,
     ForeignKey,
@@ -22,6 +24,7 @@ from sqlalchemy import (
     UniqueConstraint,
     event,
 )
+from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import relationship
 
 from app.config import settings
@@ -136,6 +139,65 @@ class ChatSession(Base):
 
     conversation_history = relationship(
         "ConversationHistory", back_populates="session", cascade="all, delete-orphan"
+    )
+
+
+# ---- Users (Stage 2) ---------------------------------------------------------------------
+#
+# Designed so auth can be added without moving data: users.id is a server-made UUID that
+# never changes and everything references it. Credentials will live in their own table
+# (user_credentials: user_id, email, argon2 hash). Until then the client keeps the id and
+# sends it as X-User-Id: development only, real auth is required before any deployment.
+
+SEXES = ("female", "male")  # what the Mifflin-St Jeor equation distinguishes
+ACTIVITY_LEVELS = ("sedentary", "light", "moderate", "active", "very_active")
+GOALS = ("lose", "maintain", "gain")
+
+
+def _one_of(table: str, column: str, values: tuple[str, ...]) -> CheckConstraint:
+    return CheckConstraint(
+        f"{column} IN ({', '.join(repr(v) for v in values)})", name=f"ck_{table}_{column}"
+    )
+
+
+class User(Base):
+    """A person using the app; no credentials yet (see the note above)."""
+
+    __tablename__ = "users"
+
+    id = Column(UUID(as_uuid=True), primary_key=True)  # uuid4, made by the server
+    country = Column(String(100), nullable=True)  # the user's choice; never a default
+    timezone = Column(String(64), nullable=True)  # IANA name from the device
+    created_at = Column(DateTime(timezone=True), default=utcnow, nullable=False)
+    last_seen_at = Column(DateTime(timezone=True), default=utcnow, nullable=False)
+
+    profile = relationship(
+        "UserProfile", back_populates="user", uselist=False, cascade="all, delete-orphan"
+    )
+
+
+class UserProfile(Base):
+    """Body data for the targets. Birth date, not age, so the age stays right over time.
+    Targets are computed when read (app/services/targets.py), never stored."""
+
+    __tablename__ = "user_profiles"
+
+    user_id = Column(UUID(as_uuid=True), ForeignKey("users.id", ondelete="CASCADE"),
+                     primary_key=True)  # fmt: skip
+    sex = Column(String(10), nullable=False)
+    birth_date = Column(Date, nullable=False)
+    height_cm = Column(Float, nullable=False)
+    weight_kg = Column(Float, nullable=False)
+    activity_level = Column(String(20), nullable=False)
+    goal = Column(String(10), nullable=False, default="maintain")
+    updated_at = Column(DateTime(timezone=True), default=utcnow, onupdate=utcnow, nullable=False)
+
+    user = relationship("User", back_populates="profile")
+
+    __table_args__ = (
+        _one_of("user_profiles", "sex", SEXES),
+        _one_of("user_profiles", "activity_level", ACTIVITY_LEVELS),
+        _one_of("user_profiles", "goal", GOALS),
     )
 
 

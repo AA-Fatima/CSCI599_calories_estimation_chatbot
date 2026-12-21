@@ -9,7 +9,7 @@ from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
 
-from app.api.routes import admin, chat, countries
+from app.api.routes import admin, chat, countries, users
 from app.config import settings
 from app.database import close_db
 
@@ -63,6 +63,7 @@ app.add_middleware(
 app.include_router(chat.router, prefix="/api")
 app.include_router(admin.router, prefix="/api")
 app.include_router(countries.router, prefix="/api")
+app.include_router(users.router, prefix="/api")
 
 
 @app.get("/")
