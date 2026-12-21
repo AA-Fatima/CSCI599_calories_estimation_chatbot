@@ -25,6 +25,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.ai.llm import LLMProvider
 from app.matching.compute import scale_dish, totals, usda_ingredient
 from app.matching.family import detect_family, family_options, load_families, resolve_family
+from app.matching.intent import looks_like_food
 from app.matching.normalize import normalize
 from app.matching.parse import parse_message
 from app.matching.portion import dish_portion, usda_portion
@@ -118,10 +119,16 @@ class Pipeline:
     ) -> Analysis:
         parsed = await parse_message(self.provider, message, country)
         parse_failed = parsed is None
+        not_food_override = False
         if parsed is None:  # LLM unavailable: database only, the whole message as one item
             parsed = ParsedMessage(items=[ParsedItem(text=message, name=message)])
         elif not parsed.is_food or not parsed.items:
-            return Analysis("not_food", meal=parsed.meal, trace={"parse": parsed.model_dump()})
+            if not looks_like_food(message):
+                return Analysis("not_food", meal=parsed.meal, trace={"parse": parsed.model_dump()})
+            # The LLM rejected a short, food-like message ("akhtabout"): one item, continue.
+            logger.info(f"parse said not food, kept as one item: {message!r}")
+            parsed = ParsedMessage(items=[ParsedItem(text=message, name=message)], meal=parsed.meal)
+            not_food_override = True
 
         families = await load_families(db)
         links: dict[int, _Link] = {}
@@ -174,6 +181,7 @@ class Pipeline:
             candidates=[c.key for c in first],
             trace={
                 "parse": None if parse_failed else parsed.model_dump(),
+                "not_food_override": not_food_override,
                 "links": {
                     n: vars(lk) | {"options": [o.id for o in lk.options]} for n, lk in links.items()
                 },  # fmt: skip

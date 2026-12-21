@@ -243,3 +243,32 @@ def test_chat_route_v2_never_500(monkeypatch):
     assert body["status"] == "ok" and body["items"][0]["matched_name"] == "chicken shawarma wrap"
     assert body["totals"]["calories"] > 0 and body["dish_name"]
     assert bad.status_code == 200
+
+
+# ---- "not food" override --------------------------------------------------------
+
+
+@pytest.mark.parametrize("msg", ["akhtabout", "amhiye", "kebbe nayye", "أخطبوط"])
+def test_short_food_like_messages(msg):
+    from app.matching.intent import looks_like_food
+
+    assert looks_like_food(msg)
+
+
+@pytest.mark.parametrize(
+    "msg",
+    ["hello", "kifak", "shukran", "مرحبا", "how many calories?", "what can you do", "42", ""],
+)
+def test_small_talk_is_not_food(msg):
+    from app.matching.intent import looks_like_food
+
+    assert not looks_like_food(msg)
+
+
+def test_parse_not_food_but_short_message_continues_to_recipe():
+    p = FakeProvider({"is_food": False, "items": [], "meal": None})
+    a = _run(p, "akhtabout")
+    assert a.status == "ok" and a.trace["not_food_override"]
+    (item,) = a.items
+    assert item.text == "akhtabout" and item.status == "estimated"
+    assert RECIPE_SYSTEM in p.calls
