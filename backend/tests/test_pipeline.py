@@ -208,8 +208,30 @@ def test_llm_down_falls_back_to_database_only():
 # ---- /api/chat --------------------------------------------------------------------
 
 
+def _db_available() -> bool:
+    from sqlalchemy import text
+
+    from app.database import AsyncSessionLocal, engine
+
+    async def go():
+        try:
+            async with AsyncSessionLocal() as db:
+                await db.execute(text("SELECT 1"))
+        finally:
+            await engine.dispose()
+
+    try:
+        asyncio.run(go())
+        return True
+    except OSError:
+        return False
+
+
 def test_chat_route_v2_never_500(monkeypatch):
     import httpx
+
+    if not _db_available():
+        pytest.skip("database not available")
 
     from app.api.deps import get_database
     from app.config import settings

@@ -91,5 +91,9 @@ class EmbeddingService:
         return float(dot_product / (norm1 * norm2))
 
 
-# Global singleton instance
-embedding_service = EmbeddingService()
+def __getattr__(name: str):
+    """``embedding_service`` is created on first use, not at import (the model is large:
+    importing this module, e.g. in tests, must not load or download it)."""
+    if name == "embedding_service":
+        return EmbeddingService()  # singleton: same instance every time
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

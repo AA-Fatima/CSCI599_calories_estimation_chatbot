@@ -1,0 +1,44 @@
+# Lint + tests on every push and pull request.
+# No LLM calls (no API keys here; the pipeline tests use a fake provider) and no database:
+# the seed needs the USDA SR Legacy JSON (~210 MB, not in git), so tests that need the
+# real data skip themselves. Run the full suite locally: docker compose exec backend pytest
+name: CI
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      DB_HOST: localhost
+      DB_PORT: "1" # nothing listens: database tests skip
+      OPENAI_API_KEY: ""
+      DEEPSEEK_API_KEY: ""
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Install dependencies (locked, CPU-only torch)
+        run: uv sync --frozen
+
+      - name: Ruff lint
+        run: uv run ruff check app tests scripts
+
+      - name: Ruff format check
+        run: uv run ruff format --check app tests scripts
+
+      - name: Tests
+        run: uv run pytest -q
