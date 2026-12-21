@@ -1,0 +1,26 @@
+dish_name,country,unit,grams,source,status,notes
+*,,cup,240,"FDA nutrition labeling: 1 cup = 240 mL (21 CFR 101.9(b)(5)(viii)); density taken as 1 g/mL",draft,"kese; for dishes only (USDA foods use their own USDA portions)"
+*,,tablespoon,15,"FDA nutrition labeling: 1 tbsp = 15 mL (21 CFR 101.9(b)(5)(viii)); density taken as 1 g/mL",draft,ml3a
+*,,teaspoon,5,"FDA nutrition labeling: 1 tsp = 5 mL (21 CFR 101.9(b)(5)(viii)); density taken as 1 g/mL",draft,
+*,,ladle,150,"estimate (Claude): serving ladles hold about 120-180 mL; midpoint, density 1 g/mL",draft,"kafkir; please check with a real kafkir"
+*,,bowl,250,"estimate (Claude): a small soup/stew bowl, about 1 cup",draft,"zabdiyye / jat"
+pita bread,Lebanon,loaf,60,"USDA SR Legacy 174915 (Bread, pita, white, enriched), portion 'pita, large (6-1/2"" dia)' = 60 g",draft,"rghif; Lebanese khebez may be larger"
+pita bread,Lebanon,piece,60,"USDA SR Legacy 174915, portion 'pita, large (6-1/2"" dia)' = 60 g",draft,"so '2 khebez' = 2 loaves"
+saj bread,Lebanon,loaf,80,"dishes.xlsx: one serving of saj bread = 80 g",draft,rghif
+fried kibbeh,Lebanon,piece,50,"estimate (Claude): one fried kibbeh about 40-60 g",draft,"1 kebbe; dish serving is 380 g (about 7-8 pieces)"
+sambousek bi lahmeh,Lebanon,piece,35,"estimate (Claude): one small fried sambousek about 30-40 g",draft,
+fried meat sambousek,Lebanon,piece,35,"estimate (Claude): one small fried sambousek about 30-40 g",draft,
+fried cheese sambousek,Lebanon,piece,35,"estimate (Claude): one small fried sambousek about 30-40 g",draft,
+sambousek bi jibneh,Lebanon,piece,35,"estimate (Claude): one small fried sambousek about 30-40 g",draft,
+fatayer bi sabanekh,Lebanon,piece,60,"estimate (Claude): one triangle fatayer about 50-70 g",draft,
+fatayer bi lahmeh,Lebanon,piece,50,"estimate (Claude): one fatayer about 40-60 g",draft,
+sfiha,Lebanon,piece,45,"estimate (Claude): one open sfiha about 40-50 g",draft,lahm bi ajin
+kafta mishwiye,Lebanon,skewer,70,"dishes.xlsx serving 210 g, taken as 3 skewers (estimate)",draft,sikh
+shish tawook,Lebanon,skewer,62,"dishes.xlsx serving 187 g, taken as 3 skewers (estimate)",draft,sikh
+kousa mahshi,Lebanon,piece,100,"estimate (Claude): one stuffed zucchini about 80-120 g with filling",draft,"dish serving is 509 g"
+warak enab,Lebanon,piece,20,"estimate (Claude): one rolled grape leaf about 15-25 g",draft,"habbe; dish serving is 440 g"
+vegetarian stuffed grape leaves,Lebanon,piece,20,"estimate (Claude): one rolled grape leaf about 15-25 g",draft,
+maamoul with dates,Lebanon,piece,40,"estimate (Claude): one maamoul about 35-45 g",draft,
+maamoul with walnuts,Lebanon,piece,40,"estimate (Claude): one maamoul about 35-45 g",draft,
+maamoul with pistachios,Lebanon,piece,40,"estimate (Claude): one maamoul about 35-45 g",draft,
+maamoul with almonds,Lebanon,piece,40,"estimate (Claude): one maamoul about 35-45 g",draft,

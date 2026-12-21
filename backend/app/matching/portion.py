@@ -1,11 +1,17 @@
-"""Portion step (minimal version): turn the user's quantity + unit into servings / grams.
+"""Portion step: turn the user's quantity + unit into servings / grams.
 
-- Dish: no unit or a serving-like unit -> quantity servings; grams -> grams / dish weight;
-  a unit in ``dish_portions`` -> its grams; any other unit counts as one serving per unit
-  and the answer says it was assumed.
-- USDA food: grams / kg / oz / lb directly, ml as grams (assumed); otherwise a matching
-  ``usda_portions`` row (cup, tablespoon, large...); no unit -> the food's first USDA
-  portion, or 100 g, both stated as assumptions.
+Dish (data/dish_portions.csv, loaded into dish_portions and unit_portions):
+- no unit -> if the dish has a "piece" row, the number counts pieces ("2 fried kibbeh");
+  otherwise it counts servings;
+- a serving-like unit (plate, sandwich, serving...) -> servings;
+- grams / kg -> grams / dish weight;
+- the dish's own row for the unit (1 skewer of kafta), else a generic unit row (1 ladle,
+  1 cup) -> grams / dish weight, and the answer states the size used;
+- any other unit counts as one serving and the answer says it was assumed.
+
+USDA food: grams / kg / oz / lb directly, ml as grams (assumed); otherwise a matching
+``usda_portions`` row (cup, tablespoon, large...); no unit -> a whole-item USDA portion,
+or 100 g, stated as assumptions.
 """
 
 from __future__ import annotations
@@ -37,10 +43,17 @@ _UNIT_WORDS = {
 }
 
 
-_UNIT_SYNONYMS = {"tbsp": "tablespoon", "tbs": "tablespoon", "tsp": "teaspoon", "pc": "piece",
-                  "pcs": "piece", "pieces": "piece"}  # fmt: skip
+# English abbreviations and Arabizi unit words (language, not country) -> one unit name
+_UNIT_SYNONYMS = {
+    "tbsp": "tablespoon", "tbs": "tablespoon", "tsp": "teaspoon", "pc": "piece",
+    "pcs": "piece", "pieces": "piece", "skewers": "skewer", "loaves": "loaf",
+    "kese": "cup", "kasse": "cup", "kafkir": "ladle", "ml3a": "tablespoon",
+    "mal3a": "tablespoon", "rghif": "loaf", "sahen": "plate", "sa7en": "plate",
+    "sikh": "skewer", "habbe": "piece", "7abbe": "piece", "2ot3a": "piece", "ot3a": "piece",
+    "zabdiyye": "bowl",
+}  # fmt: skip
 # USDA labels that mean "one whole item", preferred when the user gives a count only
-_WHOLE = ("medium", "whole", "fruit", "item", "piece", "large", "egg")
+_WHOLE = ("medium", "whole", "fruit", "item", "piece", "large", "egg", "patty")
 
 
 def _unit(unit: str | None) -> str | None:
@@ -58,25 +71,45 @@ class Portion:
     assumptions: list[str] = field(default_factory=list)
 
 
+_OWN = "SELECT grams, source FROM dish_portions WHERE dish_id = :d AND unit_norm = :u"
+_GENERIC = "SELECT grams, source FROM unit_portions WHERE unit_norm = :u"
+
+
+async def _dish_unit_grams(
+    db: AsyncSession, dish_id: int, u: str, own_only: bool = False
+) -> tuple[float, str] | None:
+    """Grams of one ``u`` for this dish: its own row first, then the generic unit."""
+    sql = _OWN if own_only else f"({_OWN}) UNION ALL ({_GENERIC})"
+    row = (await db.execute(text(sql + " LIMIT 1"), {"d": dish_id, "u": u})).first()
+    return (row[0], row[1]) if row else None
+
+
+def _size_note(n_unit: str, grams: float, source: str) -> str:
+    est = " (estimated)" if source.lower().startswith("estimate") else ""
+    return f"1 {n_unit} = {grams:g} g{est}"
+
+
 async def dish_portion(
     db: AsyncSession, dish_id: int, dish_weight: float, quantity: float | None, unit: str | None
 ) -> Portion:
     q = quantity if quantity and quantity > 0 else 1.0
     u = _unit(unit)
-    if u is None or u in _SERVING:
+    if u is None:
+        # a bare number counts pieces only for dishes that have their own "piece" size
+        piece = await _dish_unit_grams(db, dish_id, "piece", own_only=True) if quantity else None
+        if piece and dish_weight:
+            grams = q * piece[0]
+            return Portion(grams / dish_weight, grams, [_size_note("piece", *piece)])
+        return Portion(servings=q, grams=q * dish_weight if dish_weight else None)
+    if u in _SERVING:
         return Portion(servings=q, grams=q * dish_weight if dish_weight else None)
     if u in _MASS and dish_weight:
         grams = q * _MASS[u]
         return Portion(servings=grams / dish_weight, grams=grams)
-    row = (
-        await db.execute(
-            text("SELECT grams FROM dish_portions WHERE dish_id = :d AND unit_norm = :u"),
-            {"d": dish_id, "u": u},
-        )
-    ).first()
-    if row and dish_weight:
-        grams = q * row[0]
-        return Portion(servings=grams / dish_weight, grams=grams)
+    size = await _dish_unit_grams(db, dish_id, u)
+    if size and dish_weight:
+        grams = q * size[0]
+        return Portion(grams / dish_weight, grams, [_size_note(u, *size)])
     return Portion(
         servings=q,
         grams=q * dish_weight if dish_weight else None,

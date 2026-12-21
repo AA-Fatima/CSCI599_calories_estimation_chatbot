@@ -58,7 +58,19 @@ spellings only match a family through this file.
 Known limitation: "feta" has the same skeleton as "fatteh" (f-t), so a message that is only
 "feta" is treated as the fatteh family. Rare; tell me if you want a "never a family" list.
 
-## 4. Still open from before
+## 4. Portions draft: `data/dish_portions.csv` (21 Dec 2026)
+
+25 rows, all `status = draft`, already used by the pipeline (the answer says "1 piece = 50 g
+(estimated)" so users see it). 5 generic units (`dish_name = *`: cup, tablespoon,
+teaspoon from the FDA labeling rule; ladle (kafkir) 150 g and bowl 250 g are my estimates)
+and 20 dish rows (pita 60 g from USDA; the rest are estimates: 1 fried kibbeh 50 g,
+sambousek 35 g, fatayer 50-60 g, sfiha 45 g, kafta / tawook skewer = serving / 3, kousa
+mahshi 100 g, warak enab 20 g, maamoul 40 g). Rule: a dish with its own `piece` row
+treats a bare number as pieces ("2 fried kibbeh" = 2 x 50 g); others count servings.
+Please check the estimates (weighing one at home is the best source), change `grams` /
+`source`, set `status` to `reviewed`, and run `python -m app.seed`.
+
+## 5. Still open from before
 
 - `dish_families.csv`: defaults for the other 18 families (only warak enab and bamieh have
   one). Without a default the bot asks.

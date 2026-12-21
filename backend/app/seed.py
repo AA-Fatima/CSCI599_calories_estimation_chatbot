@@ -616,10 +616,12 @@ async def seed_aliases(db: AsyncSession, reembed: bool) -> dict:
 
 
 async def seed_dish_portions(db: AsyncSession) -> dict:
-    """Sync dish_portions with data/dish_portions.csv (dish_name, country, unit, grams, source)."""
+    """Sync dish_portions and unit_portions with data/dish_portions.csv
+    (dish_name, country, unit, grams, source, status, notes). Rows with dish_name "*" are
+    generic units for any dish (unit_portions); the others belong to one dish."""
     from sqlalchemy import delete
 
-    from app.models.database import DishPortion
+    from app.models.database import DishPortion, UnitPortion
 
     if not DISH_PORTIONS_PATH.exists():
         logger.info(f"Dish portions: {DISH_PORTIONS_PATH.name} not found, skipping")
@@ -627,28 +629,34 @@ async def seed_dish_portions(db: AsyncSession) -> dict:
     rows = await asyncio.to_thread(_read_csv, DISH_PORTIONS_PATH)
     dishes = await _dishes_by_key(db)
     await db.execute(delete(DishPortion))
-    n, bad = 0, []
+    await db.execute(delete(UnitPortion))
+    n, generic, bad = 0, 0, []
     for row in rows:
-        d = dishes.get(_dish_key(row["dish_name"], row["country"]))
-        if d is None or not row.get("grams") or not row.get("source"):
+        if not row.get("grams") or not row.get("source"):
             bad.append(row.get("dish_name"))
             continue
-        db.add(
-            DishPortion(
-                dish_id=d.id,
-                unit=row["unit"],
-                grams=float(row["grams"]),
-                source=row["source"],
-                notes=row.get("notes") or None,
-            )
-        )
+        fields = {
+            "unit": row["unit"],
+            "grams": float(row["grams"]),
+            "source": row["source"],
+            "notes": row.get("notes") or None,
+        }
+        if row["dish_name"].strip() == "*":
+            db.add(UnitPortion(**fields))
+            generic += 1
+            continue
+        d = dishes.get(_dish_key(row["dish_name"], row["country"]))
+        if d is None:
+            bad.append(row.get("dish_name"))
+            continue
+        db.add(DishPortion(dish_id=d.id, **fields))
         n += 1
     await db.commit()
     if bad:
         logger.warning(
-            f"Dish portions: {len(bad)} rows skipped (unknown dish, no grams or no source)"
+            f"Dish portions: {len(bad)} rows skipped (unknown dish, no grams or no source): {bad}"
         )
-    return {"portions": n}
+    return {"portions": n, "generic_units": generic}
 
 
 # --------------------------------------------------------------------------- main

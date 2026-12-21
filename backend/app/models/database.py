@@ -297,6 +297,20 @@ class DishPortion(Base):
     __table_args__ = (UniqueConstraint("dish_id", "unit_norm", name="uq_dish_portion"),)
 
 
+class UnitPortion(Base):
+    """A generic unit for any dish (1 cup = 240 g, 1 ladle), used when the dish has no row of
+    its own in dish_portions. Loaded from the rows of data/dish_portions.csv with dish = *."""
+
+    __tablename__ = "unit_portions"
+
+    id = Column(Integer, primary_key=True)
+    unit = Column(String(100), nullable=False)
+    unit_norm = Column(String(100), nullable=False, unique=True)
+    grams = Column(Float, nullable=False)
+    source = Column(Text, nullable=False)
+    notes = Column(Text, nullable=True)
+
+
 class FamilyAlias(Base):
     """Another name for a family's generic dish ("kebbe", "كبة" for kibbeh), from the
     reviewed data/family_aliases.csv. Used to spot a generic name in the user's words."""
@@ -348,6 +362,7 @@ _NORM_COLUMNS = {
     DishAlias: ("alias", "alias_norm"),
     USDAAlias: ("alias", "alias_norm"),
     DishPortion: ("unit", "unit_norm"),
+    UnitPortion: ("unit", "unit_norm"),
     FamilyAlias: ("alias", "alias_norm"),
 }
 

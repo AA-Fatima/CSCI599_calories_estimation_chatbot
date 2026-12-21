@@ -142,6 +142,12 @@ async def run(args: argparse.Namespace) -> dict:
     uses_llm = args.system in LLM_SYSTEMS
     system = system_cls(args.provider) if uses_llm else system_cls()
     info = system.describe()
+    if uses_llm:  # one tiny call first: don't start a run with no credits or no network
+        from app.ai.llm import get_llm_client
+
+        provider = get_llm_client(args.provider).provider
+        if await provider.complete_json("Return JSON.", 'Return {"ok": true}.', 10) is None:
+            sys.exit(f"Provider '{provider.name}' does not answer (see the log above).")
 
     scores = []
     t0 = time.monotonic()
@@ -161,17 +167,22 @@ async def run(args: argparse.Namespace) -> dict:
     now = datetime.now(UTC)
     run_id = f"{now:%Y-%m-%d_%H%M%S}_{args.system}_{info['provider']}_{args.split}"
     partial = bool(args.ids or args.limit)
+    summary = summarize(scores)
+    # LLM failures (quota, outage) make "error" items: such a run measures the provider,
+    # not the system, so it is saved but kept out of summary.csv.
+    invalid = summary["errors"] > 0
+    suffix = "-partial" if partial else "-invalid" if invalid else ""
     result = {
         "run": run_id,
         "date": now.isoformat(timespec="seconds"),
         "git_commit": _git_commit(),
         "system": args.system,
         **info,
-        "split": args.split + ("-partial" if partial else ""),
+        "split": args.split + suffix,
         "note": args.note,
         "seconds": round(time.monotonic() - t0, 1),
         "eval_data_sha": eval_data_sha(),
-        "summary": summarize(scores),
+        "summary": summary,
         "cases": [asdict(s) for s in scores],
     }
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
@@ -179,7 +190,9 @@ async def run(args: argparse.Namespace) -> dict:
         json.dumps(result, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8"
     )
     _match_owner(RESULTS_DIR / f"{run_id}.json")
-    if not partial:  # smoke tests don't go into the summary
+    if invalid:
+        logger.warning(f"{summary['errors']} cases with errors: run kept out of summary.csv")
+    if not suffix:  # smoke tests and invalid runs don't go into the summary
         append_summary(result)
     return result
 
@@ -195,7 +208,7 @@ def rescore_all() -> None:
     results = []
     for path in sorted(RESULTS_DIR.glob("*.json")):
         result = json.loads(path.read_text(encoding="utf-8"))
-        split = result["split"].removesuffix("-partial")
+        split = result["split"].removesuffix("-partial").removesuffix("-invalid")
         expected_ids = {i for i, c in cases_by_id.items() if split == "all" or c["split"] == split}
         scores = []
         for old in result["cases"]:
@@ -222,7 +235,7 @@ def rescore_all() -> None:
         )
         _match_owner(path)
         print(f"rescored: {path.name}")
-        if not result["split"].endswith("-partial"):
+        if not result["split"].endswith(("-partial", "-invalid")):
             results.append(result)
     SUMMARY_PATH.unlink(missing_ok=True)
     for r in sorted(results, key=lambda r: r["date"]):
