@@ -12,8 +12,10 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.deps import get_current_user, get_database
+from app.meals.windows import windows_for
 from app.models.database import User
 from app.models.user_schemas import (
+    DayOut,
     ProfileIn,
     ProfileOut,
     TargetsOut,
@@ -21,8 +23,11 @@ from app.models.user_schemas import (
     UserOut,
     UserUpdate,
 )
+from app.repositories.meals import MealsRepository
 from app.repositories.users import UsersRepository
 from app.services import targets
+from app.services.gap import compute_gap
+from app.services.meal_log import MACROS, day_out, user_zone
 
 router = APIRouter(prefix="/users", tags=["users"])
 
@@ -96,3 +101,37 @@ async def get_targets(user: User = Depends(get_current_user)) -> TargetsOut:
     if t is None:
         raise HTTPException(404, "no profile yet: PUT /api/users/me/profile first")
     return t
+
+
+@router.get("/me/day", response_model=DayOut)
+async def get_day(
+    day: date | None = None,
+    user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_database),
+) -> DayOut:
+    """The day's log and its gap to the targets (default: today in the user's time zone).
+
+    Meal windows and shares come from data/meal_windows.csv for the user's country, or
+    the "*" row when there is none."""
+    now = datetime.now(user_zone(user))
+    day = day or now.date()
+    if day > now.date():
+        raise HTTPException(422, "that day has not started yet")
+    entries = await MealsRepository(db).for_day(user.id, day)
+    out = DayOut(date=day, log=day_out(day, entries))
+    t = targets_for(user)
+    if t is None:
+        out.notes.append("Add a profile to see your targets and today's gap.")
+        return out
+    out.targets = t
+    out.gap = compute_gap(
+        day,
+        now,
+        t.model_dump(),
+        [{"meal": e.meal, **{m: getattr(e, m) for m in MACROS}} for e in entries],
+        windows_for(user.country),
+        user.profile.weight_kg,
+    )
+    if day < now.date():
+        out.notes.append("Targets use your current profile.")
+    return out

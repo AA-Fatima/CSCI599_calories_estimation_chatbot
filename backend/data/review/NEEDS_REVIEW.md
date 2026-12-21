@@ -88,3 +88,11 @@ Please check the estimates (weighing one at home is the best source), change `gr
 - `data/meals/synthetic_meal_labels.csv`: synthetic, a pipeline check only (see
   `data/meals/README.md`). Dev result on it (21 Dec 2026, 5 folds by user): time rule
   macro-F1 0.708, Logistic Regression 0.995: high by construction, not a real number.
+
+## 7. Gap thresholds (21 Dec 2026, Claude's defaults in `app/services/gap.py`)
+
+Code constants, not country data. Change them if you prefer other values:
+- on target = within ±10% of the kcal target; above +10% = excess (no food suggestion that day);
+- a meal below 50% of its expected share (share × kcal target) is "small", once its window has ended;
+- activity offered on excess: brisk walking, 3.5 MET (2011 Compendium, code 17200), at most 60 min;
+- past days use the current profile (no profile history is kept yet).

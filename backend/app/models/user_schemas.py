@@ -9,6 +9,9 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from pydantic import BaseModel, Field, field_validator
 
+from app.models.meal_schemas import DayLogOut
+from app.services.gap import DayGap
+
 Sex = Literal["female", "male"]
 Activity = Literal["sedentary", "light", "moderate", "active", "very_active"]
 Goal = Literal["lose", "maintain", "gain"]
@@ -72,3 +75,13 @@ class UserOut(BaseModel):
     created_at: datetime
     profile: ProfileOut | None = None
     targets: TargetsOut | None = None
+
+
+class DayOut(BaseModel):
+    """A day: the log, the targets and the gap (gap and targets need a profile)."""
+
+    date: date
+    log: DayLogOut
+    targets: TargetsOut | None = None
+    gap: DayGap | None = None
+    notes: list[str] = []
