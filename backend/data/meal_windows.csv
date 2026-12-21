@@ -1,0 +1,9 @@
+country,meal,start_hour,end_hour,share,source
+*,breakfast,5,11,0.25,"generic default (Claude's proposal, approved 21 Dec 2026)"
+*,lunch,11,17,0.35,"generic default (Claude's proposal, approved 21 Dec 2026)"
+*,dinner,17,24,0.30,"generic default (Claude's proposal, approved 21 Dec 2026)"
+*,snack,,,0.10,"generic default (Claude's proposal, approved 21 Dec 2026); no window: any time"
+Lebanon,breakfast,5,11,0.25,user decision 21 Dec 2026
+Lebanon,lunch,12,17,0.40,"user decision 21 Dec 2026 (lunch is the main meal in Lebanon)"
+Lebanon,dinner,18,24,0.25,user decision 21 Dec 2026
+Lebanon,snack,,,0.10,"user decision 21 Dec 2026; no window: any time"

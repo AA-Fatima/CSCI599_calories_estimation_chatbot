@@ -49,6 +49,9 @@ class MealEntryOut(BaseModel):
     meal: Meal | None
     meal_source: str | None
     meal_confidence: float | None
+    # The classifier was unsure: the client should ask, and send the answer as a PATCH
+    # (it becomes a label).
+    meal_needs_confirmation: bool = False
     message: str | None
     totals: NutritionTotals
     items: list[MealItemOut]

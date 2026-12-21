@@ -55,6 +55,11 @@ class Settings(BaseSettings):
     # A provider that failed with quota / auth errors is skipped for this long.
     llm_down_seconds: float = 300.0
 
+    # Meal detection: a saved classifier (python -m app.meals.evaluate --save PATH).
+    # Empty = the time-only rule. Keep empty until there are real user labels: a model
+    # trained on the synthetic set only checks the pipeline.
+    meal_model_path: str = ""
+
     # App
     environment: str = "development"
     debug: bool = False

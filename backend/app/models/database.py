@@ -277,6 +277,39 @@ class MealEntryItem(Base):
     entry = relationship("MealEntry", back_populates="items")
 
 
+class MealLabel(Base):
+    """A known meal for a food at a time: training data for meal detection.
+
+    ``source = user``: the user chose or corrected the meal of an entry (one label per
+    entry, updated on a new correction). The features are copied, so a label survives
+    when its entry is deleted. Synthetic labels stay in their CSV (app/meals/synthetic.py),
+    never here: the table holds real data only.
+    """
+
+    __tablename__ = "meal_labels"
+
+    id = Column(Integer, primary_key=True)
+    user_id = Column(UUID(as_uuid=True), ForeignKey("users.id", ondelete="SET NULL"),
+                     nullable=True, index=True)  # fmt: skip
+    entry_id = Column(Integer, ForeignKey("meal_entries.id", ondelete="SET NULL"),
+                      nullable=True, unique=True)  # fmt: skip
+    source = Column(String(10), nullable=False, default="user")
+    label = Column(String(10), nullable=False)
+    local_date = Column(Date, nullable=False)
+    local_hour = Column(Float, nullable=False)
+    weekday = Column(Integer, nullable=False)
+    kcal = Column(Float, nullable=False)
+    food_text = Column(Text, nullable=False)
+    country = Column(String(100), nullable=True)
+    created_at = Column(DateTime(timezone=True), default=utcnow, nullable=False)
+    updated_at = Column(DateTime(timezone=True), default=utcnow, onupdate=utcnow, nullable=False)
+
+    __table_args__ = (
+        _one_of("meal_labels", "label", MEALS),
+        CheckConstraint("source IN ('user')", name="ck_meal_labels_source"),
+    )
+
+
 class ConversationHistory(Base):
     """One user message and the bot's response."""
 

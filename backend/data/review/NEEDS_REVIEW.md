@@ -79,3 +79,12 @@ Please check the estimates (weighing one at home is the best source), change `gr
 - `dish_families.csv`: defaults for the other 18 families (only warak enab and bamieh have
   one). Without a default the bot asks.
 - `possible_duplicates.csv`, `recipe_issues.csv`, `dishes_to_add.csv`: unchanged.
+
+## 6. Meal detection data (21 Dec 2026)
+
+- `data/meal_windows.csv`: your decisions (the `*` row and the Lebanon row), nothing to review.
+- `data/weekend_days.csv` (**draft**): weekend days for the "weekend" feature of the meal
+  classifier. `*` and Lebanon = Saturday + Sunday. Change or add countries as needed.
+- `data/meals/synthetic_meal_labels.csv`: synthetic, a pipeline check only (see
+  `data/meals/README.md`). Dev result on it (21 Dec 2026, 5 folds by user): time rule
+  macro-F1 0.708, Logistic Regression 0.995: high by construction, not a real number.

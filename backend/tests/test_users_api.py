@@ -15,7 +15,8 @@ PROFILE = {
 
 
 def _api(steps):
-    """Run ``steps(client)`` against the app with every request on one rolled-back session."""
+    """Run ``steps(client)`` against the app with every request on one rolled-back session
+    (also reachable as ``client.db``)."""
     import httpx
 
     from app.api.deps import get_database
@@ -32,6 +33,7 @@ def _api(steps):
             try:
                 transport = httpx.ASGITransport(app=app)
                 async with httpx.AsyncClient(transport=transport, base_url="http://t") as c:
+                    c.db = db  # the test session, for checks the API does not expose
                     return await steps(c)
             finally:
                 app.dependency_overrides.clear()

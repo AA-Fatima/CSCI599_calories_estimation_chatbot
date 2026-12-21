@@ -43,8 +43,12 @@ def test_meal_choice_by_user_wins():
         r = await c.post("/api/meals", headers=h,
                          json={"items": [USDA], "meal": "snack", "parsed_meal": "lunch"})  # fmt: skip
         assert (r.json()["meal"], r.json()["meal_source"]) == ("snack", "user")
-        r = await c.post("/api/meals", headers=h, json={"items": [USDA]})
-        assert r.json()["meal"] is None and r.json()["meal_source"] is None
+        r = await c.post("/api/meals", headers=h,
+                         json={"items": [USDA], "eaten_at": "2026-12-20T13:00:00Z"})  # fmt: skip
+        assert (r.json()["meal"], r.json()["meal_source"]) == ("lunch", "time_rule")
+        r = await c.post("/api/meals", headers=h, json={"items": [USDA],
+                         "message": "t3ashet 2 laymoun", "parsed_meal": "lunch"})  # fmt: skip
+        assert (r.json()["meal"], r.json()["meal_source"]) == ("dinner", "keyword")
 
     _api(steps)
 

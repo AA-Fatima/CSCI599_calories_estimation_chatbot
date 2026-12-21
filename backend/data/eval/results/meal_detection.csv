@@ -1,0 +1,4 @@
+run,date,git_commit,data,note,rows,users,folds,seed,model,accuracy,accuracy_std,macro_f1,macro_f1_std
+2026-12-21_173934_meals,2026-12-21T17:39:34+00:00,f21bee2+wip,synthetic,"pipeline check only, not a paper number",2825,30,5,0,time_rule,0.7621,0.0112,0.7083,0.017
+2026-12-21_173934_meals,2026-12-21T17:39:34+00:00,f21bee2+wip,synthetic,"pipeline check only, not a paper number",2825,30,5,0,logreg,0.9958,0.0024,0.9954,0.0026
+2026-12-21_173934_meals,2026-12-21T17:39:34+00:00,f21bee2+wip,synthetic,"pipeline check only, not a paper number",2825,30,5,0,logreg_personal,0.9809,0.0042,0.9814,0.0039

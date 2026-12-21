@@ -1,0 +1,2826 @@
+user_id,day,weekday,local_hour,kcal,food_text,country,label,source
+synthetic-000,0,0,8.27,443,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-000,0,0,13.14,557,bamia w riz,Lebanon,lunch,synthetic
+synthetic-000,1,1,9.68,276,ka3ke,Lebanon,breakfast,synthetic
+synthetic-000,1,1,13.11,374,warak enab,Lebanon,lunch,synthetic
+synthetic-000,1,1,19.98,367,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-000,2,2,7.81,317,foul,Lebanon,breakfast,synthetic
+synthetic-000,2,2,13.74,648,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-000,2,2,20.07,175,tabbouleh,Lebanon,dinner,synthetic
+synthetic-000,2,2,13.96,191,maamoul,Lebanon,snack,synthetic
+synthetic-000,2,2,18.49,512,knefe,Lebanon,snack,synthetic
+synthetic-000,3,3,7.89,865,foul; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-000,3,3,12.11,506,bamia w riz,Lebanon,lunch,synthetic
+synthetic-000,3,3,20.08,874,man2oushe zaatar; shawarma djej,Lebanon,dinner,synthetic
+synthetic-000,4,4,8.17,417,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-000,4,4,13.84,535,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-000,4,4,12.87,293,nuts,Lebanon,snack,synthetic
+synthetic-000,5,5,9.45,365,ahwe; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-000,5,5,12.99,631,riz w djej,Lebanon,lunch,synthetic
+synthetic-000,5,5,20.16,1294,burger; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-000,6,6,8.34,425,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-000,6,6,13.01,782,riz w djej,Lebanon,lunch,synthetic
+synthetic-000,6,6,20.34,378,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-000,6,6,20.14,279,chocolate,Lebanon,snack,synthetic
+synthetic-000,6,6,20.38,120,mouz,Lebanon,snack,synthetic
+synthetic-000,7,0,8.11,375,ka3ke,Lebanon,breakfast,synthetic
+synthetic-000,7,0,13.74,687,mjadra,Lebanon,lunch,synthetic
+synthetic-000,7,0,21.16,311,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-000,7,0,22.87,75,tfeha,Lebanon,snack,synthetic
+synthetic-000,7,0,22.45,85,mouz,Lebanon,snack,synthetic
+synthetic-000,8,1,8.06,354,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-000,8,1,12.99,1375,mloukhieh w riz; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-000,8,1,19.28,1263,man2oushe zaatar; pizza,Lebanon,dinner,synthetic
+synthetic-000,9,2,11.63,631,mjadra,Lebanon,lunch,synthetic
+synthetic-000,9,2,19.76,692,shawarma djej; tabbouleh,Lebanon,dinner,synthetic
+synthetic-000,10,3,8.15,526,ahwe; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-000,10,3,12.83,548,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-000,10,3,19.76,731,burger,Lebanon,dinner,synthetic
+synthetic-000,11,4,7.48,349,foul,Lebanon,breakfast,synthetic
+synthetic-000,11,4,11.28,564,bamia w riz,Lebanon,lunch,synthetic
+synthetic-000,11,4,20.77,643,burger,Lebanon,dinner,synthetic
+synthetic-000,11,4,20.81,368,ka3ke,Lebanon,snack,synthetic
+synthetic-000,12,5,10.33,375,man2oushe zaatar; ahwe,Lebanon,breakfast,synthetic
+synthetic-000,12,5,14.13,796,shish barak,Lebanon,lunch,synthetic
+synthetic-000,12,5,19.81,580,burger,Lebanon,dinner,synthetic
+synthetic-000,13,6,21.59,836,salata; pizza,Lebanon,dinner,synthetic
+synthetic-000,13,6,15.71,305,ka3ke,Lebanon,snack,synthetic
+synthetic-000,14,0,7.87,700,labneh w khebez; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-000,14,0,13.06,602,mjadra,Lebanon,lunch,synthetic
+synthetic-000,14,0,19.95,253,tabbouleh,Lebanon,dinner,synthetic
+synthetic-000,14,0,16.44,116,mouz,Lebanon,snack,synthetic
+synthetic-000,14,0,22.41,298,nuts,Lebanon,snack,synthetic
+synthetic-000,15,1,7.68,326,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-000,15,1,12.64,637,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-000,15,1,20.62,734,shawarma djej,Lebanon,dinner,synthetic
+synthetic-000,15,1,13.22,84,mouz,Lebanon,snack,synthetic
+synthetic-000,16,2,8.23,440,fatteh,Lebanon,breakfast,synthetic
+synthetic-000,16,2,12.91,630,bamia w riz,Lebanon,lunch,synthetic
+synthetic-000,17,3,8.63,429,fatteh,Lebanon,breakfast,synthetic
+synthetic-000,17,3,12.04,489,bamia w riz,Lebanon,lunch,synthetic
+synthetic-000,17,3,20.0,303,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-000,17,3,14.04,18,ahwe,Lebanon,snack,synthetic
+synthetic-000,17,3,18.96,379,ka3ke,Lebanon,snack,synthetic
+synthetic-000,18,4,9.03,1052,fatteh; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-000,18,4,13.47,830,warak enab; bamia w riz,Lebanon,lunch,synthetic
+synthetic-000,18,4,20.18,289,fattoush,Lebanon,dinner,synthetic
+synthetic-000,19,5,13.62,453,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-000,19,5,20.3,889,tabbouleh; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-000,19,5,22.14,159,maamoul,Lebanon,snack,synthetic
+synthetic-000,20,6,10.01,718,ka3ke; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-000,20,6,13.7,605,riz w djej,Lebanon,lunch,synthetic
+synthetic-000,20,6,10.33,129,maamoul,Lebanon,snack,synthetic
+synthetic-000,21,0,8.0,349,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-000,21,0,12.48,471,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-000,21,0,20.34,339,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-000,22,1,6.8,838,fatteh; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-000,22,1,12.69,511,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-000,22,1,21.58,878,salata; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-000,23,2,9.65,677,foul; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-000,23,2,14.66,750,kousa mehshi; fattoush,Lebanon,lunch,synthetic
+synthetic-000,23,2,20.2,537,labneh w khebez; salata,Lebanon,dinner,synthetic
+synthetic-000,23,2,19.27,195,maamoul,Lebanon,snack,synthetic
+synthetic-000,23,2,22.69,199,chocolate,Lebanon,snack,synthetic
+synthetic-000,24,3,9.21,453,fatteh,Lebanon,breakfast,synthetic
+synthetic-000,24,3,12.51,232,fattoush,Lebanon,lunch,synthetic
+synthetic-000,24,3,19.91,826,pizza,Lebanon,dinner,synthetic
+synthetic-000,25,4,9.26,273,ka3ke,Lebanon,breakfast,synthetic
+synthetic-000,25,4,14.17,557,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-000,25,4,19.9,156,fattoush,Lebanon,dinner,synthetic
+synthetic-000,26,5,13.65,412,warak enab,Lebanon,lunch,synthetic
+synthetic-000,26,5,19.72,884,shawarma djej,Lebanon,dinner,synthetic
+synthetic-000,26,5,12.62,107,mouz,Lebanon,snack,synthetic
+synthetic-000,26,5,19.4,195,nuts,Lebanon,snack,synthetic
+synthetic-000,27,6,8.46,792,ka3ke; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-000,27,6,13.01,564,bamia w riz,Lebanon,lunch,synthetic
+synthetic-000,27,6,20.76,830,pizza,Lebanon,dinner,synthetic
+synthetic-000,27,6,19.01,313,ka3ke,Lebanon,snack,synthetic
+synthetic-001,0,0,9.28,309,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-001,0,0,12.93,659,riz w djej,Lebanon,lunch,synthetic
+synthetic-001,0,0,22.71,758,burger,Lebanon,dinner,synthetic
+synthetic-001,1,1,9.37,691,bayd w khebez; foul,Lebanon,breakfast,synthetic
+synthetic-001,1,1,13.09,568,warak enab,Lebanon,lunch,synthetic
+synthetic-001,1,1,22.77,176,maamoul,Lebanon,snack,synthetic
+synthetic-001,1,1,10.26,406,knefe,Lebanon,snack,synthetic
+synthetic-001,2,2,13.08,823,riz w djej,Lebanon,lunch,synthetic
+synthetic-001,2,2,20.35,853,burger,Lebanon,dinner,synthetic
+synthetic-001,3,3,9.53,383,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-001,3,3,22.03,767,pizza,Lebanon,dinner,synthetic
+synthetic-001,4,4,9.72,516,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-001,4,4,13.47,626,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-001,4,4,21.85,818,shawarma djej,Lebanon,dinner,synthetic
+synthetic-001,4,4,10.7,211,chocolate,Lebanon,snack,synthetic
+synthetic-001,4,4,22.85,271,chocolate,Lebanon,snack,synthetic
+synthetic-001,5,5,9.84,770,man2oushe jebne; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-001,5,5,13.82,156,fattoush,Lebanon,lunch,synthetic
+synthetic-001,5,5,20.61,753,burger,Lebanon,dinner,synthetic
+synthetic-001,6,6,10.77,795,man2oushe zaatar; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-001,6,6,13.74,1144,kousa mehshi; mjadra,Lebanon,lunch,synthetic
+synthetic-001,6,6,21.55,715,shawarma djej,Lebanon,dinner,synthetic
+synthetic-001,6,6,20.87,377,knefe,Lebanon,snack,synthetic
+synthetic-001,6,6,20.75,212,maamoul,Lebanon,snack,synthetic
+synthetic-001,7,0,8.46,400,ahwe; foul,Lebanon,breakfast,synthetic
+synthetic-001,7,0,12.65,544,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-001,7,0,21.89,724,pizza,Lebanon,dinner,synthetic
+synthetic-001,7,0,18.31,495,knefe,Lebanon,snack,synthetic
+synthetic-001,8,1,9.28,487,fatteh,Lebanon,breakfast,synthetic
+synthetic-001,8,1,13.34,220,fattoush,Lebanon,lunch,synthetic
+synthetic-001,9,2,9.06,55,ahwe,Lebanon,breakfast,synthetic
+synthetic-001,9,2,14.41,525,mjadra,Lebanon,lunch,synthetic
+synthetic-001,9,2,20.96,674,burger,Lebanon,dinner,synthetic
+synthetic-001,9,2,18.72,344,ka3ke,Lebanon,snack,synthetic
+synthetic-001,10,3,8.84,330,foul,Lebanon,breakfast,synthetic
+synthetic-001,10,3,13.68,1151,mloukhieh w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-001,10,3,20.82,478,fattoush; tabbouleh,Lebanon,dinner,synthetic
+synthetic-001,10,3,13.66,322,ka3ke,Lebanon,snack,synthetic
+synthetic-001,11,4,8.64,578,fatteh,Lebanon,breakfast,synthetic
+synthetic-001,11,4,14.15,602,shish barak,Lebanon,lunch,synthetic
+synthetic-001,11,4,21.35,370,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-001,12,5,10.17,425,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-001,12,5,14.17,163,fattoush,Lebanon,lunch,synthetic
+synthetic-001,12,5,23.14,294,fattoush,Lebanon,dinner,synthetic
+synthetic-001,13,6,9.84,378,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-001,13,6,13.93,781,fattoush; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-001,13,6,20.94,460,tabbouleh; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-001,13,6,15.14,194,nuts,Lebanon,snack,synthetic
+synthetic-001,13,6,22.26,90,mouz,Lebanon,snack,synthetic
+synthetic-001,14,0,13.14,625,mjadra,Lebanon,lunch,synthetic
+synthetic-001,14,0,21.31,400,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-001,14,0,19.49,258,nuts,Lebanon,snack,synthetic
+synthetic-001,15,1,14.18,652,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-001,15,1,21.41,1120,labneh w khebez; pizza,Lebanon,dinner,synthetic
+synthetic-001,16,2,9.41,746,man2oushe zaatar; foul,Lebanon,breakfast,synthetic
+synthetic-001,16,2,12.88,508,mjadra,Lebanon,lunch,synthetic
+synthetic-001,16,2,21.44,1055,shawarma djej; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-001,17,3,8.49,354,ka3ke,Lebanon,breakfast,synthetic
+synthetic-001,17,3,13.89,571,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-001,17,3,22.19,234,fattoush,Lebanon,dinner,synthetic
+synthetic-001,17,3,23.08,246,maamoul,Lebanon,snack,synthetic
+synthetic-001,18,4,13.68,571,warak enab,Lebanon,lunch,synthetic
+synthetic-001,18,4,20.71,1338,shawarma djej; pizza,Lebanon,dinner,synthetic
+synthetic-001,18,4,13.41,282,nuts,Lebanon,snack,synthetic
+synthetic-001,19,5,10.28,367,ahwe; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-001,19,5,14.22,1335,riz w djej; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-001,19,5,21.27,1330,burger; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-001,19,5,11.77,109,mouz,Lebanon,snack,synthetic
+synthetic-001,19,5,13.89,89,mouz,Lebanon,snack,synthetic
+synthetic-001,20,6,10.32,637,labneh w khebez; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-001,20,6,15.51,639,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-001,20,6,22.26,1193,labneh w khebez; shawarma djej,Lebanon,dinner,synthetic
+synthetic-001,20,6,11.95,375,ka3ke,Lebanon,snack,synthetic
+synthetic-001,20,6,12.57,264,chocolate,Lebanon,snack,synthetic
+synthetic-001,21,0,8.95,857,foul; fatteh,Lebanon,breakfast,synthetic
+synthetic-001,21,0,12.95,662,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-001,21,0,21.24,1686,pizza; burger,Lebanon,dinner,synthetic
+synthetic-001,21,0,21.74,276,chocolate,Lebanon,snack,synthetic
+synthetic-001,22,1,8.86,339,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-001,22,1,13.97,685,shish barak,Lebanon,lunch,synthetic
+synthetic-001,22,1,21.62,882,burger,Lebanon,dinner,synthetic
+synthetic-001,22,1,10.21,101,mouz,Lebanon,snack,synthetic
+synthetic-001,23,2,8.75,410,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-001,23,2,13.24,1237,fasolia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-001,23,2,22.46,644,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-001,23,2,21.78,108,mouz,Lebanon,snack,synthetic
+synthetic-001,24,3,13.59,771,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-001,24,3,15.06,166,maamoul,Lebanon,snack,synthetic
+synthetic-001,25,4,13.91,680,shish barak,Lebanon,lunch,synthetic
+synthetic-001,25,4,21.06,1593,shawarma djej; pizza,Lebanon,dinner,synthetic
+synthetic-001,25,4,11.93,168,chocolate,Lebanon,snack,synthetic
+synthetic-001,25,4,16.23,438,knefe,Lebanon,snack,synthetic
+synthetic-001,26,5,10.16,11,ahwe,Lebanon,breakfast,synthetic
+synthetic-001,26,5,13.91,496,warak enab,Lebanon,lunch,synthetic
+synthetic-001,26,5,21.02,325,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-001,26,5,12.69,85,tfeha,Lebanon,snack,synthetic
+synthetic-001,27,6,14.19,680,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-001,27,6,21.52,214,tabbouleh,Lebanon,dinner,synthetic
+synthetic-001,27,6,20.06,174,chocolate,Lebanon,snack,synthetic
+synthetic-001,27,6,21.24,79,tfeha,Lebanon,snack,synthetic
+synthetic-002,0,0,9.19,315,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-002,0,0,11.69,691,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-002,0,0,17.17,56,ahwe,Lebanon,snack,synthetic
+synthetic-002,1,1,14.44,1153,kousa mehshi; mjadra,Lebanon,lunch,synthetic
+synthetic-002,1,1,23.06,76,tfeha,Lebanon,snack,synthetic
+synthetic-002,2,2,8.58,6,ahwe,Lebanon,breakfast,synthetic
+synthetic-002,2,2,12.65,1240,bamia w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-002,2,2,19.59,612,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-002,2,2,11.46,529,knefe,Lebanon,snack,synthetic
+synthetic-002,3,3,9.43,349,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-002,3,3,12.89,571,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-002,3,3,11.57,159,maamoul,Lebanon,snack,synthetic
+synthetic-002,4,4,7.63,20,ahwe,Lebanon,breakfast,synthetic
+synthetic-002,4,4,11.98,625,mjadra,Lebanon,lunch,synthetic
+synthetic-002,4,4,20.21,191,salata,Lebanon,dinner,synthetic
+synthetic-002,5,5,14.64,1195,mloukhieh w riz; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-002,5,5,21.95,294,fattoush,Lebanon,dinner,synthetic
+synthetic-002,6,6,9.95,250,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-002,6,6,12.49,616,riz w djej,Lebanon,lunch,synthetic
+synthetic-002,6,6,20.05,434,labneh w khebez; fattoush,Lebanon,dinner,synthetic
+synthetic-002,7,0,12.98,1019,warak enab; bamia w riz,Lebanon,lunch,synthetic
+synthetic-002,7,0,20.35,829,pizza,Lebanon,dinner,synthetic
+synthetic-002,7,0,10.71,37,ahwe,Lebanon,snack,synthetic
+synthetic-002,8,1,8.02,422,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-002,8,1,12.34,525,warak enab,Lebanon,lunch,synthetic
+synthetic-002,8,1,14.07,111,mouz,Lebanon,snack,synthetic
+synthetic-002,8,1,18.69,368,knefe,Lebanon,snack,synthetic
+synthetic-002,9,2,9.55,939,fatteh; foul,Lebanon,breakfast,synthetic
+synthetic-002,9,2,13.78,668,mjadra,Lebanon,lunch,synthetic
+synthetic-002,9,2,17.4,260,nuts,Lebanon,snack,synthetic
+synthetic-002,9,2,14.39,408,knefe,Lebanon,snack,synthetic
+synthetic-002,10,3,8.79,331,ahwe; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-002,10,3,12.48,374,warak enab,Lebanon,lunch,synthetic
+synthetic-002,10,3,20.21,607,man2oushe zaatar; fattoush,Lebanon,dinner,synthetic
+synthetic-002,11,4,9.36,719,man2oushe zaatar; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-002,11,4,13.55,279,fattoush,Lebanon,lunch,synthetic
+synthetic-002,11,4,20.87,273,fattoush,Lebanon,dinner,synthetic
+synthetic-002,11,4,21.72,177,nuts,Lebanon,snack,synthetic
+synthetic-002,12,5,10.28,775,man2oushe zaatar; fatteh,Lebanon,breakfast,synthetic
+synthetic-002,12,5,14.08,679,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-002,12,5,21.41,336,ka3ke,Lebanon,snack,synthetic
+synthetic-002,13,6,10.22,396,foul,Lebanon,breakfast,synthetic
+synthetic-002,13,6,13.36,724,shish barak,Lebanon,lunch,synthetic
+synthetic-002,14,0,9.75,424,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-002,14,0,12.74,1094,shish barak; warak enab,Lebanon,lunch,synthetic
+synthetic-002,14,0,20.71,888,tawook sandwich; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-002,14,0,10.67,374,ka3ke,Lebanon,snack,synthetic
+synthetic-002,14,0,11.1,261,ka3ke,Lebanon,snack,synthetic
+synthetic-002,15,1,8.59,483,fatteh,Lebanon,breakfast,synthetic
+synthetic-002,15,1,13.56,754,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-002,16,2,10.48,721,man2oushe zaatar; foul,Lebanon,breakfast,synthetic
+synthetic-002,16,2,12.85,547,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-002,16,2,19.62,877,burger,Lebanon,dinner,synthetic
+synthetic-002,16,2,10.97,194,maamoul,Lebanon,snack,synthetic
+synthetic-002,17,3,20.72,261,tabbouleh,Lebanon,dinner,synthetic
+synthetic-002,17,3,11.19,140,maamoul,Lebanon,snack,synthetic
+synthetic-002,18,4,7.94,339,ka3ke,Lebanon,breakfast,synthetic
+synthetic-002,18,4,12.87,1176,riz w djej; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-002,18,4,20.78,194,tabbouleh,Lebanon,dinner,synthetic
+synthetic-002,18,4,18.55,169,chocolate,Lebanon,snack,synthetic
+synthetic-002,18,4,17.16,276,chocolate,Lebanon,snack,synthetic
+synthetic-002,19,5,9.76,729,ka3ke; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-002,19,5,12.27,705,shish barak,Lebanon,lunch,synthetic
+synthetic-002,19,5,19.43,680,shawarma djej,Lebanon,dinner,synthetic
+synthetic-002,19,5,21.67,99,mouz,Lebanon,snack,synthetic
+synthetic-002,20,6,8.76,889,bayd w khebez; foul,Lebanon,breakfast,synthetic
+synthetic-002,20,6,20.48,1725,shawarma djej; pizza,Lebanon,dinner,synthetic
+synthetic-002,21,0,9.85,260,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-002,21,0,13.82,774,shish barak,Lebanon,lunch,synthetic
+synthetic-002,21,0,20.21,438,salata; fattoush,Lebanon,dinner,synthetic
+synthetic-002,21,0,23.26,349,ka3ke,Lebanon,snack,synthetic
+synthetic-002,22,1,9.11,312,labneh w khebez; ahwe,Lebanon,breakfast,synthetic
+synthetic-002,22,1,12.1,1355,riz w djej; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-002,22,1,20.7,1025,burger; fattoush,Lebanon,dinner,synthetic
+synthetic-002,22,1,13.84,346,ka3ke,Lebanon,snack,synthetic
+synthetic-002,23,2,8.99,721,ka3ke; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-002,23,2,12.59,674,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-002,23,2,11.26,399,knefe,Lebanon,snack,synthetic
+synthetic-002,23,2,19.05,185,nuts,Lebanon,snack,synthetic
+synthetic-002,24,3,7.24,785,labneh w khebez; fatteh,Lebanon,breakfast,synthetic
+synthetic-002,24,3,12.21,634,riz w djej,Lebanon,lunch,synthetic
+synthetic-002,24,3,20.37,1496,pizza; shawarma djej,Lebanon,dinner,synthetic
+synthetic-002,24,3,10.51,263,nuts,Lebanon,snack,synthetic
+synthetic-002,24,3,14.55,364,ka3ke,Lebanon,snack,synthetic
+synthetic-002,25,4,9.19,428,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-002,25,4,11.6,1211,warak enab; riz w djej,Lebanon,lunch,synthetic
+synthetic-002,25,4,20.78,536,fattoush; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-002,25,4,23.29,40,ahwe,Lebanon,snack,synthetic
+synthetic-002,25,4,16.23,113,mouz,Lebanon,snack,synthetic
+synthetic-002,26,5,11.36,406,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-002,26,5,13.37,638,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-002,26,5,22.22,577,burger,Lebanon,dinner,synthetic
+synthetic-002,27,6,10.8,373,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-002,27,6,13.83,790,riz w djej,Lebanon,lunch,synthetic
+synthetic-002,27,6,20.58,540,shawarma djej,Lebanon,dinner,synthetic
+synthetic-002,27,6,20.68,76,tfeha,Lebanon,snack,synthetic
+synthetic-003,0,0,7.44,431,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-003,0,0,13.45,1418,mloukhieh w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-003,0,0,16.17,99,tfeha,Lebanon,snack,synthetic
+synthetic-003,0,0,11.5,20,ahwe,Lebanon,snack,synthetic
+synthetic-003,1,1,8.14,731,man2oushe zaatar; foul,Lebanon,breakfast,synthetic
+synthetic-003,1,1,12.72,1005,warak enab; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-003,1,1,21.75,317,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-003,1,1,17.35,20,ahwe,Lebanon,snack,synthetic
+synthetic-003,1,1,20.62,117,mouz,Lebanon,snack,synthetic
+synthetic-003,2,2,5.92,331,ahwe; ka3ke,Lebanon,breakfast,synthetic
+synthetic-003,2,2,13.01,633,mjadra,Lebanon,lunch,synthetic
+synthetic-003,3,3,7.6,409,fatteh,Lebanon,breakfast,synthetic
+synthetic-003,3,3,13.5,1402,mloukhieh w riz; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-003,3,3,23.42,369,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-003,3,3,15.38,103,mouz,Lebanon,snack,synthetic
+synthetic-003,3,3,21.01,222,maamoul,Lebanon,snack,synthetic
+synthetic-003,4,4,7.57,829,fatteh; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-003,4,4,14.18,504,warak enab,Lebanon,lunch,synthetic
+synthetic-003,4,4,21.72,175,salata,Lebanon,dinner,synthetic
+synthetic-003,4,4,14.96,11,ahwe,Lebanon,snack,synthetic
+synthetic-003,5,5,13.28,557,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-003,5,5,21.71,264,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-003,5,5,14.75,120,mouz,Lebanon,snack,synthetic
+synthetic-003,6,6,8.74,393,foul,Lebanon,breakfast,synthetic
+synthetic-003,6,6,14.02,593,warak enab,Lebanon,lunch,synthetic
+synthetic-003,6,6,22.76,1112,shawarma djej; fattoush,Lebanon,dinner,synthetic
+synthetic-003,6,6,10.47,28,ahwe,Lebanon,snack,synthetic
+synthetic-003,7,0,6.29,347,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-003,7,0,12.97,549,bamia w riz,Lebanon,lunch,synthetic
+synthetic-003,7,0,13.37,96,mouz,Lebanon,snack,synthetic
+synthetic-003,8,1,7.6,465,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-003,8,1,12.55,594,shish barak,Lebanon,lunch,synthetic
+synthetic-003,8,1,21.15,556,man2oushe zaatar; salata,Lebanon,dinner,synthetic
+synthetic-003,8,1,12.7,326,ka3ke,Lebanon,snack,synthetic
+synthetic-003,9,2,6.34,426,foul,Lebanon,breakfast,synthetic
+synthetic-003,9,2,12.43,541,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-003,9,2,21.5,1107,man2oushe zaatar; pizza,Lebanon,dinner,synthetic
+synthetic-003,10,3,7.13,477,man2oushe jebne; ahwe,Lebanon,breakfast,synthetic
+synthetic-003,10,3,14.49,788,shish barak,Lebanon,lunch,synthetic
+synthetic-003,10,3,21.85,573,salata; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-003,10,3,15.55,183,chocolate,Lebanon,snack,synthetic
+synthetic-003,10,3,15.53,248,maamoul,Lebanon,snack,synthetic
+synthetic-003,11,4,7.39,322,ka3ke,Lebanon,breakfast,synthetic
+synthetic-003,11,4,13.72,550,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-003,11,4,22.62,282,ka3ke,Lebanon,snack,synthetic
+synthetic-003,12,5,8.05,567,ka3ke; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-003,12,5,13.15,795,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-003,12,5,12.08,303,ka3ke,Lebanon,snack,synthetic
+synthetic-003,12,5,18.89,127,maamoul,Lebanon,snack,synthetic
+synthetic-003,13,6,9.42,868,man2oushe zaatar; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-003,13,6,13.66,654,shish barak,Lebanon,lunch,synthetic
+synthetic-003,13,6,22.51,230,fattoush,Lebanon,dinner,synthetic
+synthetic-003,13,6,16.12,51,ahwe,Lebanon,snack,synthetic
+synthetic-003,14,0,6.15,419,foul,Lebanon,breakfast,synthetic
+synthetic-003,14,0,13.43,615,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-003,14,0,21.01,174,fattoush,Lebanon,dinner,synthetic
+synthetic-003,15,1,11.81,230,fattoush,Lebanon,lunch,synthetic
+synthetic-003,15,1,22.73,277,fattoush,Lebanon,dinner,synthetic
+synthetic-003,16,2,6.84,262,ka3ke,Lebanon,breakfast,synthetic
+synthetic-003,16,2,13.38,626,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-003,16,2,21.24,1126,pizza; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-003,17,3,7.63,392,foul,Lebanon,breakfast,synthetic
+synthetic-003,17,3,13.21,1177,fasolia w riz; mjadra,Lebanon,lunch,synthetic
+synthetic-003,17,3,20.67,171,salata,Lebanon,dinner,synthetic
+synthetic-003,17,3,10.61,88,mouz,Lebanon,snack,synthetic
+synthetic-003,18,4,6.27,335,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-003,18,4,14.78,566,bamia w riz,Lebanon,lunch,synthetic
+synthetic-003,18,4,21.87,135,salata,Lebanon,dinner,synthetic
+synthetic-003,18,4,15.42,44,ahwe,Lebanon,snack,synthetic
+synthetic-003,18,4,10.54,15,ahwe,Lebanon,snack,synthetic
+synthetic-003,19,5,8.18,57,ahwe,Lebanon,breakfast,synthetic
+synthetic-003,19,5,13.18,484,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-003,19,5,21.69,1306,tawook sandwich; burger,Lebanon,dinner,synthetic
+synthetic-003,19,5,17.19,98,tfeha,Lebanon,snack,synthetic
+synthetic-003,19,5,19.57,417,knefe,Lebanon,snack,synthetic
+synthetic-003,20,6,7.66,774,foul; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-003,20,6,13.35,725,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-003,20,6,21.78,627,burger,Lebanon,dinner,synthetic
+synthetic-003,20,6,20.46,172,maamoul,Lebanon,snack,synthetic
+synthetic-003,20,6,15.13,248,maamoul,Lebanon,snack,synthetic
+synthetic-003,21,0,6.93,952,foul; fatteh,Lebanon,breakfast,synthetic
+synthetic-003,21,0,13.35,546,bamia w riz,Lebanon,lunch,synthetic
+synthetic-003,21,0,21.6,267,fattoush,Lebanon,dinner,synthetic
+synthetic-003,22,1,7.3,457,fatteh,Lebanon,breakfast,synthetic
+synthetic-003,22,1,12.27,680,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-003,22,1,21.18,762,pizza,Lebanon,dinner,synthetic
+synthetic-003,22,1,16.54,439,knefe,Lebanon,snack,synthetic
+synthetic-003,22,1,22.92,323,ka3ke,Lebanon,snack,synthetic
+synthetic-003,23,2,12.53,647,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-003,23,2,23.13,1099,tawook sandwich; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-003,24,3,6.99,797,foul; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-003,24,3,13.64,526,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-003,24,3,21.36,719,burger,Lebanon,dinner,synthetic
+synthetic-003,24,3,19.4,375,knefe,Lebanon,snack,synthetic
+synthetic-003,24,3,11.85,151,chocolate,Lebanon,snack,synthetic
+synthetic-003,25,4,6.32,768,man2oushe zaatar; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-003,25,4,12.19,639,bamia w riz,Lebanon,lunch,synthetic
+synthetic-003,25,4,20.85,908,shawarma djej; fattoush,Lebanon,dinner,synthetic
+synthetic-003,25,4,14.34,85,tfeha,Lebanon,snack,synthetic
+synthetic-003,26,5,8.8,545,fatteh,Lebanon,breakfast,synthetic
+synthetic-003,26,5,14.28,1038,mjadra; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-003,26,5,21.73,992,salata; pizza,Lebanon,dinner,synthetic
+synthetic-003,27,6,9.05,325,ka3ke,Lebanon,breakfast,synthetic
+synthetic-003,27,6,14.54,1475,mloukhieh w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-003,27,6,19.7,10,ahwe,Lebanon,snack,synthetic
+synthetic-004,0,0,13.17,975,kousa mehshi; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-004,0,0,22.58,290,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-004,0,0,19.76,248,maamoul,Lebanon,snack,synthetic
+synthetic-004,0,0,10.15,280,ka3ke,Lebanon,snack,synthetic
+synthetic-004,1,1,8.02,363,foul,Lebanon,breakfast,synthetic
+synthetic-004,1,1,14.97,848,fattoush; mjadra,Lebanon,lunch,synthetic
+synthetic-004,1,1,21.19,922,man2oushe zaatar; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-004,1,1,15.04,95,tfeha,Lebanon,snack,synthetic
+synthetic-004,1,1,19.48,296,nuts,Lebanon,snack,synthetic
+synthetic-004,2,2,7.81,416,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-004,2,2,12.25,556,bamia w riz,Lebanon,lunch,synthetic
+synthetic-004,2,2,22.33,786,shawarma djej,Lebanon,dinner,synthetic
+synthetic-004,2,2,16.6,522,knefe,Lebanon,snack,synthetic
+synthetic-004,2,2,22.14,255,ka3ke,Lebanon,snack,synthetic
+synthetic-004,3,3,7.51,7,ahwe,Lebanon,breakfast,synthetic
+synthetic-004,3,3,13.14,396,warak enab,Lebanon,lunch,synthetic
+synthetic-004,3,3,21.81,741,burger,Lebanon,dinner,synthetic
+synthetic-004,4,4,7.91,387,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-004,4,4,13.8,482,bamia w riz,Lebanon,lunch,synthetic
+synthetic-004,4,4,21.58,807,tabbouleh; shawarma djej,Lebanon,dinner,synthetic
+synthetic-004,4,4,11.8,522,knefe,Lebanon,snack,synthetic
+synthetic-004,4,4,21.61,217,maamoul,Lebanon,snack,synthetic
+synthetic-004,5,5,8.94,352,foul,Lebanon,breakfast,synthetic
+synthetic-004,5,5,15.37,602,mjadra,Lebanon,lunch,synthetic
+synthetic-004,5,5,22.2,906,pizza,Lebanon,dinner,synthetic
+synthetic-004,5,5,18.3,75,tfeha,Lebanon,snack,synthetic
+synthetic-004,6,6,8.86,459,fatteh,Lebanon,breakfast,synthetic
+synthetic-004,6,6,14.02,850,fattoush; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-004,7,0,9.07,359,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-004,7,0,14.69,1421,shish barak; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-004,7,0,12.98,49,ahwe,Lebanon,snack,synthetic
+synthetic-004,7,0,14.06,224,maamoul,Lebanon,snack,synthetic
+synthetic-004,8,1,11.81,579,shish barak,Lebanon,lunch,synthetic
+synthetic-004,8,1,20.61,1070,burger; salata,Lebanon,dinner,synthetic
+synthetic-004,8,1,21.58,249,chocolate,Lebanon,snack,synthetic
+synthetic-004,9,2,13.46,1330,mloukhieh w riz; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-004,9,2,23.15,1251,shawarma djej; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-004,10,3,7.07,348,foul,Lebanon,breakfast,synthetic
+synthetic-004,10,3,11.84,1358,mjadra; shish barak,Lebanon,lunch,synthetic
+synthetic-004,10,3,22.14,1043,tabbouleh; burger,Lebanon,dinner,synthetic
+synthetic-004,10,3,14.09,54,ahwe,Lebanon,snack,synthetic
+synthetic-004,11,4,13.0,1148,shish barak; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-004,11,4,22.57,573,burger,Lebanon,dinner,synthetic
+synthetic-004,11,4,16.29,187,nuts,Lebanon,snack,synthetic
+synthetic-004,12,5,13.63,694,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-004,12,5,21.68,1225,tabbouleh; pizza,Lebanon,dinner,synthetic
+synthetic-004,13,6,8.08,553,ahwe; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-004,13,6,13.82,458,bamia w riz,Lebanon,lunch,synthetic
+synthetic-004,13,6,22.2,891,shawarma djej,Lebanon,dinner,synthetic
+synthetic-004,13,6,12.29,86,tfeha,Lebanon,snack,synthetic
+synthetic-004,14,0,12.46,758,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-004,15,1,9.12,479,fatteh; ahwe,Lebanon,breakfast,synthetic
+synthetic-004,15,1,12.61,976,warak enab; riz w djej,Lebanon,lunch,synthetic
+synthetic-004,15,1,21.89,483,fattoush; tabbouleh,Lebanon,dinner,synthetic
+synthetic-004,15,1,17.45,340,ka3ke,Lebanon,snack,synthetic
+synthetic-004,15,1,10.16,351,ka3ke,Lebanon,snack,synthetic
+synthetic-004,16,2,13.13,547,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-004,16,2,22.0,743,burger,Lebanon,dinner,synthetic
+synthetic-004,16,2,19.23,364,knefe,Lebanon,snack,synthetic
+synthetic-004,17,3,8.78,358,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-004,17,3,13.81,271,fattoush,Lebanon,lunch,synthetic
+synthetic-004,17,3,17.64,261,ka3ke,Lebanon,snack,synthetic
+synthetic-004,18,4,6.87,353,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-004,18,4,12.25,1015,riz w djej; warak enab,Lebanon,lunch,synthetic
+synthetic-004,19,5,13.46,1446,riz w djej; mjadra,Lebanon,lunch,synthetic
+synthetic-004,19,5,21.11,550,shawarma djej,Lebanon,dinner,synthetic
+synthetic-004,19,5,15.18,179,maamoul,Lebanon,snack,synthetic
+synthetic-004,20,6,10.16,36,ahwe,Lebanon,breakfast,synthetic
+synthetic-004,20,6,14.41,541,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-004,20,6,22.06,645,burger,Lebanon,dinner,synthetic
+synthetic-004,20,6,10.4,141,maamoul,Lebanon,snack,synthetic
+synthetic-004,21,0,8.2,680,labneh w khebez; ka3ke,Lebanon,breakfast,synthetic
+synthetic-004,21,0,13.48,473,mjadra,Lebanon,lunch,synthetic
+synthetic-004,21,0,19.61,79,tfeha,Lebanon,snack,synthetic
+synthetic-004,22,1,8.34,440,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-004,22,1,13.63,1169,mjadra; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-004,22,1,17.49,78,tfeha,Lebanon,snack,synthetic
+synthetic-004,22,1,15.51,219,maamoul,Lebanon,snack,synthetic
+synthetic-004,23,2,8.22,477,fatteh,Lebanon,breakfast,synthetic
+synthetic-004,23,2,13.21,624,shish barak,Lebanon,lunch,synthetic
+synthetic-004,23,2,20.9,261,fattoush,Lebanon,dinner,synthetic
+synthetic-004,24,3,13.1,604,shish barak,Lebanon,lunch,synthetic
+synthetic-004,24,3,20.87,251,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-004,24,3,18.02,205,maamoul,Lebanon,snack,synthetic
+synthetic-004,25,4,8.99,396,foul; ahwe,Lebanon,breakfast,synthetic
+synthetic-004,25,4,12.55,474,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-004,25,4,22.23,1012,pizza; tabbouleh,Lebanon,dinner,synthetic
+synthetic-004,25,4,11.84,350,ka3ke,Lebanon,snack,synthetic
+synthetic-004,25,4,14.33,12,ahwe,Lebanon,snack,synthetic
+synthetic-004,26,5,9.71,577,fatteh,Lebanon,breakfast,synthetic
+synthetic-004,26,5,14.82,522,warak enab,Lebanon,lunch,synthetic
+synthetic-004,26,5,23.37,227,fattoush,Lebanon,dinner,synthetic
+synthetic-004,27,6,13.93,1011,warak enab; bamia w riz,Lebanon,lunch,synthetic
+synthetic-004,27,6,22.32,121,salata,Lebanon,dinner,synthetic
+synthetic-004,27,6,16.47,95,mouz,Lebanon,snack,synthetic
+synthetic-004,27,6,15.41,15,ahwe,Lebanon,snack,synthetic
+synthetic-005,0,0,8.17,425,foul; ahwe,Lebanon,breakfast,synthetic
+synthetic-005,0,0,13.65,278,fattoush,Lebanon,lunch,synthetic
+synthetic-005,0,0,21.99,306,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-005,0,0,20.08,376,knefe,Lebanon,snack,synthetic
+synthetic-005,0,0,17.53,356,ka3ke,Lebanon,snack,synthetic
+synthetic-005,1,1,8.36,25,ahwe,Lebanon,breakfast,synthetic
+synthetic-005,1,1,12.47,511,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-005,1,1,21.28,1342,tawook sandwich; shawarma djej,Lebanon,dinner,synthetic
+synthetic-005,1,1,16.52,90,mouz,Lebanon,snack,synthetic
+synthetic-005,1,1,16.43,282,nuts,Lebanon,snack,synthetic
+synthetic-005,2,2,14.13,451,warak enab,Lebanon,lunch,synthetic
+synthetic-005,2,2,22.45,265,tabbouleh,Lebanon,dinner,synthetic
+synthetic-005,2,2,18.5,219,maamoul,Lebanon,snack,synthetic
+synthetic-005,3,3,12.98,483,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-005,3,3,21.6,658,pizza,Lebanon,dinner,synthetic
+synthetic-005,3,3,11.37,375,ka3ke,Lebanon,snack,synthetic
+synthetic-005,3,3,21.77,43,ahwe,Lebanon,snack,synthetic
+synthetic-005,4,4,7.25,561,fatteh; ahwe,Lebanon,breakfast,synthetic
+synthetic-005,4,4,12.65,1071,riz w djej; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-005,5,5,14.23,671,warak enab; fattoush,Lebanon,lunch,synthetic
+synthetic-005,5,5,21.53,434,salata; fattoush,Lebanon,dinner,synthetic
+synthetic-005,6,6,9.89,299,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-005,6,6,13.39,579,bamia w riz,Lebanon,lunch,synthetic
+synthetic-005,6,6,22.33,1751,pizza; burger,Lebanon,dinner,synthetic
+synthetic-005,6,6,22.85,233,maamoul,Lebanon,snack,synthetic
+synthetic-005,7,0,8.48,367,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-005,7,0,12.53,1289,shish barak; bamia w riz,Lebanon,lunch,synthetic
+synthetic-005,7,0,13.04,97,mouz,Lebanon,snack,synthetic
+synthetic-005,8,1,8.53,673,foul; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-005,8,1,12.93,620,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-005,8,1,21.79,660,pizza,Lebanon,dinner,synthetic
+synthetic-005,8,1,11.38,203,nuts,Lebanon,snack,synthetic
+synthetic-005,9,2,7.58,654,labneh w khebez; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-005,9,2,12.87,239,fattoush,Lebanon,lunch,synthetic
+synthetic-005,9,2,21.0,556,labneh w khebez; fattoush,Lebanon,dinner,synthetic
+synthetic-005,10,3,14.16,585,warak enab,Lebanon,lunch,synthetic
+synthetic-005,10,3,21.86,282,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-005,11,4,8.21,852,fatteh; ka3ke,Lebanon,breakfast,synthetic
+synthetic-005,11,4,13.59,612,mjadra,Lebanon,lunch,synthetic
+synthetic-005,11,4,16.61,105,mouz,Lebanon,snack,synthetic
+synthetic-005,12,5,8.77,388,ahwe; ka3ke,Lebanon,breakfast,synthetic
+synthetic-005,12,5,14.87,551,bamia w riz,Lebanon,lunch,synthetic
+synthetic-005,12,5,22.24,658,burger,Lebanon,dinner,synthetic
+synthetic-005,13,6,9.98,370,man2oushe zaatar; ahwe,Lebanon,breakfast,synthetic
+synthetic-005,13,6,13.26,563,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-005,13,6,22.15,833,pizza,Lebanon,dinner,synthetic
+synthetic-005,13,6,20.64,87,tfeha,Lebanon,snack,synthetic
+synthetic-005,14,0,12.87,521,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-005,14,0,11.26,47,ahwe,Lebanon,snack,synthetic
+synthetic-005,15,1,8.11,374,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-005,15,1,12.74,744,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-005,15,1,22.98,207,fattoush,Lebanon,dinner,synthetic
+synthetic-005,16,2,8.24,408,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-005,16,2,13.41,637,mjadra,Lebanon,lunch,synthetic
+synthetic-005,16,2,19.37,86,mouz,Lebanon,snack,synthetic
+synthetic-005,17,3,13.28,1415,riz w djej; mjadra,Lebanon,lunch,synthetic
+synthetic-005,18,4,11.95,263,fattoush,Lebanon,lunch,synthetic
+synthetic-005,18,4,21.79,679,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-005,19,5,12.64,665,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-005,19,5,20.92,291,tabbouleh,Lebanon,dinner,synthetic
+synthetic-005,19,5,20.68,256,ka3ke,Lebanon,snack,synthetic
+synthetic-005,20,6,11.14,426,foul,Lebanon,breakfast,synthetic
+synthetic-005,20,6,12.78,511,mjadra,Lebanon,lunch,synthetic
+synthetic-005,20,6,22.17,585,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-005,20,6,13.99,83,tfeha,Lebanon,snack,synthetic
+synthetic-005,21,0,7.83,353,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-005,21,0,12.83,520,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-005,21,0,21.47,809,burger,Lebanon,dinner,synthetic
+synthetic-005,22,1,12.03,520,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-005,22,1,21.33,520,tabbouleh; fattoush,Lebanon,dinner,synthetic
+synthetic-005,22,1,17.26,136,maamoul,Lebanon,snack,synthetic
+synthetic-005,22,1,12.06,361,ka3ke,Lebanon,snack,synthetic
+synthetic-005,23,2,8.77,570,fatteh,Lebanon,breakfast,synthetic
+synthetic-005,23,2,13.75,1187,riz w djej; mjadra,Lebanon,lunch,synthetic
+synthetic-005,23,2,18.27,152,chocolate,Lebanon,snack,synthetic
+synthetic-005,24,3,13.5,687,riz w djej,Lebanon,lunch,synthetic
+synthetic-005,24,3,22.19,1254,tawook sandwich; shawarma djej,Lebanon,dinner,synthetic
+synthetic-005,25,4,12.02,840,shish barak,Lebanon,lunch,synthetic
+synthetic-005,25,4,21.71,340,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-005,25,4,16.9,276,ka3ke,Lebanon,snack,synthetic
+synthetic-005,26,5,9.81,420,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-005,26,5,13.61,585,warak enab,Lebanon,lunch,synthetic
+synthetic-005,27,6,13.56,584,warak enab,Lebanon,lunch,synthetic
+synthetic-005,27,6,20.79,715,man2oushe zaatar; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-005,27,6,13.03,12,ahwe,Lebanon,snack,synthetic
+synthetic-006,0,0,7.5,394,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-006,0,0,14.98,644,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-006,0,0,21.27,268,tabbouleh,Lebanon,dinner,synthetic
+synthetic-006,0,0,11.17,42,ahwe,Lebanon,snack,synthetic
+synthetic-006,1,1,7.91,278,ka3ke; ahwe,Lebanon,breakfast,synthetic
+synthetic-006,1,1,14.38,567,warak enab,Lebanon,lunch,synthetic
+synthetic-006,1,1,20.06,887,labneh w khebez; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-006,1,1,10.32,257,nuts,Lebanon,snack,synthetic
+synthetic-006,2,2,7.62,762,bayd w khebez; ka3ke,Lebanon,breakfast,synthetic
+synthetic-006,2,2,15.18,763,mjadra; fattoush,Lebanon,lunch,synthetic
+synthetic-006,2,2,19.65,1448,burger; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-006,3,3,14.9,734,kousa mehshi; fattoush,Lebanon,lunch,synthetic
+synthetic-006,3,3,19.46,169,nuts,Lebanon,snack,synthetic
+synthetic-006,4,4,9.33,487,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-006,4,4,15.51,731,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-006,4,4,20.16,735,pizza,Lebanon,dinner,synthetic
+synthetic-006,4,4,16.29,85,mouz,Lebanon,snack,synthetic
+synthetic-006,5,5,15.69,1233,mloukhieh w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-006,5,5,20.06,316,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-006,5,5,12.0,157,chocolate,Lebanon,snack,synthetic
+synthetic-006,6,6,9.21,356,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-006,6,6,15.66,705,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-006,6,6,21.25,599,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-006,7,0,8.75,281,ka3ke,Lebanon,breakfast,synthetic
+synthetic-006,7,0,15.72,575,shish barak,Lebanon,lunch,synthetic
+synthetic-006,7,0,20.93,296,chocolate,Lebanon,snack,synthetic
+synthetic-006,8,1,8.0,471,fatteh,Lebanon,breakfast,synthetic
+synthetic-006,8,1,14.71,567,riz w djej,Lebanon,lunch,synthetic
+synthetic-006,8,1,20.44,632,tabbouleh; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-006,8,1,12.9,365,knefe,Lebanon,snack,synthetic
+synthetic-006,9,2,14.47,1230,bamia w riz; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-006,9,2,18.97,224,salata,Lebanon,dinner,synthetic
+synthetic-006,10,3,15.23,741,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-006,10,3,20.11,515,man2oushe zaatar; tabbouleh,Lebanon,dinner,synthetic
+synthetic-006,10,3,12.96,211,nuts,Lebanon,snack,synthetic
+synthetic-006,10,3,22.09,264,ka3ke,Lebanon,snack,synthetic
+synthetic-006,11,4,8.7,381,foul,Lebanon,breakfast,synthetic
+synthetic-006,11,4,15.18,1260,kousa mehshi; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-006,11,4,21.93,564,fattoush; tabbouleh,Lebanon,dinner,synthetic
+synthetic-006,12,5,14.9,1513,mloukhieh w riz; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-006,13,6,16.51,186,fattoush,Lebanon,lunch,synthetic
+synthetic-006,13,6,10.8,113,mouz,Lebanon,snack,synthetic
+synthetic-006,14,0,8.82,482,fatteh,Lebanon,breakfast,synthetic
+synthetic-006,14,0,15.91,773,riz w djej,Lebanon,lunch,synthetic
+synthetic-006,14,0,19.7,1132,pizza; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-006,15,1,8.16,796,man2oushe zaatar; ka3ke,Lebanon,breakfast,synthetic
+synthetic-006,15,1,16.18,1325,kebbe bel saynieh; riz w djej,Lebanon,lunch,synthetic
+synthetic-006,15,1,20.22,1255,tawook sandwich; pizza,Lebanon,dinner,synthetic
+synthetic-006,15,1,11.72,95,mouz,Lebanon,snack,synthetic
+synthetic-006,16,2,15.79,627,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-006,16,2,21.21,842,tawook sandwich; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-006,16,2,16.03,63,tfeha,Lebanon,snack,synthetic
+synthetic-006,17,3,14.96,662,mjadra,Lebanon,lunch,synthetic
+synthetic-006,17,3,20.56,191,tabbouleh,Lebanon,dinner,synthetic
+synthetic-006,17,3,14.74,368,knefe,Lebanon,snack,synthetic
+synthetic-006,18,4,7.46,293,ka3ke,Lebanon,breakfast,synthetic
+synthetic-006,18,4,22.85,161,maamoul,Lebanon,snack,synthetic
+synthetic-006,19,5,10.29,361,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-006,19,5,16.27,551,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-006,19,5,19.64,198,tabbouleh,Lebanon,dinner,synthetic
+synthetic-006,20,6,15.23,496,warak enab,Lebanon,lunch,synthetic
+synthetic-006,20,6,19.25,869,pizza; fattoush,Lebanon,dinner,synthetic
+synthetic-006,20,6,13.21,87,tfeha,Lebanon,snack,synthetic
+synthetic-006,21,0,15.0,750,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-006,21,0,19.63,659,pizza,Lebanon,dinner,synthetic
+synthetic-006,22,1,15.29,447,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-006,22,1,19.79,634,shawarma djej,Lebanon,dinner,synthetic
+synthetic-006,22,1,15.23,469,knefe,Lebanon,snack,synthetic
+synthetic-006,22,1,15.01,307,ka3ke,Lebanon,snack,synthetic
+synthetic-006,23,2,7.75,441,foul,Lebanon,breakfast,synthetic
+synthetic-006,23,2,15.15,559,warak enab,Lebanon,lunch,synthetic
+synthetic-006,23,2,20.91,241,maamoul,Lebanon,snack,synthetic
+synthetic-006,24,3,7.71,708,labneh w khebez; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-006,24,3,14.17,598,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-006,24,3,20.79,716,shawarma djej,Lebanon,dinner,synthetic
+synthetic-006,25,4,15.43,549,mjadra,Lebanon,lunch,synthetic
+synthetic-006,25,4,13.48,203,maamoul,Lebanon,snack,synthetic
+synthetic-006,25,4,22.3,367,ka3ke,Lebanon,snack,synthetic
+synthetic-006,26,5,9.15,287,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-006,26,5,19.21,719,tawook sandwich; salata,Lebanon,dinner,synthetic
+synthetic-006,27,6,8.87,344,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-006,27,6,16.15,386,warak enab,Lebanon,lunch,synthetic
+synthetic-006,27,6,19.87,1421,burger; shawarma djej,Lebanon,dinner,synthetic
+synthetic-006,27,6,17.72,162,nuts,Lebanon,snack,synthetic
+synthetic-007,0,0,8.63,586,fatteh,Lebanon,breakfast,synthetic
+synthetic-007,0,0,15.0,172,fattoush,Lebanon,lunch,synthetic
+synthetic-007,0,0,22.0,708,pizza,Lebanon,dinner,synthetic
+synthetic-007,0,0,20.45,244,maamoul,Lebanon,snack,synthetic
+synthetic-007,1,1,8.46,384,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-007,1,1,14.89,1250,kebbe bel saynieh; riz w djej,Lebanon,lunch,synthetic
+synthetic-007,1,1,21.7,158,tabbouleh,Lebanon,dinner,synthetic
+synthetic-007,1,1,19.58,362,knefe,Lebanon,snack,synthetic
+synthetic-007,2,2,9.11,375,ka3ke,Lebanon,breakfast,synthetic
+synthetic-007,2,2,14.56,1642,shish barak; riz w djej,Lebanon,lunch,synthetic
+synthetic-007,2,2,21.51,507,man2oushe zaatar; salata,Lebanon,dinner,synthetic
+synthetic-007,3,3,8.47,352,foul,Lebanon,breakfast,synthetic
+synthetic-007,3,3,14.99,481,warak enab,Lebanon,lunch,synthetic
+synthetic-007,3,3,22.02,742,shawarma djej,Lebanon,dinner,synthetic
+synthetic-007,3,3,20.53,194,chocolate,Lebanon,snack,synthetic
+synthetic-007,3,3,12.89,74,tfeha,Lebanon,snack,synthetic
+synthetic-007,4,4,9.72,24,ahwe,Lebanon,breakfast,synthetic
+synthetic-007,4,4,15.1,975,bamia w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-007,4,4,21.14,195,salata,Lebanon,dinner,synthetic
+synthetic-007,4,4,16.2,326,ka3ke,Lebanon,snack,synthetic
+synthetic-007,5,5,10.55,920,fatteh; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-007,5,5,15.7,706,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-007,5,5,22.65,583,man2oushe zaatar; fattoush,Lebanon,dinner,synthetic
+synthetic-007,5,5,13.53,316,ka3ke,Lebanon,snack,synthetic
+synthetic-007,6,6,8.27,406,ahwe; ka3ke,Lebanon,breakfast,synthetic
+synthetic-007,6,6,14.67,835,riz w djej,Lebanon,lunch,synthetic
+synthetic-007,6,6,22.3,274,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-007,7,0,8.15,307,ka3ke,Lebanon,breakfast,synthetic
+synthetic-007,7,0,13.86,1278,fasolia w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-007,7,0,21.18,366,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-007,7,0,18.83,368,ka3ke,Lebanon,snack,synthetic
+synthetic-007,8,1,7.28,751,fatteh; foul,Lebanon,breakfast,synthetic
+synthetic-007,8,1,14.46,675,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-007,8,1,23.07,673,pizza,Lebanon,dinner,synthetic
+synthetic-007,8,1,11.62,60,ahwe,Lebanon,snack,synthetic
+synthetic-007,8,1,19.19,170,chocolate,Lebanon,snack,synthetic
+synthetic-007,9,2,9.37,375,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-007,9,2,15.26,772,riz w djej,Lebanon,lunch,synthetic
+synthetic-007,9,2,12.83,223,maamoul,Lebanon,snack,synthetic
+synthetic-007,10,3,8.69,304,foul,Lebanon,breakfast,synthetic
+synthetic-007,10,3,14.19,1291,kebbe bel saynieh; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-007,11,4,8.5,516,fatteh,Lebanon,breakfast,synthetic
+synthetic-007,11,4,15.21,797,bamia w riz; fattoush,Lebanon,lunch,synthetic
+synthetic-007,11,4,21.98,666,fattoush; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-007,12,5,10.29,872,man2oushe zaatar; fatteh,Lebanon,breakfast,synthetic
+synthetic-007,12,5,15.67,582,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-007,12,5,22.37,1507,shawarma djej; burger,Lebanon,dinner,synthetic
+synthetic-007,13,6,12.24,456,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-007,13,6,16.12,381,warak enab,Lebanon,lunch,synthetic
+synthetic-007,13,6,22.14,994,labneh w khebez; pizza,Lebanon,dinner,synthetic
+synthetic-007,14,0,8.19,480,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-007,14,0,14.43,701,fattoush; mjadra,Lebanon,lunch,synthetic
+synthetic-007,14,0,21.62,701,pizza,Lebanon,dinner,synthetic
+synthetic-007,15,1,9.68,18,ahwe,Lebanon,breakfast,synthetic
+synthetic-007,15,1,15.95,1070,shish barak; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-007,15,1,21.63,682,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-007,15,1,13.99,116,mouz,Lebanon,snack,synthetic
+synthetic-007,16,2,7.62,416,foul,Lebanon,breakfast,synthetic
+synthetic-007,16,2,15.22,618,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-007,17,3,15.7,667,mjadra,Lebanon,lunch,synthetic
+synthetic-007,17,3,21.21,570,shawarma djej,Lebanon,dinner,synthetic
+synthetic-007,17,3,15.75,234,chocolate,Lebanon,snack,synthetic
+synthetic-007,18,4,8.96,498,fatteh,Lebanon,breakfast,synthetic
+synthetic-007,18,4,15.09,1013,shish barak; warak enab,Lebanon,lunch,synthetic
+synthetic-007,18,4,21.92,581,shawarma djej,Lebanon,dinner,synthetic
+synthetic-007,18,4,15.4,106,mouz,Lebanon,snack,synthetic
+synthetic-007,19,5,9.83,702,labneh w khebez; foul,Lebanon,breakfast,synthetic
+synthetic-007,19,5,14.91,573,shish barak,Lebanon,lunch,synthetic
+synthetic-007,19,5,22.41,330,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-007,19,5,18.25,93,tfeha,Lebanon,snack,synthetic
+synthetic-007,20,6,11.27,27,ahwe,Lebanon,breakfast,synthetic
+synthetic-007,20,6,15.66,1399,warak enab; riz w djej,Lebanon,lunch,synthetic
+synthetic-007,20,6,21.59,969,shawarma djej; salata,Lebanon,dinner,synthetic
+synthetic-007,20,6,11.29,476,knefe,Lebanon,snack,synthetic
+synthetic-007,20,6,18.93,169,chocolate,Lebanon,snack,synthetic
+synthetic-007,21,0,9.46,467,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-007,21,0,15.16,264,fattoush,Lebanon,lunch,synthetic
+synthetic-007,21,0,22.56,828,pizza,Lebanon,dinner,synthetic
+synthetic-007,21,0,18.68,12,ahwe,Lebanon,snack,synthetic
+synthetic-007,21,0,15.44,540,knefe,Lebanon,snack,synthetic
+synthetic-007,22,1,8.73,753,foul; ka3ke,Lebanon,breakfast,synthetic
+synthetic-007,22,1,15.3,614,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-007,22,1,22.54,443,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-007,22,1,18.61,533,knefe,Lebanon,snack,synthetic
+synthetic-007,22,1,22.02,50,ahwe,Lebanon,snack,synthetic
+synthetic-007,23,2,9.25,361,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-007,23,2,15.96,621,shish barak,Lebanon,lunch,synthetic
+synthetic-007,23,2,21.75,1286,burger; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-007,23,2,17.39,198,nuts,Lebanon,snack,synthetic
+synthetic-007,24,3,8.94,450,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-007,24,3,14.9,784,shish barak,Lebanon,lunch,synthetic
+synthetic-007,24,3,11.45,277,chocolate,Lebanon,snack,synthetic
+synthetic-007,25,4,14.46,785,fattoush; riz w djej,Lebanon,lunch,synthetic
+synthetic-007,25,4,22.12,429,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-007,25,4,20.54,227,maamoul,Lebanon,snack,synthetic
+synthetic-007,25,4,22.29,220,nuts,Lebanon,snack,synthetic
+synthetic-007,26,5,10.37,351,foul,Lebanon,breakfast,synthetic
+synthetic-007,26,5,15.44,224,fattoush,Lebanon,lunch,synthetic
+synthetic-007,26,5,20.88,623,man2oushe zaatar; fattoush,Lebanon,dinner,synthetic
+synthetic-007,26,5,14.04,50,ahwe,Lebanon,snack,synthetic
+synthetic-007,26,5,19.47,102,mouz,Lebanon,snack,synthetic
+synthetic-007,27,6,9.36,356,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-007,27,6,15.54,577,riz w djej,Lebanon,lunch,synthetic
+synthetic-007,27,6,21.03,827,shawarma djej; tabbouleh,Lebanon,dinner,synthetic
+synthetic-007,27,6,13.86,314,ka3ke,Lebanon,snack,synthetic
+synthetic-007,27,6,21.44,165,chocolate,Lebanon,snack,synthetic
+synthetic-008,0,0,14.5,1432,fasolia w riz; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-008,0,0,20.52,900,burger,Lebanon,dinner,synthetic
+synthetic-008,0,0,15.25,40,ahwe,Lebanon,snack,synthetic
+synthetic-008,0,0,16.9,60,tfeha,Lebanon,snack,synthetic
+synthetic-008,1,1,9.06,724,foul; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-008,1,1,13.16,588,riz w djej,Lebanon,lunch,synthetic
+synthetic-008,1,1,21.54,281,fattoush,Lebanon,dinner,synthetic
+synthetic-008,1,1,20.19,104,mouz,Lebanon,snack,synthetic
+synthetic-008,2,2,14.72,629,shish barak,Lebanon,lunch,synthetic
+synthetic-008,2,2,22.1,232,fattoush,Lebanon,dinner,synthetic
+synthetic-008,3,3,9.72,753,ka3ke; fatteh,Lebanon,breakfast,synthetic
+synthetic-008,3,3,14.07,1046,mjadra; bamia w riz,Lebanon,lunch,synthetic
+synthetic-008,3,3,20.89,851,salata; burger,Lebanon,dinner,synthetic
+synthetic-008,3,3,17.43,204,nuts,Lebanon,snack,synthetic
+synthetic-008,3,3,10.98,26,ahwe,Lebanon,snack,synthetic
+synthetic-008,4,4,6.25,364,ka3ke,Lebanon,breakfast,synthetic
+synthetic-008,4,4,13.29,212,fattoush,Lebanon,lunch,synthetic
+synthetic-008,4,4,22.26,397,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-008,5,5,8.31,382,ahwe; foul,Lebanon,breakfast,synthetic
+synthetic-008,5,5,13.69,1184,mloukhieh w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-008,5,5,21.54,287,fattoush,Lebanon,dinner,synthetic
+synthetic-008,5,5,21.1,100,tfeha,Lebanon,snack,synthetic
+synthetic-008,5,5,15.06,93,mouz,Lebanon,snack,synthetic
+synthetic-008,6,6,9.78,256,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-008,6,6,14.39,409,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-008,6,6,20.62,463,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-008,6,6,18.73,214,chocolate,Lebanon,snack,synthetic
+synthetic-008,7,0,8.32,330,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-008,7,0,13.7,1260,kebbe bel saynieh; mjadra,Lebanon,lunch,synthetic
+synthetic-008,7,0,15.85,102,mouz,Lebanon,snack,synthetic
+synthetic-008,8,1,9.26,776,man2oushe zaatar; foul,Lebanon,breakfast,synthetic
+synthetic-008,8,1,13.64,750,riz w djej,Lebanon,lunch,synthetic
+synthetic-008,8,1,21.67,571,labneh w khebez; fattoush,Lebanon,dinner,synthetic
+synthetic-008,8,1,15.15,95,tfeha,Lebanon,snack,synthetic
+synthetic-008,9,2,7.94,870,ka3ke; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-008,9,2,13.43,850,riz w djej; fattoush,Lebanon,lunch,synthetic
+synthetic-008,9,2,22.78,299,ka3ke,Lebanon,snack,synthetic
+synthetic-008,9,2,14.11,91,mouz,Lebanon,snack,synthetic
+synthetic-008,10,3,8.59,414,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-008,10,3,11.61,797,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-008,10,3,16.23,434,knefe,Lebanon,snack,synthetic
+synthetic-008,10,3,17.42,13,ahwe,Lebanon,snack,synthetic
+synthetic-008,11,4,8.99,330,ka3ke,Lebanon,breakfast,synthetic
+synthetic-008,11,4,13.93,552,riz w djej,Lebanon,lunch,synthetic
+synthetic-008,11,4,20.76,206,tabbouleh,Lebanon,dinner,synthetic
+synthetic-008,11,4,19.36,190,maamoul,Lebanon,snack,synthetic
+synthetic-008,12,5,10.13,394,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-008,12,5,14.8,890,fattoush; mjadra,Lebanon,lunch,synthetic
+synthetic-008,12,5,21.14,150,salata,Lebanon,dinner,synthetic
+synthetic-008,12,5,20.46,269,ka3ke,Lebanon,snack,synthetic
+synthetic-008,13,6,9.2,539,fatteh,Lebanon,breakfast,synthetic
+synthetic-008,13,6,13.3,1487,shish barak; riz w djej,Lebanon,lunch,synthetic
+synthetic-008,13,6,20.63,284,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-008,14,0,8.0,15,ahwe,Lebanon,breakfast,synthetic
+synthetic-008,14,0,12.71,294,fattoush,Lebanon,lunch,synthetic
+synthetic-008,14,0,21.37,861,fattoush; pizza,Lebanon,dinner,synthetic
+synthetic-008,14,0,19.24,274,nuts,Lebanon,snack,synthetic
+synthetic-008,14,0,20.22,166,nuts,Lebanon,snack,synthetic
+synthetic-008,15,1,7.34,276,ka3ke,Lebanon,breakfast,synthetic
+synthetic-008,15,1,13.6,1352,bamia w riz; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-008,15,1,20.19,245,salata,Lebanon,dinner,synthetic
+synthetic-008,16,2,9.58,390,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-008,16,2,12.98,796,shish barak,Lebanon,lunch,synthetic
+synthetic-008,16,2,20.29,917,shawarma djej; fattoush,Lebanon,dinner,synthetic
+synthetic-008,16,2,13.4,169,nuts,Lebanon,snack,synthetic
+synthetic-008,16,2,23.13,304,ka3ke,Lebanon,snack,synthetic
+synthetic-008,17,3,8.99,35,ahwe,Lebanon,breakfast,synthetic
+synthetic-008,17,3,12.8,191,fattoush,Lebanon,lunch,synthetic
+synthetic-008,17,3,20.85,1196,burger; shawarma djej,Lebanon,dinner,synthetic
+synthetic-008,18,4,8.89,316,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-008,18,4,12.27,695,bamia w riz,Lebanon,lunch,synthetic
+synthetic-008,19,5,9.95,43,ahwe,Lebanon,breakfast,synthetic
+synthetic-008,19,5,15.05,637,shish barak,Lebanon,lunch,synthetic
+synthetic-008,19,5,20.9,857,burger,Lebanon,dinner,synthetic
+synthetic-008,19,5,22.79,299,chocolate,Lebanon,snack,synthetic
+synthetic-008,20,6,9.97,354,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-008,20,6,15.36,670,bamia w riz,Lebanon,lunch,synthetic
+synthetic-008,20,6,21.26,1034,burger; fattoush,Lebanon,dinner,synthetic
+synthetic-008,20,6,10.93,271,chocolate,Lebanon,snack,synthetic
+synthetic-008,20,6,15.11,94,tfeha,Lebanon,snack,synthetic
+synthetic-008,21,0,9.21,901,bayd w khebez; fatteh,Lebanon,breakfast,synthetic
+synthetic-008,21,0,14.39,559,bamia w riz,Lebanon,lunch,synthetic
+synthetic-008,21,0,22.08,993,pizza,Lebanon,dinner,synthetic
+synthetic-008,22,1,8.65,553,fatteh,Lebanon,breakfast,synthetic
+synthetic-008,22,1,12.66,899,warak enab; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-008,22,1,21.69,1217,shawarma djej; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-008,22,1,20.34,172,maamoul,Lebanon,snack,synthetic
+synthetic-008,23,2,8.79,949,bayd w khebez; fatteh,Lebanon,breakfast,synthetic
+synthetic-008,23,2,14.31,543,warak enab,Lebanon,lunch,synthetic
+synthetic-008,23,2,22.22,832,burger,Lebanon,dinner,synthetic
+synthetic-008,23,2,13.53,395,knefe,Lebanon,snack,synthetic
+synthetic-008,24,3,8.35,352,foul; ahwe,Lebanon,breakfast,synthetic
+synthetic-008,24,3,14.34,552,bamia w riz,Lebanon,lunch,synthetic
+synthetic-008,24,3,21.07,113,salata,Lebanon,dinner,synthetic
+synthetic-008,25,4,7.47,270,ka3ke,Lebanon,breakfast,synthetic
+synthetic-008,25,4,14.07,1212,kebbe bel saynieh; warak enab,Lebanon,lunch,synthetic
+synthetic-008,25,4,15.88,264,ka3ke,Lebanon,snack,synthetic
+synthetic-008,25,4,10.87,276,chocolate,Lebanon,snack,synthetic
+synthetic-008,26,5,10.28,915,foul; fatteh,Lebanon,breakfast,synthetic
+synthetic-008,26,5,14.43,461,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-008,26,5,21.14,764,shawarma djej; fattoush,Lebanon,dinner,synthetic
+synthetic-008,27,6,9.35,882,fatteh; ka3ke,Lebanon,breakfast,synthetic
+synthetic-008,27,6,13.8,557,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-008,27,6,21.66,1147,tabbouleh; pizza,Lebanon,dinner,synthetic
+synthetic-009,0,0,6.25,54,ahwe,Lebanon,breakfast,synthetic
+synthetic-009,0,0,13.4,646,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-009,0,0,21.63,900,pizza,Lebanon,dinner,synthetic
+synthetic-009,0,0,13.38,90,tfeha,Lebanon,snack,synthetic
+synthetic-009,0,0,15.98,96,mouz,Lebanon,snack,synthetic
+synthetic-009,1,1,13.21,587,bamia w riz,Lebanon,lunch,synthetic
+synthetic-009,1,1,20.31,313,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-009,1,1,15.57,273,ka3ke,Lebanon,snack,synthetic
+synthetic-009,2,2,6.1,371,foul; ahwe,Lebanon,breakfast,synthetic
+synthetic-009,2,2,13.29,1163,mloukhieh w riz; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-009,2,2,20.57,241,tabbouleh,Lebanon,dinner,synthetic
+synthetic-009,2,2,13.63,177,chocolate,Lebanon,snack,synthetic
+synthetic-009,2,2,22.79,85,mouz,Lebanon,snack,synthetic
+synthetic-009,3,3,6.97,330,ka3ke,Lebanon,breakfast,synthetic
+synthetic-009,3,3,13.52,220,fattoush,Lebanon,lunch,synthetic
+synthetic-009,3,3,19.89,280,fattoush,Lebanon,dinner,synthetic
+synthetic-009,4,4,14.62,538,bamia w riz,Lebanon,lunch,synthetic
+synthetic-009,4,4,21.18,267,fattoush,Lebanon,dinner,synthetic
+synthetic-009,4,4,22.69,113,mouz,Lebanon,snack,synthetic
+synthetic-009,5,5,8.24,390,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-009,5,5,14.83,637,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-009,5,5,14.88,506,knefe,Lebanon,snack,synthetic
+synthetic-009,6,6,6.99,325,foul,Lebanon,breakfast,synthetic
+synthetic-009,6,6,14.51,1363,fasolia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-009,6,6,20.6,187,tabbouleh,Lebanon,dinner,synthetic
+synthetic-009,6,6,12.43,271,chocolate,Lebanon,snack,synthetic
+synthetic-009,7,0,7.04,464,fatteh,Lebanon,breakfast,synthetic
+synthetic-009,7,0,14.8,801,fattoush; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-009,7,0,20.73,835,fattoush; shawarma djej,Lebanon,dinner,synthetic
+synthetic-009,7,0,17.21,511,knefe,Lebanon,snack,synthetic
+synthetic-009,7,0,14.26,108,mouz,Lebanon,snack,synthetic
+synthetic-009,8,1,5.32,1013,foul; fatteh,Lebanon,breakfast,synthetic
+synthetic-009,8,1,12.99,1395,bamia w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-009,8,1,20.36,430,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-009,8,1,21.71,548,knefe,Lebanon,snack,synthetic
+synthetic-009,9,2,7.11,357,ka3ke,Lebanon,breakfast,synthetic
+synthetic-009,9,2,13.21,538,fattoush; warak enab,Lebanon,lunch,synthetic
+synthetic-009,9,2,21.73,358,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-009,10,3,12.88,283,fattoush,Lebanon,lunch,synthetic
+synthetic-009,10,3,20.33,635,burger,Lebanon,dinner,synthetic
+synthetic-009,10,3,20.54,155,chocolate,Lebanon,snack,synthetic
+synthetic-009,11,4,13.39,376,warak enab,Lebanon,lunch,synthetic
+synthetic-009,11,4,19.6,689,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-009,12,5,7.06,558,fatteh,Lebanon,breakfast,synthetic
+synthetic-009,12,5,14.66,617,mjadra,Lebanon,lunch,synthetic
+synthetic-009,13,6,7.95,391,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-009,13,6,13.18,789,shish barak,Lebanon,lunch,synthetic
+synthetic-009,13,6,21.67,1241,labneh w khebez; pizza,Lebanon,dinner,synthetic
+synthetic-009,14,0,7.12,911,fatteh; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-009,14,0,13.43,563,mjadra,Lebanon,lunch,synthetic
+synthetic-009,14,0,19.33,405,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-009,14,0,17.07,289,ka3ke,Lebanon,snack,synthetic
+synthetic-009,15,1,21.14,855,pizza; salata,Lebanon,dinner,synthetic
+synthetic-009,15,1,17.22,194,maamoul,Lebanon,snack,synthetic
+synthetic-009,16,2,5.99,396,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-009,16,2,13.98,520,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-009,16,2,22.11,282,tabbouleh,Lebanon,dinner,synthetic
+synthetic-009,16,2,15.33,322,ka3ke,Lebanon,snack,synthetic
+synthetic-009,17,3,6.61,17,ahwe,Lebanon,breakfast,synthetic
+synthetic-009,17,3,13.68,577,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-009,17,3,20.99,105,salata,Lebanon,dinner,synthetic
+synthetic-009,17,3,18.34,176,chocolate,Lebanon,snack,synthetic
+synthetic-009,18,4,13.69,675,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-009,18,4,21.07,377,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-009,19,5,8.03,598,fatteh,Lebanon,breakfast,synthetic
+synthetic-009,19,5,13.29,589,mjadra,Lebanon,lunch,synthetic
+synthetic-009,19,5,22.25,199,fattoush,Lebanon,dinner,synthetic
+synthetic-009,20,6,9.91,417,foul,Lebanon,breakfast,synthetic
+synthetic-009,20,6,14.09,1123,mjadra; bamia w riz,Lebanon,lunch,synthetic
+synthetic-009,20,6,20.91,898,burger,Lebanon,dinner,synthetic
+synthetic-009,20,6,13.34,332,ka3ke,Lebanon,snack,synthetic
+synthetic-009,21,0,12.76,627,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-009,21,0,20.43,178,tabbouleh,Lebanon,dinner,synthetic
+synthetic-009,21,0,18.62,261,nuts,Lebanon,snack,synthetic
+synthetic-009,22,1,6.4,49,ahwe,Lebanon,breakfast,synthetic
+synthetic-009,22,1,14.34,1058,riz w djej; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-009,22,1,21.61,646,pizza,Lebanon,dinner,synthetic
+synthetic-009,23,2,6.53,338,ka3ke,Lebanon,breakfast,synthetic
+synthetic-009,23,2,13.19,510,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-009,23,2,20.52,982,burger; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-009,23,2,20.68,91,tfeha,Lebanon,snack,synthetic
+synthetic-009,23,2,11.7,493,knefe,Lebanon,snack,synthetic
+synthetic-009,24,3,13.76,1288,bamia w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-009,24,3,21.02,751,pizza,Lebanon,dinner,synthetic
+synthetic-009,24,3,13.72,343,ka3ke,Lebanon,snack,synthetic
+synthetic-009,25,4,7.11,266,ka3ke,Lebanon,breakfast,synthetic
+synthetic-009,25,4,13.29,982,bamia w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-009,25,4,19.32,1135,pizza; fattoush,Lebanon,dinner,synthetic
+synthetic-009,25,4,21.57,31,ahwe,Lebanon,snack,synthetic
+synthetic-009,25,4,20.48,12,ahwe,Lebanon,snack,synthetic
+synthetic-009,26,5,14.34,574,mjadra,Lebanon,lunch,synthetic
+synthetic-009,27,6,20.9,956,labneh w khebez; shawarma djej,Lebanon,dinner,synthetic
+synthetic-009,27,6,18.88,80,mouz,Lebanon,snack,synthetic
+synthetic-010,0,0,9.96,419,fatteh,Lebanon,breakfast,synthetic
+synthetic-010,0,0,13.25,474,bamia w riz,Lebanon,lunch,synthetic
+synthetic-010,0,0,19.98,286,tabbouleh,Lebanon,dinner,synthetic
+synthetic-010,0,0,13.59,168,maamoul,Lebanon,snack,synthetic
+synthetic-010,0,0,10.55,284,nuts,Lebanon,snack,synthetic
+synthetic-010,1,1,10.1,416,ka3ke; ahwe,Lebanon,breakfast,synthetic
+synthetic-010,1,1,12.69,1044,warak enab; mjadra,Lebanon,lunch,synthetic
+synthetic-010,1,1,20.41,202,salata,Lebanon,dinner,synthetic
+synthetic-010,2,2,7.97,382,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-010,2,2,12.56,1155,mloukhieh w riz; bamia w riz,Lebanon,lunch,synthetic
+synthetic-010,2,2,21.45,779,labneh w khebez; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-010,2,2,21.41,120,maamoul,Lebanon,snack,synthetic
+synthetic-010,3,3,8.78,380,foul,Lebanon,breakfast,synthetic
+synthetic-010,3,3,11.32,735,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-010,3,3,20.48,283,salata; fattoush,Lebanon,dinner,synthetic
+synthetic-010,3,3,10.09,441,knefe,Lebanon,snack,synthetic
+synthetic-010,4,4,13.52,205,fattoush,Lebanon,lunch,synthetic
+synthetic-010,4,4,21.27,1075,tawook sandwich; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-010,4,4,11.24,274,chocolate,Lebanon,snack,synthetic
+synthetic-010,5,5,11.58,361,ka3ke,Lebanon,breakfast,synthetic
+synthetic-010,5,5,13.51,672,mjadra,Lebanon,lunch,synthetic
+synthetic-010,5,5,20.68,824,shawarma djej,Lebanon,dinner,synthetic
+synthetic-010,5,5,15.15,133,maamoul,Lebanon,snack,synthetic
+synthetic-010,5,5,20.53,260,ka3ke,Lebanon,snack,synthetic
+synthetic-010,6,6,15.1,679,fattoush; bamia w riz,Lebanon,lunch,synthetic
+synthetic-010,6,6,20.9,350,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-010,6,6,23.11,183,chocolate,Lebanon,snack,synthetic
+synthetic-010,7,0,13.14,1089,riz w djej; fattoush,Lebanon,lunch,synthetic
+synthetic-010,7,0,20.21,802,pizza,Lebanon,dinner,synthetic
+synthetic-010,7,0,16.77,293,nuts,Lebanon,snack,synthetic
+synthetic-010,8,1,9.13,863,man2oushe jebne; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-010,8,1,14.61,448,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-010,8,1,21.26,306,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-010,8,1,19.24,293,ka3ke,Lebanon,snack,synthetic
+synthetic-010,9,2,8.92,649,ka3ke; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-010,9,2,13.66,1222,kebbe bel saynieh; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-010,9,2,21.97,328,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-010,10,3,13.88,186,fattoush,Lebanon,lunch,synthetic
+synthetic-010,10,3,20.7,1687,shawarma djej; burger,Lebanon,dinner,synthetic
+synthetic-010,10,3,17.06,76,tfeha,Lebanon,snack,synthetic
+synthetic-010,10,3,13.49,165,chocolate,Lebanon,snack,synthetic
+synthetic-010,11,4,13.04,519,warak enab,Lebanon,lunch,synthetic
+synthetic-010,11,4,21.69,327,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-010,12,5,14.36,822,shish barak,Lebanon,lunch,synthetic
+synthetic-010,12,5,21.11,200,fattoush,Lebanon,dinner,synthetic
+synthetic-010,13,6,11.47,728,labneh w khebez; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-010,13,6,14.54,560,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-010,13,6,21.1,1013,labneh w khebez; shawarma djej,Lebanon,dinner,synthetic
+synthetic-010,13,6,14.12,95,tfeha,Lebanon,snack,synthetic
+synthetic-010,13,6,16.61,307,ka3ke,Lebanon,snack,synthetic
+synthetic-010,14,0,14.11,793,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-010,14,0,21.09,709,burger,Lebanon,dinner,synthetic
+synthetic-010,14,0,21.78,33,ahwe,Lebanon,snack,synthetic
+synthetic-010,14,0,19.27,202,chocolate,Lebanon,snack,synthetic
+synthetic-010,15,1,9.4,394,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-010,15,1,13.89,417,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-010,15,1,20.16,678,salata; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-010,16,2,7.9,997,fatteh; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-010,16,2,12.74,644,riz w djej,Lebanon,lunch,synthetic
+synthetic-010,16,2,14.1,99,tfeha,Lebanon,snack,synthetic
+synthetic-010,17,3,11.0,472,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-010,17,3,13.1,666,bamia w riz,Lebanon,lunch,synthetic
+synthetic-010,17,3,20.44,1093,pizza; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-010,18,4,10.46,668,foul; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-010,18,4,13.76,800,shish barak,Lebanon,lunch,synthetic
+synthetic-010,18,4,21.28,1181,man2oushe zaatar; pizza,Lebanon,dinner,synthetic
+synthetic-010,18,4,13.0,130,maamoul,Lebanon,snack,synthetic
+synthetic-010,19,5,10.84,842,man2oushe zaatar; fatteh,Lebanon,breakfast,synthetic
+synthetic-010,19,5,12.72,625,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-010,19,5,22.05,945,salata; burger,Lebanon,dinner,synthetic
+synthetic-010,19,5,18.02,132,maamoul,Lebanon,snack,synthetic
+synthetic-010,19,5,17.09,224,nuts,Lebanon,snack,synthetic
+synthetic-010,20,6,13.93,681,bamia w riz,Lebanon,lunch,synthetic
+synthetic-010,20,6,21.44,930,pizza,Lebanon,dinner,synthetic
+synthetic-010,20,6,18.28,373,knefe,Lebanon,snack,synthetic
+synthetic-010,21,0,10.29,416,foul,Lebanon,breakfast,synthetic
+synthetic-010,21,0,13.11,582,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-010,21,0,21.21,652,fattoush; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-010,21,0,10.34,512,knefe,Lebanon,snack,synthetic
+synthetic-010,22,1,14.07,547,bamia w riz,Lebanon,lunch,synthetic
+synthetic-010,22,1,20.94,235,fattoush,Lebanon,dinner,synthetic
+synthetic-010,23,2,8.48,479,fatteh,Lebanon,breakfast,synthetic
+synthetic-010,23,2,13.82,1172,shish barak; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-010,23,2,20.41,150,tabbouleh,Lebanon,dinner,synthetic
+synthetic-010,24,3,9.83,34,ahwe,Lebanon,breakfast,synthetic
+synthetic-010,24,3,12.83,590,shish barak,Lebanon,lunch,synthetic
+synthetic-010,24,3,22.18,1001,shawarma djej; tabbouleh,Lebanon,dinner,synthetic
+synthetic-010,25,4,9.34,484,fatteh,Lebanon,breakfast,synthetic
+synthetic-010,25,4,13.9,555,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-010,25,4,20.85,191,fattoush,Lebanon,dinner,synthetic
+synthetic-010,25,4,10.5,295,ka3ke,Lebanon,snack,synthetic
+synthetic-010,26,5,11.96,424,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-010,26,5,14.29,612,riz w djej,Lebanon,lunch,synthetic
+synthetic-010,26,5,20.37,789,labneh w khebez; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-010,27,6,12.13,936,fatteh; foul,Lebanon,breakfast,synthetic
+synthetic-010,27,6,14.9,597,bamia w riz,Lebanon,lunch,synthetic
+synthetic-010,27,6,21.75,721,man2oushe zaatar; fattoush,Lebanon,dinner,synthetic
+synthetic-010,27,6,23.33,476,knefe,Lebanon,snack,synthetic
+synthetic-010,27,6,16.53,209,chocolate,Lebanon,snack,synthetic
+synthetic-011,0,0,9.35,372,foul,Lebanon,breakfast,synthetic
+synthetic-011,0,0,15.44,528,mjadra,Lebanon,lunch,synthetic
+synthetic-011,0,0,19.05,240,salata,Lebanon,dinner,synthetic
+synthetic-011,1,1,9.4,336,ka3ke,Lebanon,breakfast,synthetic
+synthetic-011,1,1,18.89,752,pizza; salata,Lebanon,dinner,synthetic
+synthetic-011,1,1,22.96,389,knefe,Lebanon,snack,synthetic
+synthetic-011,1,1,21.23,487,knefe,Lebanon,snack,synthetic
+synthetic-011,2,2,9.57,353,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-011,2,2,15.66,604,kousa mehshi; fattoush,Lebanon,lunch,synthetic
+synthetic-011,2,2,19.4,673,shawarma djej,Lebanon,dinner,synthetic
+synthetic-011,2,2,14.04,162,maamoul,Lebanon,snack,synthetic
+synthetic-011,2,2,19.79,167,maamoul,Lebanon,snack,synthetic
+synthetic-011,3,3,8.46,58,ahwe,Lebanon,breakfast,synthetic
+synthetic-011,3,3,14.86,768,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-011,3,3,20.21,178,fattoush,Lebanon,dinner,synthetic
+synthetic-011,3,3,21.84,55,ahwe,Lebanon,snack,synthetic
+synthetic-011,4,4,15.59,1471,riz w djej; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-011,4,4,10.34,333,ka3ke,Lebanon,snack,synthetic
+synthetic-011,4,4,16.52,175,chocolate,Lebanon,snack,synthetic
+synthetic-011,5,5,10.88,435,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-011,5,5,16.78,552,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-011,5,5,18.73,1285,labneh w khebez; shawarma djej,Lebanon,dinner,synthetic
+synthetic-011,5,5,11.56,303,ka3ke,Lebanon,snack,synthetic
+synthetic-011,5,5,14.2,17,ahwe,Lebanon,snack,synthetic
+synthetic-011,6,6,10.41,429,fatteh,Lebanon,breakfast,synthetic
+synthetic-011,6,6,15.62,293,fattoush,Lebanon,lunch,synthetic
+synthetic-011,6,6,19.93,827,tawook sandwich; tabbouleh,Lebanon,dinner,synthetic
+synthetic-011,7,0,8.93,257,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-011,7,0,14.59,554,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-011,7,0,19.79,544,shawarma djej,Lebanon,dinner,synthetic
+synthetic-011,7,0,17.3,220,maamoul,Lebanon,snack,synthetic
+synthetic-011,8,1,9.16,469,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-011,8,1,16.01,1263,riz w djej; mjadra,Lebanon,lunch,synthetic
+synthetic-011,8,1,18.57,369,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-011,8,1,14.8,409,knefe,Lebanon,snack,synthetic
+synthetic-011,8,1,14.49,186,nuts,Lebanon,snack,synthetic
+synthetic-011,9,2,7.78,471,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-011,9,2,16.13,522,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-011,9,2,18.88,222,fattoush,Lebanon,dinner,synthetic
+synthetic-011,9,2,16.12,43,ahwe,Lebanon,snack,synthetic
+synthetic-011,10,3,7.56,447,ahwe; foul,Lebanon,breakfast,synthetic
+synthetic-011,10,3,15.37,212,fattoush,Lebanon,lunch,synthetic
+synthetic-011,10,3,19.18,881,fattoush; pizza,Lebanon,dinner,synthetic
+synthetic-011,10,3,18.77,18,ahwe,Lebanon,snack,synthetic
+synthetic-011,10,3,20.7,231,maamoul,Lebanon,snack,synthetic
+synthetic-011,11,4,9.11,314,ahwe; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-011,11,4,16.37,707,riz w djej,Lebanon,lunch,synthetic
+synthetic-011,11,4,19.43,603,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-011,11,4,11.54,118,mouz,Lebanon,snack,synthetic
+synthetic-011,12,5,9.02,675,man2oushe zaatar; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-011,12,5,15.79,524,bamia w riz,Lebanon,lunch,synthetic
+synthetic-011,12,5,19.55,700,pizza,Lebanon,dinner,synthetic
+synthetic-011,13,6,10.42,933,man2oushe zaatar; fatteh,Lebanon,breakfast,synthetic
+synthetic-011,13,6,14.93,515,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-011,13,6,21.24,113,salata,Lebanon,dinner,synthetic
+synthetic-011,13,6,23.37,95,tfeha,Lebanon,snack,synthetic
+synthetic-011,14,0,7.82,397,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-011,14,0,15.79,504,bamia w riz,Lebanon,lunch,synthetic
+synthetic-011,14,0,19.12,881,fattoush; pizza,Lebanon,dinner,synthetic
+synthetic-011,14,0,15.32,212,maamoul,Lebanon,snack,synthetic
+synthetic-011,14,0,14.29,159,maamoul,Lebanon,snack,synthetic
+synthetic-011,15,1,9.64,316,ahwe; ka3ke,Lebanon,breakfast,synthetic
+synthetic-011,15,1,15.52,762,riz w djej,Lebanon,lunch,synthetic
+synthetic-011,16,2,9.51,358,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-011,16,2,15.03,1427,kebbe bel saynieh; shish barak,Lebanon,lunch,synthetic
+synthetic-011,16,2,18.8,829,burger,Lebanon,dinner,synthetic
+synthetic-011,16,2,15.19,7,ahwe,Lebanon,snack,synthetic
+synthetic-011,17,3,8.83,519,fatteh,Lebanon,breakfast,synthetic
+synthetic-011,17,3,16.06,1283,mjadra; bamia w riz,Lebanon,lunch,synthetic
+synthetic-011,17,3,20.03,270,tabbouleh,Lebanon,dinner,synthetic
+synthetic-011,18,4,8.28,34,ahwe,Lebanon,breakfast,synthetic
+synthetic-011,18,4,14.65,1255,shish barak; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-011,18,4,18.66,292,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-011,18,4,17.22,98,tfeha,Lebanon,snack,synthetic
+synthetic-011,19,5,9.66,630,man2oushe zaatar; ka3ke,Lebanon,breakfast,synthetic
+synthetic-011,19,5,16.68,592,shish barak,Lebanon,lunch,synthetic
+synthetic-011,19,5,20.1,119,salata,Lebanon,dinner,synthetic
+synthetic-011,20,6,9.86,945,man2oushe jebne; fatteh,Lebanon,breakfast,synthetic
+synthetic-011,20,6,17.3,1378,riz w djej; shish barak,Lebanon,lunch,synthetic
+synthetic-011,21,0,9.05,781,labneh w khebez; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-011,21,0,14.12,725,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-011,21,0,19.34,535,fattoush; tabbouleh,Lebanon,dinner,synthetic
+synthetic-011,22,1,15.69,1246,bamia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-011,22,1,20.24,287,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-011,22,1,14.07,123,maamoul,Lebanon,snack,synthetic
+synthetic-011,23,2,8.88,360,ka3ke,Lebanon,breakfast,synthetic
+synthetic-011,23,2,15.1,1037,fasolia w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-011,23,2,20.29,399,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-011,24,3,8.53,302,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-011,24,3,14.52,710,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-011,24,3,19.72,126,salata,Lebanon,dinner,synthetic
+synthetic-011,25,4,9.22,912,foul; fatteh,Lebanon,breakfast,synthetic
+synthetic-011,25,4,15.45,669,mjadra,Lebanon,lunch,synthetic
+synthetic-011,25,4,19.69,938,fattoush; burger,Lebanon,dinner,synthetic
+synthetic-011,25,4,11.24,91,mouz,Lebanon,snack,synthetic
+synthetic-011,25,4,22.67,325,ka3ke,Lebanon,snack,synthetic
+synthetic-011,26,5,10.62,598,fatteh,Lebanon,breakfast,synthetic
+synthetic-011,26,5,15.69,449,warak enab,Lebanon,lunch,synthetic
+synthetic-011,26,5,18.45,632,shawarma djej,Lebanon,dinner,synthetic
+synthetic-011,26,5,13.47,295,ka3ke,Lebanon,snack,synthetic
+synthetic-011,27,6,10.8,790,bayd w khebez; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-011,27,6,15.61,976,fasolia w riz; mjadra,Lebanon,lunch,synthetic
+synthetic-011,27,6,19.52,364,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-011,27,6,11.46,91,tfeha,Lebanon,snack,synthetic
+synthetic-012,0,0,5.29,821,foul; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-012,0,0,14.44,287,fattoush,Lebanon,lunch,synthetic
+synthetic-012,0,0,21.08,377,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-012,1,1,6.99,565,fatteh,Lebanon,breakfast,synthetic
+synthetic-012,1,1,15.33,833,riz w djej,Lebanon,lunch,synthetic
+synthetic-012,1,1,22.3,888,burger,Lebanon,dinner,synthetic
+synthetic-012,1,1,11.09,226,nuts,Lebanon,snack,synthetic
+synthetic-012,2,2,6.76,306,foul,Lebanon,breakfast,synthetic
+synthetic-012,2,2,14.83,974,fattoush; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-012,2,2,21.07,178,salata,Lebanon,dinner,synthetic
+synthetic-012,3,3,6.1,684,man2oushe zaatar; foul,Lebanon,breakfast,synthetic
+synthetic-012,3,3,14.73,1514,bamia w riz; shish barak,Lebanon,lunch,synthetic
+synthetic-012,3,3,21.81,168,tabbouleh,Lebanon,dinner,synthetic
+synthetic-012,3,3,10.76,69,tfeha,Lebanon,snack,synthetic
+synthetic-012,4,4,6.56,262,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-012,4,4,21.48,566,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-012,5,5,8.59,386,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-012,5,5,14.79,1029,warak enab; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-012,5,5,20.79,232,chocolate,Lebanon,snack,synthetic
+synthetic-012,5,5,12.98,161,nuts,Lebanon,snack,synthetic
+synthetic-012,6,6,8.9,836,man2oushe zaatar; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-012,6,6,15.66,1153,warak enab; riz w djej,Lebanon,lunch,synthetic
+synthetic-012,6,6,21.84,503,shawarma djej,Lebanon,dinner,synthetic
+synthetic-012,6,6,13.29,172,chocolate,Lebanon,snack,synthetic
+synthetic-012,7,0,6.11,319,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-012,7,0,14.17,1262,shish barak; warak enab,Lebanon,lunch,synthetic
+synthetic-012,7,0,20.67,805,shawarma djej,Lebanon,dinner,synthetic
+synthetic-012,7,0,19.35,277,chocolate,Lebanon,snack,synthetic
+synthetic-012,8,1,6.72,375,foul; ahwe,Lebanon,breakfast,synthetic
+synthetic-012,8,1,15.29,557,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-012,8,1,21.4,854,pizza,Lebanon,dinner,synthetic
+synthetic-012,8,1,23.19,190,chocolate,Lebanon,snack,synthetic
+synthetic-012,8,1,18.36,63,tfeha,Lebanon,snack,synthetic
+synthetic-012,9,2,6.78,785,man2oushe zaatar; fatteh,Lebanon,breakfast,synthetic
+synthetic-012,9,2,13.96,813,shish barak,Lebanon,lunch,synthetic
+synthetic-012,9,2,22.92,679,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-012,9,2,10.58,263,nuts,Lebanon,snack,synthetic
+synthetic-012,10,3,6.67,351,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-012,10,3,14.04,537,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-012,10,3,21.94,627,pizza,Lebanon,dinner,synthetic
+synthetic-012,11,4,6.33,391,foul,Lebanon,breakfast,synthetic
+synthetic-012,11,4,13.94,671,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-012,11,4,22.03,854,shawarma djej,Lebanon,dinner,synthetic
+synthetic-012,12,5,7.73,293,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-012,12,5,15.26,1182,bamia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-012,12,5,12.97,405,knefe,Lebanon,snack,synthetic
+synthetic-012,13,6,8.3,406,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-012,13,6,13.97,740,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-012,13,6,22.15,979,salata; shawarma djej,Lebanon,dinner,synthetic
+synthetic-012,13,6,13.0,242,maamoul,Lebanon,snack,synthetic
+synthetic-012,13,6,22.52,108,mouz,Lebanon,snack,synthetic
+synthetic-012,14,0,7.57,325,ka3ke,Lebanon,breakfast,synthetic
+synthetic-012,14,0,14.35,454,mjadra,Lebanon,lunch,synthetic
+synthetic-012,14,0,21.16,291,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-012,15,1,7.71,50,ahwe,Lebanon,breakfast,synthetic
+synthetic-012,15,1,14.72,1375,kebbe bel saynieh; mjadra,Lebanon,lunch,synthetic
+synthetic-012,15,1,22.03,1093,man2oushe zaatar; shawarma djej,Lebanon,dinner,synthetic
+synthetic-012,15,1,12.5,303,ka3ke,Lebanon,snack,synthetic
+synthetic-012,16,2,5.53,393,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-012,16,2,14.58,160,fattoush,Lebanon,lunch,synthetic
+synthetic-012,16,2,21.6,344,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-012,16,2,21.99,115,mouz,Lebanon,snack,synthetic
+synthetic-012,17,3,6.97,708,foul; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-012,17,3,14.94,879,warak enab; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-012,17,3,20.19,415,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-012,17,3,21.76,478,knefe,Lebanon,snack,synthetic
+synthetic-012,17,3,19.49,110,mouz,Lebanon,snack,synthetic
+synthetic-012,18,4,7.17,10,ahwe,Lebanon,breakfast,synthetic
+synthetic-012,18,4,14.34,579,warak enab,Lebanon,lunch,synthetic
+synthetic-012,18,4,22.77,269,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-012,19,5,13.67,688,bamia w riz,Lebanon,lunch,synthetic
+synthetic-012,19,5,22.17,777,pizza,Lebanon,dinner,synthetic
+synthetic-012,19,5,22.85,233,maamoul,Lebanon,snack,synthetic
+synthetic-012,19,5,10.31,78,tfeha,Lebanon,snack,synthetic
+synthetic-012,20,6,22.56,424,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-012,20,6,15.56,467,knefe,Lebanon,snack,synthetic
+synthetic-012,21,0,13.87,575,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-012,21,0,22.09,366,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-012,21,0,15.02,191,chocolate,Lebanon,snack,synthetic
+synthetic-012,22,1,7.43,329,foul,Lebanon,breakfast,synthetic
+synthetic-012,22,1,15.17,547,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-012,22,1,20.92,733,pizza,Lebanon,dinner,synthetic
+synthetic-012,23,2,5.97,809,fatteh; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-012,23,2,12.93,784,riz w djej,Lebanon,lunch,synthetic
+synthetic-012,23,2,22.29,151,fattoush,Lebanon,dinner,synthetic
+synthetic-012,24,3,7.56,807,labneh w khebez; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-012,24,3,14.25,637,mjadra,Lebanon,lunch,synthetic
+synthetic-012,24,3,21.36,571,shawarma djej,Lebanon,dinner,synthetic
+synthetic-012,24,3,23.09,99,mouz,Lebanon,snack,synthetic
+synthetic-012,25,4,14.21,550,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-012,25,4,22.32,587,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-012,25,4,18.66,523,knefe,Lebanon,snack,synthetic
+synthetic-012,25,4,17.88,112,mouz,Lebanon,snack,synthetic
+synthetic-012,26,5,8.21,372,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-012,26,5,15.08,478,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-012,26,5,21.78,122,salata,Lebanon,dinner,synthetic
+synthetic-012,26,5,14.99,263,nuts,Lebanon,snack,synthetic
+synthetic-012,27,6,7.84,400,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-012,27,6,15.68,1208,mjadra; riz w djej,Lebanon,lunch,synthetic
+synthetic-012,27,6,23.1,185,salata,Lebanon,dinner,synthetic
+synthetic-012,27,6,19.84,117,mouz,Lebanon,snack,synthetic
+synthetic-013,0,0,9.06,526,fatteh,Lebanon,breakfast,synthetic
+synthetic-013,0,0,13.56,1064,shish barak; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-013,0,0,19.87,326,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-013,1,1,9.37,700,foul; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-013,1,1,12.38,603,mjadra,Lebanon,lunch,synthetic
+synthetic-013,1,1,19.31,1267,man2oushe zaatar; pizza,Lebanon,dinner,synthetic
+synthetic-013,1,1,12.42,371,ka3ke,Lebanon,snack,synthetic
+synthetic-013,2,2,8.75,49,ahwe,Lebanon,breakfast,synthetic
+synthetic-013,2,2,13.09,441,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-013,2,2,20.47,342,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-013,3,3,14.14,1183,mloukhieh w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-013,3,3,20.31,546,man2oushe zaatar; salata,Lebanon,dinner,synthetic
+synthetic-013,4,4,9.6,495,fatteh,Lebanon,breakfast,synthetic
+synthetic-013,4,4,12.08,437,warak enab,Lebanon,lunch,synthetic
+synthetic-013,5,5,9.64,786,man2oushe jebne; foul,Lebanon,breakfast,synthetic
+synthetic-013,5,5,12.4,558,riz w djej,Lebanon,lunch,synthetic
+synthetic-013,5,5,20.8,379,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-013,5,5,18.28,13,ahwe,Lebanon,snack,synthetic
+synthetic-013,5,5,21.22,502,knefe,Lebanon,snack,synthetic
+synthetic-013,6,6,9.88,635,foul; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-013,6,6,14.81,558,mjadra,Lebanon,lunch,synthetic
+synthetic-013,6,6,21.09,677,tawook sandwich; salata,Lebanon,dinner,synthetic
+synthetic-013,7,0,9.02,316,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-013,7,0,18.01,252,ka3ke,Lebanon,snack,synthetic
+synthetic-013,7,0,16.33,87,mouz,Lebanon,snack,synthetic
+synthetic-013,8,1,9.03,291,ka3ke,Lebanon,breakfast,synthetic
+synthetic-013,8,1,13.82,1070,fattoush; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-013,8,1,21.66,659,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-013,8,1,22.81,93,tfeha,Lebanon,snack,synthetic
+synthetic-013,9,2,13.95,667,bamia w riz,Lebanon,lunch,synthetic
+synthetic-013,9,2,21.23,1407,pizza; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-013,10,3,12.72,763,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-013,10,3,23.25,254,nuts,Lebanon,snack,synthetic
+synthetic-013,11,4,13.51,1243,kebbe bel saynieh; mjadra,Lebanon,lunch,synthetic
+synthetic-013,11,4,19.51,104,mouz,Lebanon,snack,synthetic
+synthetic-013,12,5,13.96,535,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-013,12,5,21.57,345,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-013,12,5,15.5,91,tfeha,Lebanon,snack,synthetic
+synthetic-013,12,5,23.3,105,mouz,Lebanon,snack,synthetic
+synthetic-013,13,6,13.61,527,warak enab,Lebanon,lunch,synthetic
+synthetic-013,14,0,9.02,427,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-013,14,0,13.19,219,fattoush,Lebanon,lunch,synthetic
+synthetic-013,14,0,21.15,1196,burger; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-013,14,0,21.39,480,knefe,Lebanon,snack,synthetic
+synthetic-013,14,0,15.46,287,ka3ke,Lebanon,snack,synthetic
+synthetic-013,15,1,8.67,363,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-013,15,1,12.24,563,shish barak,Lebanon,lunch,synthetic
+synthetic-013,15,1,20.54,859,burger,Lebanon,dinner,synthetic
+synthetic-013,16,2,9.0,403,ahwe; foul,Lebanon,breakfast,synthetic
+synthetic-013,16,2,13.38,993,kousa mehshi; bamia w riz,Lebanon,lunch,synthetic
+synthetic-013,16,2,20.54,610,burger,Lebanon,dinner,synthetic
+synthetic-013,16,2,12.73,235,maamoul,Lebanon,snack,synthetic
+synthetic-013,17,3,12.03,770,shish barak,Lebanon,lunch,synthetic
+synthetic-013,17,3,21.4,349,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-013,17,3,21.94,545,knefe,Lebanon,snack,synthetic
+synthetic-013,18,4,13.4,464,bamia w riz,Lebanon,lunch,synthetic
+synthetic-013,18,4,20.16,376,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-013,18,4,17.59,210,maamoul,Lebanon,snack,synthetic
+synthetic-013,19,5,9.43,784,man2oushe zaatar; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-013,19,5,13.41,438,warak enab,Lebanon,lunch,synthetic
+synthetic-013,19,5,14.71,31,ahwe,Lebanon,snack,synthetic
+synthetic-013,20,6,13.52,536,mjadra,Lebanon,lunch,synthetic
+synthetic-013,20,6,20.26,775,shawarma djej,Lebanon,dinner,synthetic
+synthetic-013,21,0,12.47,155,fattoush,Lebanon,lunch,synthetic
+synthetic-013,21,0,19.15,842,burger,Lebanon,dinner,synthetic
+synthetic-013,21,0,10.28,202,maamoul,Lebanon,snack,synthetic
+synthetic-013,22,1,8.14,493,fatteh,Lebanon,breakfast,synthetic
+synthetic-013,22,1,12.93,754,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-013,22,1,20.95,114,mouz,Lebanon,snack,synthetic
+synthetic-013,22,1,19.01,223,nuts,Lebanon,snack,synthetic
+synthetic-013,23,2,12.66,755,fattoush; mjadra,Lebanon,lunch,synthetic
+synthetic-013,23,2,20.85,221,salata,Lebanon,dinner,synthetic
+synthetic-013,24,3,12.3,519,warak enab,Lebanon,lunch,synthetic
+synthetic-013,24,3,16.81,17,ahwe,Lebanon,snack,synthetic
+synthetic-013,25,4,12.8,1402,bamia w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-013,25,4,19.75,737,pizza,Lebanon,dinner,synthetic
+synthetic-013,26,5,10.36,326,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-013,26,5,12.98,431,warak enab,Lebanon,lunch,synthetic
+synthetic-013,26,5,19.92,255,tabbouleh,Lebanon,dinner,synthetic
+synthetic-013,26,5,12.71,323,ka3ke,Lebanon,snack,synthetic
+synthetic-013,26,5,16.24,215,chocolate,Lebanon,snack,synthetic
+synthetic-013,27,6,9.87,660,bayd w khebez; foul,Lebanon,breakfast,synthetic
+synthetic-013,27,6,13.82,534,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-013,27,6,20.96,321,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-013,27,6,16.27,160,chocolate,Lebanon,snack,synthetic
+synthetic-014,0,0,8.84,496,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-014,0,0,14.58,1203,bamia w riz; mjadra,Lebanon,lunch,synthetic
+synthetic-014,0,0,19.38,500,salata; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-014,1,1,13.96,997,mloukhieh w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-014,1,1,19.11,204,fattoush,Lebanon,dinner,synthetic
+synthetic-014,1,1,20.88,362,ka3ke,Lebanon,snack,synthetic
+synthetic-014,2,2,15.03,558,bamia w riz,Lebanon,lunch,synthetic
+synthetic-014,2,2,15.06,524,knefe,Lebanon,snack,synthetic
+synthetic-014,2,2,22.81,221,nuts,Lebanon,snack,synthetic
+synthetic-014,3,3,9.11,364,foul,Lebanon,breakfast,synthetic
+synthetic-014,3,3,12.95,1258,warak enab; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-014,3,3,21.36,1107,man2oushe zaatar; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-014,3,3,10.47,263,nuts,Lebanon,snack,synthetic
+synthetic-014,3,3,19.98,122,maamoul,Lebanon,snack,synthetic
+synthetic-014,4,4,9.63,341,foul,Lebanon,breakfast,synthetic
+synthetic-014,4,4,14.2,625,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-014,4,4,19.85,1231,burger; shawarma djej,Lebanon,dinner,synthetic
+synthetic-014,5,5,9.74,529,fatteh,Lebanon,breakfast,synthetic
+synthetic-014,5,5,15.41,507,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-014,5,5,19.56,523,salata; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-014,6,6,9.49,378,foul,Lebanon,breakfast,synthetic
+synthetic-014,6,6,13.78,171,fattoush,Lebanon,lunch,synthetic
+synthetic-014,6,6,20.2,213,fattoush,Lebanon,dinner,synthetic
+synthetic-014,7,0,9.5,342,labneh w khebez; ahwe,Lebanon,breakfast,synthetic
+synthetic-014,7,0,12.86,971,kousa mehshi; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-014,7,0,19.06,346,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-014,7,0,16.1,216,maamoul,Lebanon,snack,synthetic
+synthetic-014,8,1,8.25,367,foul,Lebanon,breakfast,synthetic
+synthetic-014,8,1,15.72,1474,riz w djej; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-014,8,1,19.04,516,labneh w khebez; fattoush,Lebanon,dinner,synthetic
+synthetic-014,8,1,18.46,295,chocolate,Lebanon,snack,synthetic
+synthetic-014,8,1,22.24,80,mouz,Lebanon,snack,synthetic
+synthetic-014,9,2,8.39,591,fatteh,Lebanon,breakfast,synthetic
+synthetic-014,9,2,14.52,383,warak enab,Lebanon,lunch,synthetic
+synthetic-014,9,2,20.36,205,tabbouleh,Lebanon,dinner,synthetic
+synthetic-014,10,3,10.14,467,fatteh,Lebanon,breakfast,synthetic
+synthetic-014,10,3,13.59,265,fattoush,Lebanon,lunch,synthetic
+synthetic-014,10,3,19.9,449,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-014,11,4,9.81,723,bayd w khebez; ka3ke,Lebanon,breakfast,synthetic
+synthetic-014,11,4,14.67,592,mjadra,Lebanon,lunch,synthetic
+synthetic-014,11,4,19.27,63,tfeha,Lebanon,snack,synthetic
+synthetic-014,12,5,16.37,629,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-014,12,5,19.82,1096,burger; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-014,12,5,19.58,293,chocolate,Lebanon,snack,synthetic
+synthetic-014,12,5,20.93,97,tfeha,Lebanon,snack,synthetic
+synthetic-014,13,6,14.3,560,bamia w riz,Lebanon,lunch,synthetic
+synthetic-014,13,6,20.52,279,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-014,14,0,14.78,656,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-014,14,0,19.46,180,salata,Lebanon,dinner,synthetic
+synthetic-014,14,0,22.5,162,maamoul,Lebanon,snack,synthetic
+synthetic-014,15,1,15.01,617,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-014,15,1,20.67,740,shawarma djej,Lebanon,dinner,synthetic
+synthetic-014,15,1,10.72,291,ka3ke,Lebanon,snack,synthetic
+synthetic-014,16,2,9.57,281,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-014,16,2,14.13,502,mjadra,Lebanon,lunch,synthetic
+synthetic-014,16,2,18.87,193,fattoush,Lebanon,dinner,synthetic
+synthetic-014,16,2,16.18,304,ka3ke,Lebanon,snack,synthetic
+synthetic-014,17,3,10.25,48,ahwe,Lebanon,breakfast,synthetic
+synthetic-014,17,3,13.56,406,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-014,17,3,19.24,550,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-014,18,4,14.14,838,shish barak; fattoush,Lebanon,lunch,synthetic
+synthetic-014,18,4,19.7,835,shawarma djej,Lebanon,dinner,synthetic
+synthetic-014,18,4,21.21,433,knefe,Lebanon,snack,synthetic
+synthetic-014,19,5,11.0,490,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-014,19,5,14.36,967,warak enab; mjadra,Lebanon,lunch,synthetic
+synthetic-014,19,5,20.67,252,tabbouleh,Lebanon,dinner,synthetic
+synthetic-014,19,5,14.36,81,mouz,Lebanon,snack,synthetic
+synthetic-014,20,6,9.94,525,fatteh,Lebanon,breakfast,synthetic
+synthetic-014,20,6,14.46,731,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-014,20,6,20.99,568,fattoush; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-014,21,0,8.5,323,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-014,21,0,14.35,537,bamia w riz,Lebanon,lunch,synthetic
+synthetic-014,21,0,18.51,189,tabbouleh,Lebanon,dinner,synthetic
+synthetic-014,21,0,18.29,484,knefe,Lebanon,snack,synthetic
+synthetic-014,22,1,9.94,463,fatteh,Lebanon,breakfast,synthetic
+synthetic-014,22,1,12.8,1007,warak enab; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-014,22,1,20.14,1136,tawook sandwich; shawarma djej,Lebanon,dinner,synthetic
+synthetic-014,22,1,14.06,225,maamoul,Lebanon,snack,synthetic
+synthetic-014,23,2,14.2,1231,kebbe bel saynieh; mjadra,Lebanon,lunch,synthetic
+synthetic-014,23,2,20.09,573,burger,Lebanon,dinner,synthetic
+synthetic-014,24,3,13.56,647,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-014,24,3,19.15,197,tabbouleh,Lebanon,dinner,synthetic
+synthetic-014,24,3,18.42,118,mouz,Lebanon,snack,synthetic
+synthetic-014,25,4,14.91,785,shish barak,Lebanon,lunch,synthetic
+synthetic-014,25,4,19.63,1621,burger; pizza,Lebanon,dinner,synthetic
+synthetic-014,26,5,11.91,328,foul,Lebanon,breakfast,synthetic
+synthetic-014,26,5,14.47,513,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-014,26,5,19.95,932,pizza,Lebanon,dinner,synthetic
+synthetic-014,27,6,14.43,625,shish barak,Lebanon,lunch,synthetic
+synthetic-014,27,6,20.4,561,burger,Lebanon,dinner,synthetic
+synthetic-015,0,0,14.58,611,mjadra,Lebanon,lunch,synthetic
+synthetic-015,0,0,20.98,1051,burger; salata,Lebanon,dinner,synthetic
+synthetic-015,0,0,10.69,259,ka3ke,Lebanon,snack,synthetic
+synthetic-015,1,1,8.11,408,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-015,1,1,14.45,934,kousa mehshi; bamia w riz,Lebanon,lunch,synthetic
+synthetic-015,1,1,20.67,1462,burger; pizza,Lebanon,dinner,synthetic
+synthetic-015,1,1,13.13,33,ahwe,Lebanon,snack,synthetic
+synthetic-015,2,2,7.08,940,foul; fatteh,Lebanon,breakfast,synthetic
+synthetic-015,2,2,21.95,999,pizza; fattoush,Lebanon,dinner,synthetic
+synthetic-015,3,3,6.73,13,ahwe,Lebanon,breakfast,synthetic
+synthetic-015,3,3,14.01,580,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-015,3,3,21.76,1503,pizza; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-015,3,3,12.8,427,knefe,Lebanon,snack,synthetic
+synthetic-015,3,3,19.32,203,nuts,Lebanon,snack,synthetic
+synthetic-015,4,4,5.56,702,man2oushe zaatar; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-015,4,4,15.18,608,mjadra,Lebanon,lunch,synthetic
+synthetic-015,4,4,22.4,593,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-015,5,5,15.62,1092,bamia w riz; mjadra,Lebanon,lunch,synthetic
+synthetic-015,5,5,21.82,986,pizza,Lebanon,dinner,synthetic
+synthetic-015,5,5,13.61,86,mouz,Lebanon,snack,synthetic
+synthetic-015,5,5,12.04,115,mouz,Lebanon,snack,synthetic
+synthetic-015,6,6,16.82,1504,fasolia w riz; shish barak,Lebanon,lunch,synthetic
+synthetic-015,6,6,20.53,489,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-015,7,0,7.29,421,foul,Lebanon,breakfast,synthetic
+synthetic-015,7,0,14.64,629,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-015,7,0,20.38,171,chocolate,Lebanon,snack,synthetic
+synthetic-015,8,1,14.9,585,warak enab,Lebanon,lunch,synthetic
+synthetic-015,8,1,20.97,864,pizza,Lebanon,dinner,synthetic
+synthetic-015,8,1,15.69,6,ahwe,Lebanon,snack,synthetic
+synthetic-015,8,1,13.08,387,knefe,Lebanon,snack,synthetic
+synthetic-015,9,2,7.43,397,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-015,9,2,15.53,699,bamia w riz,Lebanon,lunch,synthetic
+synthetic-015,9,2,20.37,755,burger,Lebanon,dinner,synthetic
+synthetic-015,9,2,10.83,330,ka3ke,Lebanon,snack,synthetic
+synthetic-015,10,3,7.55,49,ahwe,Lebanon,breakfast,synthetic
+synthetic-015,10,3,19.8,651,burger,Lebanon,dinner,synthetic
+synthetic-015,10,3,16.02,271,ka3ke,Lebanon,snack,synthetic
+synthetic-015,11,4,14.98,1230,fasolia w riz; bamia w riz,Lebanon,lunch,synthetic
+synthetic-015,11,4,21.32,933,fattoush; shawarma djej,Lebanon,dinner,synthetic
+synthetic-015,11,4,13.83,311,ka3ke,Lebanon,snack,synthetic
+synthetic-015,11,4,11.25,358,ka3ke,Lebanon,snack,synthetic
+synthetic-015,12,5,7.99,872,man2oushe jebne; foul,Lebanon,breakfast,synthetic
+synthetic-015,12,5,15.07,1343,kebbe bel saynieh; shish barak,Lebanon,lunch,synthetic
+synthetic-015,12,5,11.67,239,nuts,Lebanon,snack,synthetic
+synthetic-015,13,6,9.05,433,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-015,13,6,15.41,974,fattoush; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-015,13,6,21.48,258,fattoush,Lebanon,dinner,synthetic
+synthetic-015,13,6,17.02,140,maamoul,Lebanon,snack,synthetic
+synthetic-015,14,0,15.32,649,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-015,14,0,15.44,512,knefe,Lebanon,snack,synthetic
+synthetic-015,14,0,17.55,232,maamoul,Lebanon,snack,synthetic
+synthetic-015,15,1,7.12,404,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-015,15,1,14.89,566,shish barak,Lebanon,lunch,synthetic
+synthetic-015,15,1,21.56,584,fattoush; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-015,15,1,11.72,87,mouz,Lebanon,snack,synthetic
+synthetic-015,15,1,19.6,41,ahwe,Lebanon,snack,synthetic
+synthetic-015,16,2,6.62,400,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-015,16,2,15.89,656,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-015,16,2,16.56,305,ka3ke,Lebanon,snack,synthetic
+synthetic-015,17,3,15.01,843,shish barak,Lebanon,lunch,synthetic
+synthetic-015,18,4,6.77,447,ahwe; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-015,18,4,14.3,422,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-015,18,4,22.27,870,burger; salata,Lebanon,dinner,synthetic
+synthetic-015,18,4,11.79,39,ahwe,Lebanon,snack,synthetic
+synthetic-015,18,4,11.87,88,tfeha,Lebanon,snack,synthetic
+synthetic-015,19,5,8.11,438,foul,Lebanon,breakfast,synthetic
+synthetic-015,19,5,14.88,1238,kebbe bel saynieh; bamia w riz,Lebanon,lunch,synthetic
+synthetic-015,19,5,21.96,104,salata,Lebanon,dinner,synthetic
+synthetic-015,19,5,18.71,114,mouz,Lebanon,snack,synthetic
+synthetic-015,19,5,18.69,154,chocolate,Lebanon,snack,synthetic
+synthetic-015,20,6,14.7,802,fattoush; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-015,20,6,22.14,611,pizza,Lebanon,dinner,synthetic
+synthetic-015,21,0,6.07,488,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-015,21,0,14.58,536,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-015,22,1,15.14,233,fattoush,Lebanon,lunch,synthetic
+synthetic-015,22,1,19.16,156,chocolate,Lebanon,snack,synthetic
+synthetic-015,23,2,7.78,351,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-015,23,2,16.41,300,fattoush,Lebanon,lunch,synthetic
+synthetic-015,23,2,15.07,276,nuts,Lebanon,snack,synthetic
+synthetic-015,24,3,6.78,304,foul,Lebanon,breakfast,synthetic
+synthetic-015,24,3,15.86,696,bamia w riz,Lebanon,lunch,synthetic
+synthetic-015,24,3,21.1,937,tawook sandwich; tabbouleh,Lebanon,dinner,synthetic
+synthetic-015,25,4,6.76,312,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-015,25,4,13.98,925,warak enab; bamia w riz,Lebanon,lunch,synthetic
+synthetic-015,25,4,21.8,917,pizza,Lebanon,dinner,synthetic
+synthetic-015,25,4,12.75,292,ka3ke,Lebanon,snack,synthetic
+synthetic-015,25,4,23.07,63,tfeha,Lebanon,snack,synthetic
+synthetic-015,26,5,8.71,426,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-015,26,5,15.18,528,warak enab,Lebanon,lunch,synthetic
+synthetic-015,26,5,21.06,292,fattoush,Lebanon,dinner,synthetic
+synthetic-015,26,5,21.35,360,ka3ke,Lebanon,snack,synthetic
+synthetic-015,26,5,13.8,279,nuts,Lebanon,snack,synthetic
+synthetic-015,27,6,9.15,670,ka3ke; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-015,27,6,15.46,1201,kousa mehshi; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-015,27,6,22.1,1106,shawarma djej; pizza,Lebanon,dinner,synthetic
+synthetic-015,27,6,13.69,255,chocolate,Lebanon,snack,synthetic
+synthetic-016,0,0,9.17,345,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-016,0,0,13.94,1280,kebbe bel saynieh; mjadra,Lebanon,lunch,synthetic
+synthetic-016,0,0,20.38,604,pizza,Lebanon,dinner,synthetic
+synthetic-016,0,0,21.17,155,nuts,Lebanon,snack,synthetic
+synthetic-016,1,1,8.29,426,foul,Lebanon,breakfast,synthetic
+synthetic-016,1,1,15.2,643,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-016,1,1,21.92,151,tabbouleh,Lebanon,dinner,synthetic
+synthetic-016,1,1,20.91,251,nuts,Lebanon,snack,synthetic
+synthetic-016,2,2,14.96,600,mjadra,Lebanon,lunch,synthetic
+synthetic-016,2,2,21.13,482,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-016,2,2,19.07,308,ka3ke,Lebanon,snack,synthetic
+synthetic-016,2,2,18.14,299,ka3ke,Lebanon,snack,synthetic
+synthetic-016,3,3,7.74,382,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-016,3,3,19.85,690,burger,Lebanon,dinner,synthetic
+synthetic-016,3,3,21.92,113,mouz,Lebanon,snack,synthetic
+synthetic-016,3,3,10.03,476,knefe,Lebanon,snack,synthetic
+synthetic-016,4,4,8.26,385,foul,Lebanon,breakfast,synthetic
+synthetic-016,4,4,15.3,156,fattoush,Lebanon,lunch,synthetic
+synthetic-016,4,4,20.05,846,tabbouleh; burger,Lebanon,dinner,synthetic
+synthetic-016,5,5,15.61,771,shish barak,Lebanon,lunch,synthetic
+synthetic-016,6,6,9.4,318,foul,Lebanon,breakfast,synthetic
+synthetic-016,6,6,15.7,952,fattoush; shish barak,Lebanon,lunch,synthetic
+synthetic-016,6,6,21.42,814,tawook sandwich; salata,Lebanon,dinner,synthetic
+synthetic-016,6,6,21.24,84,tfeha,Lebanon,snack,synthetic
+synthetic-016,7,0,8.49,640,bayd w khebez; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-016,7,0,15.83,1297,kebbe bel saynieh; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-016,7,0,10.74,119,mouz,Lebanon,snack,synthetic
+synthetic-016,8,1,9.29,436,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-016,8,1,14.69,1482,kebbe bel saynieh; shish barak,Lebanon,lunch,synthetic
+synthetic-016,8,1,20.64,629,tabbouleh; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-016,8,1,16.27,117,mouz,Lebanon,snack,synthetic
+synthetic-016,9,2,7.82,315,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-016,9,2,14.33,649,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-016,9,2,19.73,191,salata,Lebanon,dinner,synthetic
+synthetic-016,9,2,12.51,287,ka3ke,Lebanon,snack,synthetic
+synthetic-016,10,3,15.28,659,bamia w riz,Lebanon,lunch,synthetic
+synthetic-016,10,3,20.66,1326,shawarma djej; burger,Lebanon,dinner,synthetic
+synthetic-016,10,3,18.88,201,nuts,Lebanon,snack,synthetic
+synthetic-016,10,3,11.95,101,mouz,Lebanon,snack,synthetic
+synthetic-016,11,4,14.81,434,warak enab,Lebanon,lunch,synthetic
+synthetic-016,11,4,19.67,566,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-016,11,4,17.64,91,tfeha,Lebanon,snack,synthetic
+synthetic-016,11,4,14.53,150,nuts,Lebanon,snack,synthetic
+synthetic-016,12,5,9.89,402,foul,Lebanon,breakfast,synthetic
+synthetic-016,12,5,15.43,685,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-016,12,5,21.8,541,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-016,12,5,20.9,95,tfeha,Lebanon,snack,synthetic
+synthetic-016,13,6,14.22,601,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-016,13,6,20.41,206,fattoush,Lebanon,dinner,synthetic
+synthetic-016,14,0,7.75,347,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-016,14,0,14.59,1142,mjadra; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-016,14,0,22.06,722,pizza,Lebanon,dinner,synthetic
+synthetic-016,15,1,8.35,386,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-016,15,1,13.51,598,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-016,15,1,20.51,1121,burger; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-016,15,1,21.9,161,nuts,Lebanon,snack,synthetic
+synthetic-016,15,1,21.86,287,nuts,Lebanon,snack,synthetic
+synthetic-016,16,2,7.78,55,ahwe,Lebanon,breakfast,synthetic
+synthetic-016,16,2,14.33,772,fattoush; mjadra,Lebanon,lunch,synthetic
+synthetic-016,16,2,21.31,195,salata,Lebanon,dinner,synthetic
+synthetic-016,16,2,21.96,482,knefe,Lebanon,snack,synthetic
+synthetic-016,16,2,12.82,395,knefe,Lebanon,snack,synthetic
+synthetic-016,17,3,8.76,757,man2oushe zaatar; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-016,17,3,14.57,702,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-016,17,3,19.92,358,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-016,17,3,17.85,160,maamoul,Lebanon,snack,synthetic
+synthetic-016,18,4,8.36,415,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-016,18,4,14.96,454,warak enab,Lebanon,lunch,synthetic
+synthetic-016,18,4,20.11,762,pizza,Lebanon,dinner,synthetic
+synthetic-016,18,4,10.56,347,ka3ke,Lebanon,snack,synthetic
+synthetic-016,18,4,16.92,71,tfeha,Lebanon,snack,synthetic
+synthetic-016,19,5,9.89,325,foul,Lebanon,breakfast,synthetic
+synthetic-016,19,5,15.72,542,mjadra,Lebanon,lunch,synthetic
+synthetic-016,19,5,20.68,151,salata,Lebanon,dinner,synthetic
+synthetic-016,19,5,16.92,17,ahwe,Lebanon,snack,synthetic
+synthetic-016,19,5,18.69,21,ahwe,Lebanon,snack,synthetic
+synthetic-016,20,6,9.5,488,fatteh,Lebanon,breakfast,synthetic
+synthetic-016,20,6,16.32,560,warak enab,Lebanon,lunch,synthetic
+synthetic-016,20,6,23.53,1696,shawarma djej; pizza,Lebanon,dinner,synthetic
+synthetic-016,20,6,22.32,251,chocolate,Lebanon,snack,synthetic
+synthetic-016,20,6,10.12,208,nuts,Lebanon,snack,synthetic
+synthetic-016,21,0,8.14,271,ka3ke,Lebanon,breakfast,synthetic
+synthetic-016,21,0,13.98,719,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-016,21,0,20.26,1039,burger; tabbouleh,Lebanon,dinner,synthetic
+synthetic-016,21,0,19.75,83,tfeha,Lebanon,snack,synthetic
+synthetic-016,22,1,14.68,525,warak enab,Lebanon,lunch,synthetic
+synthetic-016,22,1,19.9,176,salata,Lebanon,dinner,synthetic
+synthetic-016,22,1,14.59,42,ahwe,Lebanon,snack,synthetic
+synthetic-016,23,2,15.72,649,fattoush; warak enab,Lebanon,lunch,synthetic
+synthetic-016,23,2,22.14,586,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-016,23,2,17.67,168,maamoul,Lebanon,snack,synthetic
+synthetic-016,24,3,7.78,6,ahwe,Lebanon,breakfast,synthetic
+synthetic-016,24,3,14.28,535,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-016,24,3,21.22,302,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-016,25,4,15.67,452,bamia w riz,Lebanon,lunch,synthetic
+synthetic-016,26,5,15.43,566,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-016,26,5,21.31,360,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-016,26,5,15.65,390,knefe,Lebanon,snack,synthetic
+synthetic-016,26,5,20.03,301,ka3ke,Lebanon,snack,synthetic
+synthetic-016,27,6,10.06,892,ka3ke; fatteh,Lebanon,breakfast,synthetic
+synthetic-016,27,6,15.26,160,fattoush,Lebanon,lunch,synthetic
+synthetic-016,27,6,21.67,981,tawook sandwich; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-017,0,0,7.82,450,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-017,0,0,14.56,1220,kebbe bel saynieh; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-017,0,0,22.3,267,ka3ke,Lebanon,snack,synthetic
+synthetic-017,1,1,7.04,354,ka3ke,Lebanon,breakfast,synthetic
+synthetic-017,1,1,12.92,679,riz w djej,Lebanon,lunch,synthetic
+synthetic-017,1,1,11.64,279,nuts,Lebanon,snack,synthetic
+synthetic-017,1,1,14.98,89,tfeha,Lebanon,snack,synthetic
+synthetic-017,2,2,15.2,505,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-017,2,2,20.86,631,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-017,2,2,21.55,233,chocolate,Lebanon,snack,synthetic
+synthetic-017,3,3,7.69,293,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-017,3,3,16.0,175,fattoush,Lebanon,lunch,synthetic
+synthetic-017,3,3,21.99,281,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-017,3,3,11.89,163,maamoul,Lebanon,snack,synthetic
+synthetic-017,4,4,15.48,1173,kebbe bel saynieh; bamia w riz,Lebanon,lunch,synthetic
+synthetic-017,4,4,22.02,1325,shawarma djej; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-017,5,5,9.21,351,foul,Lebanon,breakfast,synthetic
+synthetic-017,5,5,14.42,715,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-017,6,6,21.67,367,fattoush; salata,Lebanon,dinner,synthetic
+synthetic-017,7,0,7.31,327,foul,Lebanon,breakfast,synthetic
+synthetic-017,7,0,14.42,444,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-017,7,0,20.78,884,burger,Lebanon,dinner,synthetic
+synthetic-017,7,0,15.33,5,ahwe,Lebanon,snack,synthetic
+synthetic-017,7,0,15.78,174,maamoul,Lebanon,snack,synthetic
+synthetic-017,8,1,7.15,487,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-017,8,1,14.56,1251,riz w djej; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-017,8,1,21.93,897,burger,Lebanon,dinner,synthetic
+synthetic-017,8,1,20.36,235,chocolate,Lebanon,snack,synthetic
+synthetic-017,9,2,15.31,799,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-017,9,2,22.51,811,burger,Lebanon,dinner,synthetic
+synthetic-017,10,3,7.4,362,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-017,10,3,15.61,1176,mjadra; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-017,10,3,21.44,301,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-017,10,3,20.25,246,chocolate,Lebanon,snack,synthetic
+synthetic-017,10,3,11.67,159,nuts,Lebanon,snack,synthetic
+synthetic-017,11,4,13.76,564,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-017,11,4,21.98,206,salata,Lebanon,dinner,synthetic
+synthetic-017,12,5,9.4,363,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-017,12,5,15.09,1198,mloukhieh w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-017,13,6,13.87,1160,riz w djej; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-017,14,0,15.2,651,riz w djej,Lebanon,lunch,synthetic
+synthetic-017,14,0,21.72,640,burger,Lebanon,dinner,synthetic
+synthetic-017,14,0,19.79,227,nuts,Lebanon,snack,synthetic
+synthetic-017,15,1,8.34,396,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-017,15,1,14.94,775,shish barak,Lebanon,lunch,synthetic
+synthetic-017,15,1,22.69,210,salata,Lebanon,dinner,synthetic
+synthetic-017,16,2,8.22,315,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-017,16,2,15.19,706,shish barak,Lebanon,lunch,synthetic
+synthetic-017,16,2,22.2,346,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-017,16,2,18.03,368,knefe,Lebanon,snack,synthetic
+synthetic-017,17,3,6.6,401,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-017,17,3,15.16,953,kousa mehshi; warak enab,Lebanon,lunch,synthetic
+synthetic-017,17,3,19.86,106,mouz,Lebanon,snack,synthetic
+synthetic-017,17,3,15.05,67,tfeha,Lebanon,snack,synthetic
+synthetic-017,18,4,7.51,264,ka3ke,Lebanon,breakfast,synthetic
+synthetic-017,18,4,14.61,751,warak enab; fattoush,Lebanon,lunch,synthetic
+synthetic-017,18,4,16.88,272,nuts,Lebanon,snack,synthetic
+synthetic-017,19,5,15.82,266,fattoush,Lebanon,lunch,synthetic
+synthetic-017,19,5,21.3,611,fattoush; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-017,20,6,8.07,906,man2oushe jebne; fatteh,Lebanon,breakfast,synthetic
+synthetic-017,20,6,15.74,414,warak enab,Lebanon,lunch,synthetic
+synthetic-017,20,6,15.37,378,ka3ke,Lebanon,snack,synthetic
+synthetic-017,21,0,6.54,286,ka3ke,Lebanon,breakfast,synthetic
+synthetic-017,21,0,14.85,703,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-017,21,0,22.15,1044,labneh w khebez; shawarma djej,Lebanon,dinner,synthetic
+synthetic-017,22,1,14.1,618,riz w djej,Lebanon,lunch,synthetic
+synthetic-017,22,1,21.32,693,pizza,Lebanon,dinner,synthetic
+synthetic-017,22,1,12.3,108,mouz,Lebanon,snack,synthetic
+synthetic-017,23,2,7.54,412,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-017,23,2,13.83,662,fattoush; mjadra,Lebanon,lunch,synthetic
+synthetic-017,24,3,7.03,368,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-017,24,3,15.88,160,fattoush,Lebanon,lunch,synthetic
+synthetic-017,24,3,20.44,283,tabbouleh,Lebanon,dinner,synthetic
+synthetic-017,25,4,7.69,386,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-017,25,4,15.64,480,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-017,25,4,21.35,402,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-017,25,4,16.39,134,maamoul,Lebanon,snack,synthetic
+synthetic-017,26,5,10.46,485,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-017,26,5,15.63,688,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-017,26,5,20.7,863,pizza,Lebanon,dinner,synthetic
+synthetic-017,27,6,9.81,644,ka3ke; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-017,27,6,16.84,1502,shish barak; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-017,27,6,21.44,980,tawook sandwich; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-018,0,0,13.9,713,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-018,0,0,21.16,971,salata; pizza,Lebanon,dinner,synthetic
+synthetic-018,0,0,10.43,110,mouz,Lebanon,snack,synthetic
+synthetic-018,0,0,16.72,212,nuts,Lebanon,snack,synthetic
+synthetic-018,1,1,15.78,631,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-018,1,1,22.16,306,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-018,2,2,8.96,754,ka3ke; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-018,2,2,14.23,1179,mjadra; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-018,2,2,22.64,826,burger; salata,Lebanon,dinner,synthetic
+synthetic-018,2,2,11.22,279,ka3ke,Lebanon,snack,synthetic
+synthetic-018,3,3,14.68,1328,kousa mehshi; riz w djej,Lebanon,lunch,synthetic
+synthetic-018,3,3,21.38,659,shawarma djej,Lebanon,dinner,synthetic
+synthetic-018,4,4,14.9,619,bamia w riz,Lebanon,lunch,synthetic
+synthetic-018,4,4,22.37,703,tabbouleh; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-018,4,4,20.77,430,knefe,Lebanon,snack,synthetic
+synthetic-018,5,5,15.57,1186,kebbe bel saynieh; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-018,5,5,21.29,1063,tawook sandwich; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-018,5,5,13.83,511,knefe,Lebanon,snack,synthetic
+synthetic-018,5,5,20.09,276,nuts,Lebanon,snack,synthetic
+synthetic-018,6,6,15.64,721,mloukhieh w riz; fattoush,Lebanon,lunch,synthetic
+synthetic-018,6,6,12.06,536,knefe,Lebanon,snack,synthetic
+synthetic-018,7,0,16.39,593,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-018,7,0,20.01,586,burger,Lebanon,dinner,synthetic
+synthetic-018,7,0,15.3,322,ka3ke,Lebanon,snack,synthetic
+synthetic-018,7,0,15.7,290,nuts,Lebanon,snack,synthetic
+synthetic-018,8,1,8.35,747,labneh w khebez; foul,Lebanon,breakfast,synthetic
+synthetic-018,8,1,14.53,611,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-018,8,1,22.41,1113,tabbouleh; shawarma djej,Lebanon,dinner,synthetic
+synthetic-018,8,1,18.84,89,mouz,Lebanon,snack,synthetic
+synthetic-018,9,2,14.25,560,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-018,9,2,21.88,1209,man2oushe zaatar; burger,Lebanon,dinner,synthetic
+synthetic-018,9,2,23.15,182,maamoul,Lebanon,snack,synthetic
+synthetic-018,10,3,15.35,1416,mjadra; shish barak,Lebanon,lunch,synthetic
+synthetic-018,10,3,21.1,788,pizza,Lebanon,dinner,synthetic
+synthetic-018,10,3,20.47,67,tfeha,Lebanon,snack,synthetic
+synthetic-018,11,4,13.53,653,mjadra,Lebanon,lunch,synthetic
+synthetic-018,11,4,22.18,1153,fattoush; burger,Lebanon,dinner,synthetic
+synthetic-018,11,4,17.74,196,maamoul,Lebanon,snack,synthetic
+synthetic-018,11,4,17.73,175,chocolate,Lebanon,snack,synthetic
+synthetic-018,12,5,15.37,659,bamia w riz,Lebanon,lunch,synthetic
+synthetic-018,12,5,21.37,981,salata; pizza,Lebanon,dinner,synthetic
+synthetic-018,13,6,10.79,552,man2oushe jebne; ahwe,Lebanon,breakfast,synthetic
+synthetic-018,13,6,14.96,784,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-018,13,6,21.11,331,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-018,14,0,15.6,579,mjadra,Lebanon,lunch,synthetic
+synthetic-018,14,0,22.05,439,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-018,15,1,15.14,1646,shish barak; riz w djej,Lebanon,lunch,synthetic
+synthetic-018,15,1,21.98,667,man2oushe zaatar; salata,Lebanon,dinner,synthetic
+synthetic-018,15,1,22.21,175,nuts,Lebanon,snack,synthetic
+synthetic-018,15,1,13.96,75,tfeha,Lebanon,snack,synthetic
+synthetic-018,16,2,15.22,258,fattoush,Lebanon,lunch,synthetic
+synthetic-018,16,2,22.13,165,salata,Lebanon,dinner,synthetic
+synthetic-018,16,2,12.92,347,ka3ke,Lebanon,snack,synthetic
+synthetic-018,16,2,14.85,252,chocolate,Lebanon,snack,synthetic
+synthetic-018,17,3,9.82,775,foul; ka3ke,Lebanon,breakfast,synthetic
+synthetic-018,17,3,15.0,1058,riz w djej; warak enab,Lebanon,lunch,synthetic
+synthetic-018,17,3,22.05,563,burger,Lebanon,dinner,synthetic
+synthetic-018,17,3,23.44,169,nuts,Lebanon,snack,synthetic
+synthetic-018,18,4,16.09,599,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-018,18,4,21.24,207,fattoush,Lebanon,dinner,synthetic
+synthetic-018,19,5,15.99,636,bamia w riz,Lebanon,lunch,synthetic
+synthetic-018,19,5,22.36,648,pizza,Lebanon,dinner,synthetic
+synthetic-018,20,6,12.66,349,ka3ke,Lebanon,breakfast,synthetic
+synthetic-018,20,6,14.74,606,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-018,20,6,21.76,1075,salata; burger,Lebanon,dinner,synthetic
+synthetic-018,21,0,21.97,871,shawarma djej,Lebanon,dinner,synthetic
+synthetic-018,21,0,17.66,50,ahwe,Lebanon,snack,synthetic
+synthetic-018,22,1,9.76,892,fatteh; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-018,22,1,14.42,1286,mloukhieh w riz; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-018,22,1,21.96,710,burger,Lebanon,dinner,synthetic
+synthetic-018,22,1,20.78,120,mouz,Lebanon,snack,synthetic
+synthetic-018,23,2,15.27,717,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-018,23,2,21.97,499,salata; fattoush,Lebanon,dinner,synthetic
+synthetic-018,23,2,17.48,105,mouz,Lebanon,snack,synthetic
+synthetic-018,24,3,15.88,1334,bamia w riz; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-018,24,3,21.8,157,salata,Lebanon,dinner,synthetic
+synthetic-018,24,3,20.12,169,chocolate,Lebanon,snack,synthetic
+synthetic-018,24,3,13.3,58,ahwe,Lebanon,snack,synthetic
+synthetic-018,25,4,14.71,776,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-018,26,5,10.97,892,bayd w khebez; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-018,26,5,15.1,1328,kebbe bel saynieh; shish barak,Lebanon,lunch,synthetic
+synthetic-018,26,5,22.12,815,shawarma djej,Lebanon,dinner,synthetic
+synthetic-018,27,6,10.3,425,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-018,27,6,16.55,585,mjadra,Lebanon,lunch,synthetic
+synthetic-018,27,6,14.79,255,chocolate,Lebanon,snack,synthetic
+synthetic-019,0,0,7.4,301,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-019,0,0,15.38,556,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-019,0,0,20.47,260,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-019,0,0,12.18,251,chocolate,Lebanon,snack,synthetic
+synthetic-019,1,1,7.35,56,ahwe,Lebanon,breakfast,synthetic
+synthetic-019,1,1,13.36,1282,riz w djej; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-019,1,1,11.6,153,maamoul,Lebanon,snack,synthetic
+synthetic-019,2,2,12.75,453,bamia w riz,Lebanon,lunch,synthetic
+synthetic-019,3,3,5.82,363,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-019,3,3,15.82,1158,riz w djej; bamia w riz,Lebanon,lunch,synthetic
+synthetic-019,3,3,19.83,671,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-019,3,3,13.81,313,ka3ke,Lebanon,snack,synthetic
+synthetic-019,4,4,6.13,663,labneh w khebez; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-019,4,4,14.29,640,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-019,4,4,19.57,259,fattoush,Lebanon,dinner,synthetic
+synthetic-019,4,4,18.25,99,tfeha,Lebanon,snack,synthetic
+synthetic-019,4,4,12.55,173,nuts,Lebanon,snack,synthetic
+synthetic-019,5,5,7.77,640,bayd w khebez; ka3ke,Lebanon,breakfast,synthetic
+synthetic-019,5,5,12.85,593,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-019,5,5,20.32,407,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-019,6,6,15.44,732,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-019,6,6,21.22,1176,tawook sandwich; burger,Lebanon,dinner,synthetic
+synthetic-019,6,6,12.86,443,knefe,Lebanon,snack,synthetic
+synthetic-019,7,0,14.22,589,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-019,7,0,19.4,195,salata,Lebanon,dinner,synthetic
+synthetic-019,8,1,13.12,903,mloukhieh w riz; fattoush,Lebanon,lunch,synthetic
+synthetic-019,8,1,20.17,187,salata,Lebanon,dinner,synthetic
+synthetic-019,8,1,11.62,371,ka3ke,Lebanon,snack,synthetic
+synthetic-019,8,1,17.92,286,nuts,Lebanon,snack,synthetic
+synthetic-019,9,2,7.04,461,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-019,9,2,19.38,814,pizza,Lebanon,dinner,synthetic
+synthetic-019,9,2,23.16,70,tfeha,Lebanon,snack,synthetic
+synthetic-019,9,2,22.08,283,ka3ke,Lebanon,snack,synthetic
+synthetic-019,10,3,14.05,1347,warak enab; shish barak,Lebanon,lunch,synthetic
+synthetic-019,11,4,6.87,396,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-019,11,4,13.53,152,fattoush,Lebanon,lunch,synthetic
+synthetic-019,11,4,20.02,1061,pizza; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-019,11,4,12.79,318,ka3ke,Lebanon,snack,synthetic
+synthetic-019,12,5,7.68,319,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-019,12,5,14.73,607,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-019,13,6,8.57,788,fatteh; ka3ke,Lebanon,breakfast,synthetic
+synthetic-019,13,6,19.66,566,labneh w khebez; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-019,14,0,6.46,762,man2oushe jebne; ka3ke,Lebanon,breakfast,synthetic
+synthetic-019,14,0,15.05,861,fattoush; bamia w riz,Lebanon,lunch,synthetic
+synthetic-019,14,0,21.56,233,tabbouleh,Lebanon,dinner,synthetic
+synthetic-019,14,0,18.87,302,ka3ke,Lebanon,snack,synthetic
+synthetic-019,14,0,21.72,159,maamoul,Lebanon,snack,synthetic
+synthetic-019,15,1,7.35,51,ahwe,Lebanon,breakfast,synthetic
+synthetic-019,15,1,14.86,505,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-019,15,1,19.11,195,fattoush,Lebanon,dinner,synthetic
+synthetic-019,16,2,6.89,484,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-019,16,2,14.68,551,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-019,16,2,20.47,560,burger,Lebanon,dinner,synthetic
+synthetic-019,16,2,22.27,80,mouz,Lebanon,snack,synthetic
+synthetic-019,17,3,6.87,629,man2oushe zaatar; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-019,17,3,14.51,936,kousa mehshi; mjadra,Lebanon,lunch,synthetic
+synthetic-019,18,4,7.2,311,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-019,18,4,14.76,525,bamia w riz,Lebanon,lunch,synthetic
+synthetic-019,18,4,20.02,206,salata,Lebanon,dinner,synthetic
+synthetic-019,18,4,18.47,150,chocolate,Lebanon,snack,synthetic
+synthetic-019,19,5,8.57,703,bayd w khebez; ka3ke,Lebanon,breakfast,synthetic
+synthetic-019,19,5,20.8,507,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-019,20,6,15.54,188,fattoush,Lebanon,lunch,synthetic
+synthetic-019,20,6,19.93,821,burger,Lebanon,dinner,synthetic
+synthetic-019,21,0,13.99,734,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-019,21,0,20.72,367,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-019,21,0,21.04,80,mouz,Lebanon,snack,synthetic
+synthetic-019,21,0,14.7,187,chocolate,Lebanon,snack,synthetic
+synthetic-019,22,1,13.55,259,fattoush,Lebanon,lunch,synthetic
+synthetic-019,22,1,20.07,505,labneh w khebez; fattoush,Lebanon,dinner,synthetic
+synthetic-019,23,2,6.09,760,ka3ke; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-019,23,2,13.91,577,bamia w riz,Lebanon,lunch,synthetic
+synthetic-019,23,2,20.56,1110,salata; pizza,Lebanon,dinner,synthetic
+synthetic-019,23,2,18.12,248,nuts,Lebanon,snack,synthetic
+synthetic-019,24,3,14.43,1043,mjadra; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-019,24,3,18.63,685,shawarma djej,Lebanon,dinner,synthetic
+synthetic-019,25,4,7.48,14,ahwe,Lebanon,breakfast,synthetic
+synthetic-019,25,4,14.46,1017,warak enab; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-019,25,4,20.71,180,fattoush,Lebanon,dinner,synthetic
+synthetic-019,26,5,7.23,472,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-019,26,5,16.51,1312,riz w djej; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-019,26,5,20.49,512,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-019,26,5,10.73,80,mouz,Lebanon,snack,synthetic
+synthetic-019,27,6,8.85,626,ka3ke; foul,Lebanon,breakfast,synthetic
+synthetic-019,27,6,15.77,580,riz w djej,Lebanon,lunch,synthetic
+synthetic-019,27,6,20.18,948,shawarma djej; fattoush,Lebanon,dinner,synthetic
+synthetic-019,27,6,16.35,85,tfeha,Lebanon,snack,synthetic
+synthetic-020,0,0,7.91,806,bayd w khebez; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-020,0,0,14.34,1294,kebbe bel saynieh; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-020,0,0,21.88,791,salata; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-020,1,1,15.34,469,mjadra,Lebanon,lunch,synthetic
+synthetic-020,1,1,22.78,307,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-020,1,1,12.63,222,nuts,Lebanon,snack,synthetic
+synthetic-020,2,2,16.23,1260,mloukhieh w riz; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-020,3,3,14.81,691,mjadra,Lebanon,lunch,synthetic
+synthetic-020,3,3,10.62,252,ka3ke,Lebanon,snack,synthetic
+synthetic-020,4,4,8.39,832,man2oushe jebne; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-020,4,4,14.7,656,bamia w riz,Lebanon,lunch,synthetic
+synthetic-020,4,4,21.18,800,shawarma djej,Lebanon,dinner,synthetic
+synthetic-020,5,5,10.91,714,man2oushe jebne; ka3ke,Lebanon,breakfast,synthetic
+synthetic-020,5,5,15.6,1088,riz w djej; fattoush,Lebanon,lunch,synthetic
+synthetic-020,5,5,22.09,547,salata; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-020,5,5,11.06,23,ahwe,Lebanon,snack,synthetic
+synthetic-020,6,6,11.43,359,ahwe; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-020,6,6,14.43,640,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-020,6,6,21.63,648,pizza,Lebanon,dinner,synthetic
+synthetic-020,6,6,18.19,430,knefe,Lebanon,snack,synthetic
+synthetic-020,6,6,22.93,225,chocolate,Lebanon,snack,synthetic
+synthetic-020,7,0,15.01,695,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-020,7,0,22.06,181,fattoush,Lebanon,dinner,synthetic
+synthetic-020,7,0,13.48,360,knefe,Lebanon,snack,synthetic
+synthetic-020,8,1,9.23,626,ka3ke; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-020,8,1,13.93,1229,shish barak; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-020,8,1,20.97,1151,shawarma djej; tabbouleh,Lebanon,dinner,synthetic
+synthetic-020,8,1,14.95,69,tfeha,Lebanon,snack,synthetic
+synthetic-020,9,2,8.78,838,man2oushe jebne; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-020,9,2,14.86,1070,bamia w riz; shish barak,Lebanon,lunch,synthetic
+synthetic-020,9,2,21.8,177,chocolate,Lebanon,snack,synthetic
+synthetic-020,10,3,9.19,438,ahwe; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-020,10,3,15.29,489,bamia w riz,Lebanon,lunch,synthetic
+synthetic-020,10,3,20.73,204,fattoush,Lebanon,dinner,synthetic
+synthetic-020,10,3,12.87,41,ahwe,Lebanon,snack,synthetic
+synthetic-020,11,4,16.84,608,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-020,11,4,22.3,688,burger,Lebanon,dinner,synthetic
+synthetic-020,11,4,23.21,295,ka3ke,Lebanon,snack,synthetic
+synthetic-020,12,5,14.94,1289,fasolia w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-020,12,5,21.66,725,burger,Lebanon,dinner,synthetic
+synthetic-020,12,5,17.08,292,ka3ke,Lebanon,snack,synthetic
+synthetic-020,13,6,16.25,645,fattoush; warak enab,Lebanon,lunch,synthetic
+synthetic-020,13,6,20.8,905,tabbouleh; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-020,13,6,14.79,232,chocolate,Lebanon,snack,synthetic
+synthetic-020,14,0,8.73,14,ahwe,Lebanon,breakfast,synthetic
+synthetic-020,14,0,15.22,429,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-020,14,0,20.68,1066,burger; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-020,15,1,8.33,346,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-020,15,1,13.95,453,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-020,15,1,21.52,689,shawarma djej,Lebanon,dinner,synthetic
+synthetic-020,16,2,8.91,405,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-020,16,2,20.28,438,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-020,16,2,18.76,205,maamoul,Lebanon,snack,synthetic
+synthetic-020,17,3,14.68,1187,warak enab; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-020,17,3,22.11,656,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-020,17,3,15.88,85,mouz,Lebanon,snack,synthetic
+synthetic-020,17,3,13.85,99,tfeha,Lebanon,snack,synthetic
+synthetic-020,18,4,9.84,507,fatteh,Lebanon,breakfast,synthetic
+synthetic-020,18,4,14.07,732,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-020,18,4,21.07,1319,burger; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-020,18,4,16.8,381,knefe,Lebanon,snack,synthetic
+synthetic-020,19,5,11.34,885,fatteh; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-020,19,5,14.65,522,warak enab,Lebanon,lunch,synthetic
+synthetic-020,19,5,22.14,712,shawarma djej,Lebanon,dinner,synthetic
+synthetic-020,19,5,20.56,60,tfeha,Lebanon,snack,synthetic
+synthetic-020,20,6,14.51,1192,warak enab; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-020,20,6,20.85,576,burger,Lebanon,dinner,synthetic
+synthetic-020,20,6,14.52,152,maamoul,Lebanon,snack,synthetic
+synthetic-020,21,0,8.86,325,foul,Lebanon,breakfast,synthetic
+synthetic-020,21,0,14.2,1221,riz w djej; bamia w riz,Lebanon,lunch,synthetic
+synthetic-020,21,0,22.04,1123,burger; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-020,22,1,8.09,853,man2oushe jebne; fatteh,Lebanon,breakfast,synthetic
+synthetic-020,22,1,15.08,1378,riz w djej; shish barak,Lebanon,lunch,synthetic
+synthetic-020,22,1,12.07,206,nuts,Lebanon,snack,synthetic
+synthetic-020,22,1,18.34,299,ka3ke,Lebanon,snack,synthetic
+synthetic-020,23,2,9.27,724,man2oushe zaatar; ka3ke,Lebanon,breakfast,synthetic
+synthetic-020,23,2,13.53,612,shish barak,Lebanon,lunch,synthetic
+synthetic-020,23,2,21.39,222,fattoush,Lebanon,dinner,synthetic
+synthetic-020,24,3,14.23,375,warak enab,Lebanon,lunch,synthetic
+synthetic-020,24,3,22.32,355,knefe,Lebanon,snack,synthetic
+synthetic-020,25,4,9.18,402,fatteh,Lebanon,breakfast,synthetic
+synthetic-020,25,4,15.41,158,fattoush,Lebanon,lunch,synthetic
+synthetic-020,25,4,22.45,388,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-020,25,4,20.92,507,knefe,Lebanon,snack,synthetic
+synthetic-020,26,5,9.86,722,labneh w khebez; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-020,26,5,21.98,667,shawarma djej,Lebanon,dinner,synthetic
+synthetic-020,26,5,10.4,206,chocolate,Lebanon,snack,synthetic
+synthetic-020,26,5,10.31,88,mouz,Lebanon,snack,synthetic
+synthetic-020,27,6,15.56,481,warak enab,Lebanon,lunch,synthetic
+synthetic-020,27,6,21.48,214,tabbouleh,Lebanon,dinner,synthetic
+synthetic-020,27,6,16.31,200,chocolate,Lebanon,snack,synthetic
+synthetic-021,0,0,9.28,808,fatteh; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-021,0,0,15.99,696,warak enab; fattoush,Lebanon,lunch,synthetic
+synthetic-021,0,0,19.97,316,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-021,0,0,15.72,392,knefe,Lebanon,snack,synthetic
+synthetic-021,1,1,7.76,359,ka3ke,Lebanon,breakfast,synthetic
+synthetic-021,1,1,15.73,462,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-021,1,1,21.43,245,tabbouleh,Lebanon,dinner,synthetic
+synthetic-021,1,1,14.76,14,ahwe,Lebanon,snack,synthetic
+synthetic-021,1,1,10.4,12,ahwe,Lebanon,snack,synthetic
+synthetic-021,2,2,14.02,1026,mjadra; warak enab,Lebanon,lunch,synthetic
+synthetic-021,2,2,20.41,155,salata,Lebanon,dinner,synthetic
+synthetic-021,2,2,22.13,115,mouz,Lebanon,snack,synthetic
+synthetic-021,3,3,9.44,331,ka3ke,Lebanon,breakfast,synthetic
+synthetic-021,3,3,15.39,525,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-021,3,3,19.99,623,pizza,Lebanon,dinner,synthetic
+synthetic-021,3,3,19.21,357,ka3ke,Lebanon,snack,synthetic
+synthetic-021,4,4,14.79,794,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-021,4,4,19.92,745,pizza,Lebanon,dinner,synthetic
+synthetic-021,5,5,14.88,598,shish barak,Lebanon,lunch,synthetic
+synthetic-021,5,5,18.7,197,maamoul,Lebanon,snack,synthetic
+synthetic-021,6,6,9.88,59,ahwe,Lebanon,breakfast,synthetic
+synthetic-021,6,6,15.15,1248,mjadra; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-021,6,6,20.29,614,shawarma djej,Lebanon,dinner,synthetic
+synthetic-021,6,6,10.64,60,tfeha,Lebanon,snack,synthetic
+synthetic-021,6,6,14.03,176,chocolate,Lebanon,snack,synthetic
+synthetic-021,7,0,8.61,600,fatteh,Lebanon,breakfast,synthetic
+synthetic-021,7,0,15.52,462,mjadra,Lebanon,lunch,synthetic
+synthetic-021,7,0,20.0,517,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-021,7,0,23.36,49,ahwe,Lebanon,snack,synthetic
+synthetic-021,7,0,22.61,189,maamoul,Lebanon,snack,synthetic
+synthetic-021,8,1,7.3,695,bayd w khebez; ka3ke,Lebanon,breakfast,synthetic
+synthetic-021,8,1,15.67,1341,bamia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-021,8,1,20.62,1137,pizza; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-021,9,2,16.0,1236,mloukhieh w riz; mjadra,Lebanon,lunch,synthetic
+synthetic-021,9,2,20.65,608,shawarma djej,Lebanon,dinner,synthetic
+synthetic-021,10,3,15.34,899,bamia w riz; fattoush,Lebanon,lunch,synthetic
+synthetic-021,10,3,20.51,935,pizza,Lebanon,dinner,synthetic
+synthetic-021,11,4,15.35,963,mloukhieh w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-021,11,4,20.86,634,burger,Lebanon,dinner,synthetic
+synthetic-021,11,4,21.72,276,ka3ke,Lebanon,snack,synthetic
+synthetic-021,12,5,15.81,743,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-021,12,5,21.98,925,salata; pizza,Lebanon,dinner,synthetic
+synthetic-021,13,6,15.88,689,shish barak,Lebanon,lunch,synthetic
+synthetic-021,13,6,21.19,462,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-021,13,6,16.86,228,maamoul,Lebanon,snack,synthetic
+synthetic-021,14,0,15.06,1091,mloukhieh w riz; mjadra,Lebanon,lunch,synthetic
+synthetic-021,14,0,15.85,62,tfeha,Lebanon,snack,synthetic
+synthetic-021,14,0,19.2,311,ka3ke,Lebanon,snack,synthetic
+synthetic-021,15,1,16.16,626,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-021,15,1,19.39,202,fattoush,Lebanon,dinner,synthetic
+synthetic-021,15,1,15.3,45,ahwe,Lebanon,snack,synthetic
+synthetic-021,16,2,7.8,747,foul; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-021,16,2,15.91,720,riz w djej,Lebanon,lunch,synthetic
+synthetic-021,16,2,20.66,153,fattoush,Lebanon,dinner,synthetic
+synthetic-021,16,2,16.44,459,knefe,Lebanon,snack,synthetic
+synthetic-021,16,2,14.12,6,ahwe,Lebanon,snack,synthetic
+synthetic-021,17,3,14.63,676,shish barak,Lebanon,lunch,synthetic
+synthetic-021,17,3,14.75,378,knefe,Lebanon,snack,synthetic
+synthetic-021,17,3,16.4,61,tfeha,Lebanon,snack,synthetic
+synthetic-021,18,4,7.32,427,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-021,18,4,14.8,1254,kousa mehshi; shish barak,Lebanon,lunch,synthetic
+synthetic-021,18,4,20.14,1100,labneh w khebez; pizza,Lebanon,dinner,synthetic
+synthetic-021,19,5,9.64,811,man2oushe zaatar; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-021,19,5,16.45,1211,riz w djej; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-021,19,5,19.78,734,burger,Lebanon,dinner,synthetic
+synthetic-021,19,5,16.54,172,nuts,Lebanon,snack,synthetic
+synthetic-021,19,5,13.64,246,nuts,Lebanon,snack,synthetic
+synthetic-021,20,6,8.86,365,labneh w khebez; ahwe,Lebanon,breakfast,synthetic
+synthetic-021,20,6,15.07,256,fattoush,Lebanon,lunch,synthetic
+synthetic-021,20,6,19.15,298,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-021,20,6,23.33,97,tfeha,Lebanon,snack,synthetic
+synthetic-021,21,0,7.86,48,ahwe,Lebanon,breakfast,synthetic
+synthetic-021,21,0,15.53,626,shish barak,Lebanon,lunch,synthetic
+synthetic-021,21,0,21.42,601,labneh w khebez; fattoush,Lebanon,dinner,synthetic
+synthetic-021,21,0,11.49,266,ka3ke,Lebanon,snack,synthetic
+synthetic-021,22,1,8.31,425,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-021,22,1,21.14,251,ka3ke,Lebanon,snack,synthetic
+synthetic-021,23,2,8.56,655,labneh w khebez; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-021,23,2,15.87,1384,mloukhieh w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-021,23,2,20.6,98,mouz,Lebanon,snack,synthetic
+synthetic-021,24,3,15.6,735,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-021,24,3,19.28,294,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-021,24,3,15.39,202,maamoul,Lebanon,snack,synthetic
+synthetic-021,25,4,8.56,512,ahwe; fatteh,Lebanon,breakfast,synthetic
+synthetic-021,25,4,15.94,485,mjadra,Lebanon,lunch,synthetic
+synthetic-021,25,4,20.39,1248,pizza; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-021,25,4,17.65,440,knefe,Lebanon,snack,synthetic
+synthetic-021,26,5,10.63,462,fatteh,Lebanon,breakfast,synthetic
+synthetic-021,26,5,16.6,1040,bamia w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-021,26,5,20.66,914,labneh w khebez; shawarma djej,Lebanon,dinner,synthetic
+synthetic-021,26,5,11.19,121,maamoul,Lebanon,snack,synthetic
+synthetic-021,27,6,10.22,424,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-021,27,6,15.47,1012,shish barak; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-021,27,6,20.24,916,salata; shawarma djej,Lebanon,dinner,synthetic
+synthetic-022,0,0,8.96,367,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-022,0,0,14.93,611,riz w djej,Lebanon,lunch,synthetic
+synthetic-022,0,0,20.73,678,tawook sandwich; tabbouleh,Lebanon,dinner,synthetic
+synthetic-022,0,0,18.42,356,knefe,Lebanon,snack,synthetic
+synthetic-022,1,1,7.45,556,fatteh,Lebanon,breakfast,synthetic
+synthetic-022,1,1,15.34,1258,shish barak; mjadra,Lebanon,lunch,synthetic
+synthetic-022,2,2,6.7,500,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-022,2,2,14.49,570,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-022,2,2,20.69,747,burger,Lebanon,dinner,synthetic
+synthetic-022,2,2,16.49,109,mouz,Lebanon,snack,synthetic
+synthetic-022,3,3,6.05,978,fatteh; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-022,3,3,13.98,646,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-022,4,4,15.09,549,bamia w riz,Lebanon,lunch,synthetic
+synthetic-022,4,4,21.15,805,tawook sandwich; fattoush,Lebanon,dinner,synthetic
+synthetic-022,4,4,21.55,46,ahwe,Lebanon,snack,synthetic
+synthetic-022,4,4,16.79,34,ahwe,Lebanon,snack,synthetic
+synthetic-022,5,5,8.46,381,ahwe; foul,Lebanon,breakfast,synthetic
+synthetic-022,5,5,15.4,699,bamia w riz; fattoush,Lebanon,lunch,synthetic
+synthetic-022,5,5,20.45,652,man2oushe zaatar; salata,Lebanon,dinner,synthetic
+synthetic-022,5,5,10.92,82,mouz,Lebanon,snack,synthetic
+synthetic-022,6,6,14.93,553,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-022,6,6,20.33,765,burger,Lebanon,dinner,synthetic
+synthetic-022,6,6,14.37,83,mouz,Lebanon,snack,synthetic
+synthetic-022,7,0,8.0,465,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-022,7,0,15.38,843,riz w djej,Lebanon,lunch,synthetic
+synthetic-022,7,0,19.69,439,tabbouleh; salata,Lebanon,dinner,synthetic
+synthetic-022,8,1,6.1,324,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-022,8,1,15.52,571,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-022,9,2,8.03,461,ahwe; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-022,9,2,14.59,1271,shish barak; bamia w riz,Lebanon,lunch,synthetic
+synthetic-022,9,2,20.66,379,salata; fattoush,Lebanon,dinner,synthetic
+synthetic-022,10,3,8.01,313,foul,Lebanon,breakfast,synthetic
+synthetic-022,10,3,15.43,912,bamia w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-022,10,3,11.36,314,ka3ke,Lebanon,snack,synthetic
+synthetic-022,11,4,7.25,439,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-022,11,4,15.33,1373,mjadra; shish barak,Lebanon,lunch,synthetic
+synthetic-022,11,4,20.23,880,shawarma djej; salata,Lebanon,dinner,synthetic
+synthetic-022,11,4,22.58,301,ka3ke,Lebanon,snack,synthetic
+synthetic-022,11,4,16.75,53,ahwe,Lebanon,snack,synthetic
+synthetic-022,12,5,15.24,587,shish barak,Lebanon,lunch,synthetic
+synthetic-022,12,5,20.47,942,shawarma djej; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-022,13,6,9.47,427,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-022,13,6,13.74,1242,mloukhieh w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-022,13,6,19.76,308,ka3ke,Lebanon,snack,synthetic
+synthetic-022,14,0,14.31,1209,kebbe bel saynieh; bamia w riz,Lebanon,lunch,synthetic
+synthetic-022,14,0,21.06,614,burger,Lebanon,dinner,synthetic
+synthetic-022,14,0,19.21,229,maamoul,Lebanon,snack,synthetic
+synthetic-022,15,1,6.13,360,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-022,15,1,13.72,600,mjadra,Lebanon,lunch,synthetic
+synthetic-022,15,1,12.61,74,tfeha,Lebanon,snack,synthetic
+synthetic-022,16,2,5.93,633,foul; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-022,16,2,14.64,774,riz w djej,Lebanon,lunch,synthetic
+synthetic-022,16,2,20.69,261,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-022,17,3,7.3,539,fatteh,Lebanon,breakfast,synthetic
+synthetic-022,17,3,14.85,732,shish barak,Lebanon,lunch,synthetic
+synthetic-022,17,3,19.92,965,pizza,Lebanon,dinner,synthetic
+synthetic-022,18,4,7.55,843,man2oushe jebne; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-022,18,4,15.21,811,fattoush; shish barak,Lebanon,lunch,synthetic
+synthetic-022,18,4,20.35,283,fattoush,Lebanon,dinner,synthetic
+synthetic-022,18,4,14.3,228,nuts,Lebanon,snack,synthetic
+synthetic-022,19,5,8.59,58,ahwe,Lebanon,breakfast,synthetic
+synthetic-022,19,5,15.0,571,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-022,19,5,22.11,858,burger; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-022,19,5,22.87,348,ka3ke,Lebanon,snack,synthetic
+synthetic-022,20,6,8.28,882,bayd w khebez; fatteh,Lebanon,breakfast,synthetic
+synthetic-022,20,6,15.81,777,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-022,20,6,21.17,811,shawarma djej,Lebanon,dinner,synthetic
+synthetic-022,21,0,6.84,768,man2oushe zaatar; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-022,21,0,16.02,719,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-022,21,0,20.77,1733,pizza; burger,Lebanon,dinner,synthetic
+synthetic-022,21,0,15.86,291,ka3ke,Lebanon,snack,synthetic
+synthetic-022,21,0,15.77,239,maamoul,Lebanon,snack,synthetic
+synthetic-022,22,1,7.09,486,fatteh,Lebanon,breakfast,synthetic
+synthetic-022,22,1,16.1,1147,warak enab; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-022,22,1,11.15,22,ahwe,Lebanon,snack,synthetic
+synthetic-022,23,2,7.05,34,ahwe,Lebanon,breakfast,synthetic
+synthetic-022,23,2,14.57,554,shish barak,Lebanon,lunch,synthetic
+synthetic-022,23,2,20.51,683,shawarma djej,Lebanon,dinner,synthetic
+synthetic-022,23,2,18.92,513,knefe,Lebanon,snack,synthetic
+synthetic-022,23,2,21.29,254,nuts,Lebanon,snack,synthetic
+synthetic-022,24,3,14.38,682,riz w djej,Lebanon,lunch,synthetic
+synthetic-022,24,3,20.35,376,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-022,25,4,14.69,1534,kebbe bel saynieh; riz w djej,Lebanon,lunch,synthetic
+synthetic-022,26,5,8.28,261,ka3ke,Lebanon,breakfast,synthetic
+synthetic-022,26,5,22.07,496,tabbouleh; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-022,26,5,23.17,378,knefe,Lebanon,snack,synthetic
+synthetic-022,27,6,8.85,436,fatteh,Lebanon,breakfast,synthetic
+synthetic-022,27,6,14.45,555,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-022,27,6,21.98,404,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-022,27,6,10.96,35,ahwe,Lebanon,snack,synthetic
+synthetic-023,0,0,13.88,562,warak enab,Lebanon,lunch,synthetic
+synthetic-023,0,0,20.58,69,tfeha,Lebanon,snack,synthetic
+synthetic-023,0,0,19.62,140,maamoul,Lebanon,snack,synthetic
+synthetic-023,1,1,9.92,420,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-023,1,1,11.49,793,bamia w riz; fattoush,Lebanon,lunch,synthetic
+synthetic-023,1,1,18.6,297,tabbouleh,Lebanon,dinner,synthetic
+synthetic-023,1,1,19.91,312,ka3ke,Lebanon,snack,synthetic
+synthetic-023,1,1,17.28,20,ahwe,Lebanon,snack,synthetic
+synthetic-023,2,2,8.58,442,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-023,2,2,15.46,1493,shish barak; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-023,2,2,19.31,287,fattoush,Lebanon,dinner,synthetic
+synthetic-023,2,2,14.89,254,nuts,Lebanon,snack,synthetic
+synthetic-023,3,3,8.62,407,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-023,3,3,13.92,1293,riz w djej; shish barak,Lebanon,lunch,synthetic
+synthetic-023,3,3,18.96,585,shawarma djej,Lebanon,dinner,synthetic
+synthetic-023,4,4,14.78,356,warak enab,Lebanon,lunch,synthetic
+synthetic-023,4,4,19.09,764,fattoush; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-023,5,5,10.39,277,ka3ke,Lebanon,breakfast,synthetic
+synthetic-023,5,5,14.8,1374,kebbe bel saynieh; mjadra,Lebanon,lunch,synthetic
+synthetic-023,5,5,18.84,872,burger,Lebanon,dinner,synthetic
+synthetic-023,6,6,10.44,393,man2oushe jebne; ahwe,Lebanon,breakfast,synthetic
+synthetic-023,6,6,13.86,1211,kousa mehshi; shish barak,Lebanon,lunch,synthetic
+synthetic-023,6,6,19.93,280,fattoush,Lebanon,dinner,synthetic
+synthetic-023,7,0,9.42,482,fatteh,Lebanon,breakfast,synthetic
+synthetic-023,7,0,14.55,593,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-023,7,0,20.38,160,fattoush,Lebanon,dinner,synthetic
+synthetic-023,7,0,17.83,260,nuts,Lebanon,snack,synthetic
+synthetic-023,7,0,21.39,330,ka3ke,Lebanon,snack,synthetic
+synthetic-023,8,1,13.99,697,riz w djej,Lebanon,lunch,synthetic
+synthetic-023,8,1,16.57,277,ka3ke,Lebanon,snack,synthetic
+synthetic-023,9,2,9.69,731,foul; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-023,9,2,15.02,644,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-023,9,2,19.58,1480,burger; pizza,Lebanon,dinner,synthetic
+synthetic-023,10,3,9.16,422,fatteh,Lebanon,breakfast,synthetic
+synthetic-023,10,3,13.37,687,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-023,10,3,22.0,102,mouz,Lebanon,snack,synthetic
+synthetic-023,11,4,8.03,689,man2oushe jebne; ka3ke,Lebanon,breakfast,synthetic
+synthetic-023,11,4,14.1,688,mjadra,Lebanon,lunch,synthetic
+synthetic-023,11,4,19.76,590,salata; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-023,11,4,13.73,100,tfeha,Lebanon,snack,synthetic
+synthetic-023,12,5,11.17,313,ahwe; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-023,12,5,13.88,1304,mjadra; bamia w riz,Lebanon,lunch,synthetic
+synthetic-023,12,5,20.14,795,tabbouleh; shawarma djej,Lebanon,dinner,synthetic
+synthetic-023,12,5,20.99,492,knefe,Lebanon,snack,synthetic
+synthetic-023,13,6,11.57,332,labneh w khebez; ahwe,Lebanon,breakfast,synthetic
+synthetic-023,13,6,13.87,991,shish barak; fattoush,Lebanon,lunch,synthetic
+synthetic-023,13,6,13.17,425,knefe,Lebanon,snack,synthetic
+synthetic-023,13,6,14.71,94,mouz,Lebanon,snack,synthetic
+synthetic-023,14,0,12.84,495,mjadra,Lebanon,lunch,synthetic
+synthetic-023,14,0,19.15,329,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-023,14,0,13.34,49,ahwe,Lebanon,snack,synthetic
+synthetic-023,15,1,11.13,529,fatteh,Lebanon,breakfast,synthetic
+synthetic-023,15,1,14.49,365,warak enab,Lebanon,lunch,synthetic
+synthetic-023,15,1,18.4,736,man2oushe zaatar; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-023,15,1,15.56,233,maamoul,Lebanon,snack,synthetic
+synthetic-023,15,1,13.17,222,maamoul,Lebanon,snack,synthetic
+synthetic-023,16,2,9.52,901,labneh w khebez; fatteh,Lebanon,breakfast,synthetic
+synthetic-023,16,2,14.71,1037,mjadra; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-023,16,2,20.31,817,shawarma djej; salata,Lebanon,dinner,synthetic
+synthetic-023,17,3,9.54,737,foul; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-023,17,3,13.76,551,bamia w riz,Lebanon,lunch,synthetic
+synthetic-023,17,3,19.33,536,tabbouleh; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-023,18,4,9.5,431,bayd w khebez; ahwe,Lebanon,breakfast,synthetic
+synthetic-023,18,4,13.67,577,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-023,18,4,21.23,213,tabbouleh,Lebanon,dinner,synthetic
+synthetic-023,19,5,14.44,579,mjadra,Lebanon,lunch,synthetic
+synthetic-023,19,5,19.37,1437,burger; shawarma djej,Lebanon,dinner,synthetic
+synthetic-023,19,5,21.64,174,chocolate,Lebanon,snack,synthetic
+synthetic-023,20,6,11.32,737,man2oushe zaatar; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-023,20,6,13.76,517,mjadra,Lebanon,lunch,synthetic
+synthetic-023,20,6,19.5,1518,pizza; burger,Lebanon,dinner,synthetic
+synthetic-023,20,6,15.74,94,mouz,Lebanon,snack,synthetic
+synthetic-023,21,0,10.05,465,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-023,21,0,13.26,156,fattoush,Lebanon,lunch,synthetic
+synthetic-023,21,0,19.58,264,tabbouleh,Lebanon,dinner,synthetic
+synthetic-023,21,0,19.82,35,ahwe,Lebanon,snack,synthetic
+synthetic-023,22,1,9.46,876,labneh w khebez; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-023,22,1,14.43,486,mjadra,Lebanon,lunch,synthetic
+synthetic-023,22,1,17.8,867,pizza,Lebanon,dinner,synthetic
+synthetic-023,23,2,9.39,354,ka3ke,Lebanon,breakfast,synthetic
+synthetic-023,23,2,13.2,676,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-023,23,2,19.34,225,salata,Lebanon,dinner,synthetic
+synthetic-023,24,3,9.92,777,man2oushe jebne; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-023,24,3,13.26,556,riz w djej,Lebanon,lunch,synthetic
+synthetic-023,24,3,20.57,131,salata,Lebanon,dinner,synthetic
+synthetic-023,24,3,17.49,200,chocolate,Lebanon,snack,synthetic
+synthetic-023,24,3,19.99,379,knefe,Lebanon,snack,synthetic
+synthetic-023,25,4,14.0,425,warak enab,Lebanon,lunch,synthetic
+synthetic-023,25,4,18.81,789,labneh w khebez; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-023,25,4,15.64,186,chocolate,Lebanon,snack,synthetic
+synthetic-023,25,4,10.12,302,ka3ke,Lebanon,snack,synthetic
+synthetic-023,26,5,10.2,5,ahwe,Lebanon,breakfast,synthetic
+synthetic-023,26,5,13.75,395,warak enab,Lebanon,lunch,synthetic
+synthetic-023,26,5,20.03,634,pizza,Lebanon,dinner,synthetic
+synthetic-023,27,6,11.44,43,ahwe,Lebanon,breakfast,synthetic
+synthetic-023,27,6,19.98,539,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-023,27,6,14.47,238,nuts,Lebanon,snack,synthetic
+synthetic-024,0,0,8.68,676,labneh w khebez; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-024,0,0,14.88,644,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-024,0,0,20.49,283,fattoush,Lebanon,dinner,synthetic
+synthetic-024,0,0,18.66,204,maamoul,Lebanon,snack,synthetic
+synthetic-024,0,0,12.73,371,ka3ke,Lebanon,snack,synthetic
+synthetic-024,2,2,16.05,811,riz w djej,Lebanon,lunch,synthetic
+synthetic-024,2,2,11.05,458,knefe,Lebanon,snack,synthetic
+synthetic-024,3,3,9.61,407,ahwe; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-024,3,3,15.98,470,bamia w riz,Lebanon,lunch,synthetic
+synthetic-024,3,3,20.79,407,tabbouleh; fattoush,Lebanon,dinner,synthetic
+synthetic-024,3,3,20.45,233,maamoul,Lebanon,snack,synthetic
+synthetic-024,4,4,7.69,376,ka3ke; ahwe,Lebanon,breakfast,synthetic
+synthetic-024,4,4,15.05,1238,bamia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-024,4,4,20.09,600,shawarma djej,Lebanon,dinner,synthetic
+synthetic-024,4,4,21.55,442,knefe,Lebanon,snack,synthetic
+synthetic-024,5,5,10.02,408,fatteh,Lebanon,breakfast,synthetic
+synthetic-024,5,5,21.04,973,labneh w khebez; pizza,Lebanon,dinner,synthetic
+synthetic-024,5,5,16.79,320,ka3ke,Lebanon,snack,synthetic
+synthetic-024,6,6,10.26,359,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-024,6,6,16.87,578,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-024,6,6,19.27,378,fattoush; salata,Lebanon,dinner,synthetic
+synthetic-024,6,6,18.54,83,mouz,Lebanon,snack,synthetic
+synthetic-024,6,6,16.62,513,knefe,Lebanon,snack,synthetic
+synthetic-024,7,0,8.15,400,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-024,7,0,16.67,1093,kousa mehshi; bamia w riz,Lebanon,lunch,synthetic
+synthetic-024,7,0,19.54,1006,burger; salata,Lebanon,dinner,synthetic
+synthetic-024,7,0,21.3,92,mouz,Lebanon,snack,synthetic
+synthetic-024,8,1,7.44,729,bayd w khebez; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-024,8,1,15.97,539,bamia w riz,Lebanon,lunch,synthetic
+synthetic-024,8,1,20.57,419,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-024,8,1,18.22,116,mouz,Lebanon,snack,synthetic
+synthetic-024,9,2,8.51,355,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-024,9,2,15.59,1096,kousa mehshi; shish barak,Lebanon,lunch,synthetic
+synthetic-024,9,2,19.78,183,tabbouleh,Lebanon,dinner,synthetic
+synthetic-024,10,3,16.22,726,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-024,10,3,20.02,225,fattoush,Lebanon,dinner,synthetic
+synthetic-024,10,3,13.05,362,ka3ke,Lebanon,snack,synthetic
+synthetic-024,11,4,16.21,1546,riz w djej; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-024,11,4,19.6,245,salata,Lebanon,dinner,synthetic
+synthetic-024,11,4,21.2,261,nuts,Lebanon,snack,synthetic
+synthetic-024,12,5,16.64,581,mjadra,Lebanon,lunch,synthetic
+synthetic-024,12,5,20.77,305,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-024,12,5,17.45,416,knefe,Lebanon,snack,synthetic
+synthetic-024,12,5,20.03,67,tfeha,Lebanon,snack,synthetic
+synthetic-024,13,6,10.93,276,ka3ke,Lebanon,breakfast,synthetic
+synthetic-024,13,6,15.21,1155,kousa mehshi; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-024,13,6,20.61,386,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-024,13,6,15.1,91,mouz,Lebanon,snack,synthetic
+synthetic-024,13,6,17.94,24,ahwe,Lebanon,snack,synthetic
+synthetic-024,14,0,14.42,674,shish barak,Lebanon,lunch,synthetic
+synthetic-024,14,0,20.55,386,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-024,14,0,17.78,523,knefe,Lebanon,snack,synthetic
+synthetic-024,14,0,15.87,196,maamoul,Lebanon,snack,synthetic
+synthetic-024,15,1,16.79,548,warak enab,Lebanon,lunch,synthetic
+synthetic-024,16,2,14.68,1483,bamia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-024,16,2,20.4,235,fattoush,Lebanon,dinner,synthetic
+synthetic-024,16,2,21.97,65,tfeha,Lebanon,snack,synthetic
+synthetic-024,17,3,15.68,1292,riz w djej; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-024,17,3,19.78,497,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-024,18,4,15.43,666,bamia w riz,Lebanon,lunch,synthetic
+synthetic-024,19,5,10.6,418,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-024,19,5,19.43,174,nuts,Lebanon,snack,synthetic
+synthetic-024,20,6,16.34,654,warak enab; fattoush,Lebanon,lunch,synthetic
+synthetic-024,20,6,19.98,942,pizza,Lebanon,dinner,synthetic
+synthetic-024,20,6,21.07,74,tfeha,Lebanon,snack,synthetic
+synthetic-024,21,0,8.75,693,bayd w khebez; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-024,21,0,14.78,522,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-024,22,1,15.95,1398,shish barak; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-024,22,1,19.77,251,fattoush,Lebanon,dinner,synthetic
+synthetic-024,22,1,14.2,109,mouz,Lebanon,snack,synthetic
+synthetic-024,23,2,7.78,282,ka3ke,Lebanon,breakfast,synthetic
+synthetic-024,23,2,14.92,1091,bamia w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-024,23,2,19.59,934,pizza,Lebanon,dinner,synthetic
+synthetic-024,24,3,8.21,343,ka3ke,Lebanon,breakfast,synthetic
+synthetic-024,24,3,15.83,767,riz w djej,Lebanon,lunch,synthetic
+synthetic-024,24,3,19.55,1077,burger; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-024,24,3,16.78,50,ahwe,Lebanon,snack,synthetic
+synthetic-024,25,4,7.68,410,fatteh,Lebanon,breakfast,synthetic
+synthetic-024,25,4,15.21,785,shish barak,Lebanon,lunch,synthetic
+synthetic-024,25,4,19.42,806,shawarma djej,Lebanon,dinner,synthetic
+synthetic-024,26,5,9.52,326,ka3ke,Lebanon,breakfast,synthetic
+synthetic-024,26,5,17.06,1319,kebbe bel saynieh; mjadra,Lebanon,lunch,synthetic
+synthetic-024,26,5,20.06,201,salata,Lebanon,dinner,synthetic
+synthetic-024,26,5,15.63,194,nuts,Lebanon,snack,synthetic
+synthetic-024,27,6,15.7,212,fattoush,Lebanon,lunch,synthetic
+synthetic-024,27,6,19.99,749,salata; pizza,Lebanon,dinner,synthetic
+synthetic-024,27,6,14.66,28,ahwe,Lebanon,snack,synthetic
+synthetic-025,0,0,6.06,837,fatteh; ka3ke,Lebanon,breakfast,synthetic
+synthetic-025,0,0,14.14,653,mjadra,Lebanon,lunch,synthetic
+synthetic-025,0,0,20.86,327,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-025,0,0,10.3,162,nuts,Lebanon,snack,synthetic
+synthetic-025,1,1,13.45,621,bamia w riz,Lebanon,lunch,synthetic
+synthetic-025,1,1,21.76,642,burger,Lebanon,dinner,synthetic
+synthetic-025,2,2,7.33,357,foul,Lebanon,breakfast,synthetic
+synthetic-025,2,2,14.61,456,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-025,2,2,21.69,367,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-025,2,2,20.67,204,maamoul,Lebanon,snack,synthetic
+synthetic-025,2,2,18.57,241,maamoul,Lebanon,snack,synthetic
+synthetic-025,3,3,7.02,436,foul,Lebanon,breakfast,synthetic
+synthetic-025,3,3,20.88,971,fattoush; burger,Lebanon,dinner,synthetic
+synthetic-025,3,3,21.53,96,tfeha,Lebanon,snack,synthetic
+synthetic-025,4,4,7.24,48,ahwe,Lebanon,breakfast,synthetic
+synthetic-025,4,4,14.25,579,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-025,4,4,21.7,704,fattoush; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-025,4,4,14.98,125,maamoul,Lebanon,snack,synthetic
+synthetic-025,4,4,13.94,375,ka3ke,Lebanon,snack,synthetic
+synthetic-025,5,5,6.88,445,fatteh,Lebanon,breakfast,synthetic
+synthetic-025,5,5,16.2,490,warak enab,Lebanon,lunch,synthetic
+synthetic-025,5,5,22.11,355,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-025,6,6,15.52,1275,warak enab; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-025,6,6,21.39,746,pizza,Lebanon,dinner,synthetic
+synthetic-025,6,6,16.78,390,knefe,Lebanon,snack,synthetic
+synthetic-025,7,0,6.87,905,man2oushe jebne; foul,Lebanon,breakfast,synthetic
+synthetic-025,7,0,13.91,398,warak enab,Lebanon,lunch,synthetic
+synthetic-025,7,0,21.18,848,shawarma djej; tabbouleh,Lebanon,dinner,synthetic
+synthetic-025,7,0,18.86,118,mouz,Lebanon,snack,synthetic
+synthetic-025,8,1,6.29,399,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-025,8,1,14.25,1249,bamia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-025,8,1,19.24,444,knefe,Lebanon,snack,synthetic
+synthetic-025,9,2,6.51,34,ahwe,Lebanon,breakfast,synthetic
+synthetic-025,9,2,14.07,263,fattoush,Lebanon,lunch,synthetic
+synthetic-025,9,2,21.48,268,fattoush,Lebanon,dinner,synthetic
+synthetic-025,10,3,6.8,51,ahwe,Lebanon,breakfast,synthetic
+synthetic-025,10,3,13.75,516,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-025,10,3,22.68,1383,burger; pizza,Lebanon,dinner,synthetic
+synthetic-025,11,4,5.53,57,ahwe,Lebanon,breakfast,synthetic
+synthetic-025,11,4,14.27,1415,kebbe bel saynieh; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-025,11,4,19.66,1134,shawarma djej; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-025,12,5,6.8,355,ka3ke,Lebanon,breakfast,synthetic
+synthetic-025,12,5,16.1,1307,kousa mehshi; riz w djej,Lebanon,lunch,synthetic
+synthetic-025,12,5,22.43,217,tabbouleh,Lebanon,dinner,synthetic
+synthetic-025,12,5,20.17,101,mouz,Lebanon,snack,synthetic
+synthetic-025,12,5,11.51,109,mouz,Lebanon,snack,synthetic
+synthetic-025,13,6,8.08,672,man2oushe zaatar; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-025,13,6,15.61,1245,fasolia w riz; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-025,13,6,20.45,668,man2oushe zaatar; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-025,13,6,17.67,371,ka3ke,Lebanon,snack,synthetic
+synthetic-025,14,0,7.03,803,foul; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-025,14,0,14.65,849,riz w djej,Lebanon,lunch,synthetic
+synthetic-025,14,0,20.96,343,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-025,14,0,13.95,242,maamoul,Lebanon,snack,synthetic
+synthetic-025,14,0,15.19,238,chocolate,Lebanon,snack,synthetic
+synthetic-025,15,1,5.94,316,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-025,15,1,14.42,658,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-025,15,1,22.21,188,tabbouleh,Lebanon,dinner,synthetic
+synthetic-025,15,1,16.51,280,ka3ke,Lebanon,snack,synthetic
+synthetic-025,15,1,16.53,241,nuts,Lebanon,snack,synthetic
+synthetic-025,16,2,6.16,402,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-025,16,2,15.68,996,mjadra; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-025,16,2,21.4,236,salata,Lebanon,dinner,synthetic
+synthetic-025,16,2,22.12,83,mouz,Lebanon,snack,synthetic
+synthetic-025,16,2,20.01,495,knefe,Lebanon,snack,synthetic
+synthetic-025,17,3,7.29,481,fatteh; ahwe,Lebanon,breakfast,synthetic
+synthetic-025,17,3,16.02,1150,mloukhieh w riz; mjadra,Lebanon,lunch,synthetic
+synthetic-025,17,3,21.62,606,shawarma djej,Lebanon,dinner,synthetic
+synthetic-025,17,3,12.4,212,nuts,Lebanon,snack,synthetic
+synthetic-025,18,4,6.22,422,foul,Lebanon,breakfast,synthetic
+synthetic-025,18,4,13.34,592,shish barak,Lebanon,lunch,synthetic
+synthetic-025,18,4,21.03,175,tabbouleh,Lebanon,dinner,synthetic
+synthetic-025,18,4,20.67,274,nuts,Lebanon,snack,synthetic
+synthetic-025,19,5,22.53,600,pizza,Lebanon,dinner,synthetic
+synthetic-025,19,5,20.49,354,ka3ke,Lebanon,snack,synthetic
+synthetic-025,20,6,7.49,763,foul; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-025,20,6,14.18,1171,fasolia w riz; shish barak,Lebanon,lunch,synthetic
+synthetic-025,20,6,21.57,663,shawarma djej,Lebanon,dinner,synthetic
+synthetic-025,20,6,13.57,476,knefe,Lebanon,snack,synthetic
+synthetic-025,21,0,13.99,1104,bamia w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-025,21,0,22.81,228,tabbouleh,Lebanon,dinner,synthetic
+synthetic-025,21,0,14.62,331,ka3ke,Lebanon,snack,synthetic
+synthetic-025,22,1,7.05,290,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-025,22,1,14.31,1335,riz w djej; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-025,22,1,21.02,984,burger; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-025,23,2,6.07,24,ahwe,Lebanon,breakfast,synthetic
+synthetic-025,23,2,14.91,250,fattoush,Lebanon,lunch,synthetic
+synthetic-025,23,2,21.81,890,shawarma djej,Lebanon,dinner,synthetic
+synthetic-025,23,2,21.19,134,maamoul,Lebanon,snack,synthetic
+synthetic-025,24,3,7.8,751,fatteh; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-025,24,3,14.34,552,warak enab,Lebanon,lunch,synthetic
+synthetic-025,24,3,22.39,442,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-025,25,4,6.75,341,foul,Lebanon,breakfast,synthetic
+synthetic-025,25,4,13.14,790,shish barak,Lebanon,lunch,synthetic
+synthetic-025,25,4,21.28,799,burger,Lebanon,dinner,synthetic
+synthetic-025,26,5,15.24,695,shish barak,Lebanon,lunch,synthetic
+synthetic-025,26,5,21.7,668,pizza,Lebanon,dinner,synthetic
+synthetic-025,26,5,13.73,100,mouz,Lebanon,snack,synthetic
+synthetic-025,27,6,8.77,592,fatteh; ahwe,Lebanon,breakfast,synthetic
+synthetic-025,27,6,14.36,571,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-025,27,6,20.81,392,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-025,27,6,13.31,541,knefe,Lebanon,snack,synthetic
+synthetic-026,0,0,8.75,825,bayd w khebez; foul,Lebanon,breakfast,synthetic
+synthetic-026,0,0,13.46,465,bamia w riz,Lebanon,lunch,synthetic
+synthetic-026,0,0,20.52,1167,man2oushe zaatar; shawarma djej,Lebanon,dinner,synthetic
+synthetic-026,1,1,8.75,915,man2oushe jebne; fatteh,Lebanon,breakfast,synthetic
+synthetic-026,1,1,14.23,490,bamia w riz,Lebanon,lunch,synthetic
+synthetic-026,1,1,20.54,1538,tawook sandwich; pizza,Lebanon,dinner,synthetic
+synthetic-026,2,2,9.77,602,labneh w khebez; ka3ke,Lebanon,breakfast,synthetic
+synthetic-026,2,2,12.95,236,fattoush,Lebanon,lunch,synthetic
+synthetic-026,2,2,20.91,210,salata,Lebanon,dinner,synthetic
+synthetic-026,2,2,22.01,85,tfeha,Lebanon,snack,synthetic
+synthetic-026,3,3,9.65,367,ka3ke,Lebanon,breakfast,synthetic
+synthetic-026,3,3,20.73,636,tabbouleh; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-026,3,3,12.03,187,nuts,Lebanon,snack,synthetic
+synthetic-026,4,4,12.38,1155,kousa mehshi; mjadra,Lebanon,lunch,synthetic
+synthetic-026,5,5,9.85,256,ka3ke,Lebanon,breakfast,synthetic
+synthetic-026,5,5,13.72,613,shish barak,Lebanon,lunch,synthetic
+synthetic-026,5,5,21.67,727,shawarma djej,Lebanon,dinner,synthetic
+synthetic-026,5,5,13.15,247,nuts,Lebanon,snack,synthetic
+synthetic-026,6,6,14.08,809,riz w djej,Lebanon,lunch,synthetic
+synthetic-026,6,6,20.04,784,salata; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-026,7,0,12.02,542,bamia w riz,Lebanon,lunch,synthetic
+synthetic-026,7,0,22.45,380,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-026,7,0,12.58,109,mouz,Lebanon,snack,synthetic
+synthetic-026,8,1,13.77,592,warak enab,Lebanon,lunch,synthetic
+synthetic-026,8,1,20.59,520,labneh w khebez; tabbouleh,Lebanon,dinner,synthetic
+synthetic-026,8,1,22.77,354,knefe,Lebanon,snack,synthetic
+synthetic-026,9,2,8.98,729,labneh w khebez; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-026,9,2,13.81,203,fattoush,Lebanon,lunch,synthetic
+synthetic-026,9,2,20.68,696,labneh w khebez; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-026,10,3,10.06,391,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-026,10,3,14.2,654,shish barak,Lebanon,lunch,synthetic
+synthetic-026,10,3,21.71,870,burger,Lebanon,dinner,synthetic
+synthetic-026,11,4,9.31,438,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-026,11,4,13.49,284,fattoush,Lebanon,lunch,synthetic
+synthetic-026,11,4,21.45,175,fattoush,Lebanon,dinner,synthetic
+synthetic-026,12,5,14.1,787,shish barak,Lebanon,lunch,synthetic
+synthetic-026,13,6,11.29,332,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-026,13,6,14.67,1251,bamia w riz; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-026,13,6,20.58,1559,tawook sandwich; pizza,Lebanon,dinner,synthetic
+synthetic-026,13,6,22.14,182,nuts,Lebanon,snack,synthetic
+synthetic-026,14,0,13.0,1234,warak enab; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-026,14,0,20.72,207,tabbouleh,Lebanon,dinner,synthetic
+synthetic-026,15,1,13.75,717,riz w djej,Lebanon,lunch,synthetic
+synthetic-026,15,1,20.48,337,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-026,15,1,17.02,84,tfeha,Lebanon,snack,synthetic
+synthetic-026,15,1,17.79,72,tfeha,Lebanon,snack,synthetic
+synthetic-026,16,2,8.4,447,ahwe; foul,Lebanon,breakfast,synthetic
+synthetic-026,16,2,20.93,781,burger,Lebanon,dinner,synthetic
+synthetic-026,16,2,14.35,266,nuts,Lebanon,snack,synthetic
+synthetic-026,17,3,8.71,487,fatteh,Lebanon,breakfast,synthetic
+synthetic-026,17,3,13.24,566,bamia w riz,Lebanon,lunch,synthetic
+synthetic-026,17,3,14.55,101,mouz,Lebanon,snack,synthetic
+synthetic-026,18,4,10.33,380,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-026,18,4,13.32,1450,fasolia w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-026,18,4,20.74,823,pizza,Lebanon,dinner,synthetic
+synthetic-026,18,4,11.7,112,mouz,Lebanon,snack,synthetic
+synthetic-026,18,4,13.07,251,chocolate,Lebanon,snack,synthetic
+synthetic-026,19,5,11.32,436,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-026,19,5,14.78,508,bamia w riz,Lebanon,lunch,synthetic
+synthetic-026,19,5,21.05,385,salata; fattoush,Lebanon,dinner,synthetic
+synthetic-026,19,5,17.1,90,mouz,Lebanon,snack,synthetic
+synthetic-026,20,6,10.19,412,fatteh,Lebanon,breakfast,synthetic
+synthetic-026,20,6,14.97,599,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-026,20,6,20.5,1553,burger; pizza,Lebanon,dinner,synthetic
+synthetic-026,20,6,22.72,226,chocolate,Lebanon,snack,synthetic
+synthetic-026,20,6,18.23,64,tfeha,Lebanon,snack,synthetic
+synthetic-026,21,0,14.31,385,warak enab,Lebanon,lunch,synthetic
+synthetic-026,21,0,20.22,682,pizza,Lebanon,dinner,synthetic
+synthetic-026,22,1,9.21,268,ka3ke,Lebanon,breakfast,synthetic
+synthetic-026,22,1,14.69,535,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-026,22,1,20.25,635,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-026,23,2,8.6,534,fatteh,Lebanon,breakfast,synthetic
+synthetic-026,23,2,12.48,270,fattoush,Lebanon,lunch,synthetic
+synthetic-026,23,2,21.03,752,pizza,Lebanon,dinner,synthetic
+synthetic-026,23,2,10.15,114,mouz,Lebanon,snack,synthetic
+synthetic-026,24,3,10.68,365,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-026,24,3,13.26,768,shish barak,Lebanon,lunch,synthetic
+synthetic-026,24,3,21.82,274,chocolate,Lebanon,snack,synthetic
+synthetic-026,25,4,10.11,459,ahwe; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-026,25,4,13.45,553,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-026,25,4,21.68,320,ka3ke,Lebanon,snack,synthetic
+synthetic-026,25,4,13.26,380,ka3ke,Lebanon,snack,synthetic
+synthetic-026,26,5,10.58,1023,fatteh; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-026,26,5,14.05,854,fattoush; warak enab,Lebanon,lunch,synthetic
+synthetic-026,26,5,20.79,1413,burger; shawarma djej,Lebanon,dinner,synthetic
+synthetic-026,26,5,16.68,116,mouz,Lebanon,snack,synthetic
+synthetic-026,26,5,17.98,87,mouz,Lebanon,snack,synthetic
+synthetic-026,27,6,9.87,362,ka3ke,Lebanon,breakfast,synthetic
+synthetic-026,27,6,13.72,283,fattoush,Lebanon,lunch,synthetic
+synthetic-026,27,6,20.05,871,burger,Lebanon,dinner,synthetic
+synthetic-026,27,6,19.7,126,maamoul,Lebanon,snack,synthetic
+synthetic-027,0,0,7.66,514,fatteh,Lebanon,breakfast,synthetic
+synthetic-027,0,0,20.66,417,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-027,0,0,14.76,291,ka3ke,Lebanon,snack,synthetic
+synthetic-027,1,1,13.14,595,shish barak,Lebanon,lunch,synthetic
+synthetic-027,1,1,21.71,437,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-027,1,1,20.54,231,nuts,Lebanon,snack,synthetic
+synthetic-027,2,2,6.76,388,ahwe; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-027,2,2,12.99,636,riz w djej,Lebanon,lunch,synthetic
+synthetic-027,2,2,20.63,557,shawarma djej,Lebanon,dinner,synthetic
+synthetic-027,2,2,12.73,298,nuts,Lebanon,snack,synthetic
+synthetic-027,3,3,7.16,400,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-027,3,3,13.2,632,mjadra,Lebanon,lunch,synthetic
+synthetic-027,3,3,21.94,961,burger; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-027,4,4,8.54,307,ka3ke,Lebanon,breakfast,synthetic
+synthetic-027,4,4,14.51,625,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-027,4,4,21.65,532,fattoush; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-027,4,4,18.28,206,nuts,Lebanon,snack,synthetic
+synthetic-027,5,5,7.3,58,ahwe,Lebanon,breakfast,synthetic
+synthetic-027,5,5,13.98,492,warak enab,Lebanon,lunch,synthetic
+synthetic-027,5,5,21.48,1012,tabbouleh; burger,Lebanon,dinner,synthetic
+synthetic-027,6,6,9.8,381,foul,Lebanon,breakfast,synthetic
+synthetic-027,6,6,13.8,1272,kousa mehshi; mjadra,Lebanon,lunch,synthetic
+synthetic-027,6,6,20.84,363,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-027,6,6,15.82,174,chocolate,Lebanon,snack,synthetic
+synthetic-027,7,0,5.24,409,foul; ahwe,Lebanon,breakfast,synthetic
+synthetic-027,7,0,12.85,774,shish barak,Lebanon,lunch,synthetic
+synthetic-027,7,0,21.17,583,burger,Lebanon,dinner,synthetic
+synthetic-027,7,0,13.08,155,chocolate,Lebanon,snack,synthetic
+synthetic-027,7,0,14.7,493,knefe,Lebanon,snack,synthetic
+synthetic-027,8,1,7.08,785,man2oushe zaatar; ka3ke,Lebanon,breakfast,synthetic
+synthetic-027,8,1,13.21,1179,riz w djej; warak enab,Lebanon,lunch,synthetic
+synthetic-027,8,1,20.01,387,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-027,8,1,17.69,334,ka3ke,Lebanon,snack,synthetic
+synthetic-027,9,2,8.53,671,man2oushe zaatar; ka3ke,Lebanon,breakfast,synthetic
+synthetic-027,9,2,12.46,166,fattoush,Lebanon,lunch,synthetic
+synthetic-027,9,2,21.73,862,burger; fattoush,Lebanon,dinner,synthetic
+synthetic-027,9,2,14.25,196,chocolate,Lebanon,snack,synthetic
+synthetic-027,9,2,10.09,91,tfeha,Lebanon,snack,synthetic
+synthetic-027,10,3,6.25,13,ahwe,Lebanon,breakfast,synthetic
+synthetic-027,10,3,14.07,599,riz w djej,Lebanon,lunch,synthetic
+synthetic-027,10,3,20.87,340,ka3ke,Lebanon,snack,synthetic
+synthetic-027,11,4,13.91,565,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-027,11,4,21.37,889,tawook sandwich; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-027,12,5,8.89,301,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-027,12,5,21.35,706,burger,Lebanon,dinner,synthetic
+synthetic-027,12,5,11.29,96,tfeha,Lebanon,snack,synthetic
+synthetic-027,13,6,9.02,891,labneh w khebez; fatteh,Lebanon,breakfast,synthetic
+synthetic-027,13,6,14.85,640,shish barak,Lebanon,lunch,synthetic
+synthetic-027,13,6,21.58,1075,fattoush; pizza,Lebanon,dinner,synthetic
+synthetic-027,13,6,11.31,94,tfeha,Lebanon,snack,synthetic
+synthetic-027,14,0,7.6,382,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-027,14,0,14.95,577,mjadra,Lebanon,lunch,synthetic
+synthetic-027,15,1,12.79,466,bamia w riz,Lebanon,lunch,synthetic
+synthetic-027,15,1,20.67,243,tabbouleh,Lebanon,dinner,synthetic
+synthetic-027,15,1,21.23,211,chocolate,Lebanon,snack,synthetic
+synthetic-027,15,1,20.58,398,knefe,Lebanon,snack,synthetic
+synthetic-027,16,2,7.81,806,man2oushe jebne; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-027,16,2,20.95,38,ahwe,Lebanon,snack,synthetic
+synthetic-027,17,3,7.19,403,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-027,17,3,12.45,371,warak enab,Lebanon,lunch,synthetic
+synthetic-027,17,3,21.0,751,shawarma djej,Lebanon,dinner,synthetic
+synthetic-027,18,4,13.82,1019,kebbe bel saynieh; bamia w riz,Lebanon,lunch,synthetic
+synthetic-027,18,4,20.33,400,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-027,18,4,20.41,230,chocolate,Lebanon,snack,synthetic
+synthetic-027,19,5,10.7,380,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-027,19,5,13.8,609,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-027,19,5,10.71,109,mouz,Lebanon,snack,synthetic
+synthetic-027,19,5,21.14,206,chocolate,Lebanon,snack,synthetic
+synthetic-027,20,6,9.08,352,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-027,20,6,14.22,1182,mjadra; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-027,20,6,22.34,345,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-027,21,0,7.26,452,fatteh,Lebanon,breakfast,synthetic
+synthetic-027,21,0,13.27,1028,fasolia w riz; warak enab,Lebanon,lunch,synthetic
+synthetic-027,21,0,21.41,743,burger,Lebanon,dinner,synthetic
+synthetic-027,21,0,21.91,298,ka3ke,Lebanon,snack,synthetic
+synthetic-027,22,1,7.56,658,foul; man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-027,22,1,12.96,584,shish barak,Lebanon,lunch,synthetic
+synthetic-027,22,1,20.57,183,salata,Lebanon,dinner,synthetic
+synthetic-027,22,1,11.74,215,chocolate,Lebanon,snack,synthetic
+synthetic-027,23,2,7.02,322,foul,Lebanon,breakfast,synthetic
+synthetic-027,23,2,14.01,1380,shish barak; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-027,23,2,21.41,845,pizza,Lebanon,dinner,synthetic
+synthetic-027,24,3,13.02,507,warak enab,Lebanon,lunch,synthetic
+synthetic-027,24,3,21.55,978,pizza,Lebanon,dinner,synthetic
+synthetic-027,25,4,14.54,411,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-027,25,4,20.35,69,tfeha,Lebanon,snack,synthetic
+synthetic-027,25,4,12.55,60,ahwe,Lebanon,snack,synthetic
+synthetic-027,26,5,8.96,299,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-027,26,5,14.91,562,shish barak,Lebanon,lunch,synthetic
+synthetic-027,26,5,21.06,665,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-027,26,5,16.83,285,nuts,Lebanon,snack,synthetic
+synthetic-027,27,6,8.9,343,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-027,27,6,13.81,595,kousa mehshi; fattoush,Lebanon,lunch,synthetic
+synthetic-027,27,6,21.69,151,tabbouleh,Lebanon,dinner,synthetic
+synthetic-028,0,0,15.31,1182,warak enab; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-028,0,0,21.99,983,pizza,Lebanon,dinner,synthetic
+synthetic-028,0,0,22.65,275,nuts,Lebanon,snack,synthetic
+synthetic-028,1,1,6.14,349,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-028,1,1,14.85,738,riz w djej,Lebanon,lunch,synthetic
+synthetic-028,1,1,22.03,1276,shawarma djej; burger,Lebanon,dinner,synthetic
+synthetic-028,1,1,13.02,89,tfeha,Lebanon,snack,synthetic
+synthetic-028,2,2,8.36,406,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-028,2,2,14.77,777,shish barak,Lebanon,lunch,synthetic
+synthetic-028,2,2,21.51,786,pizza,Lebanon,dinner,synthetic
+synthetic-028,2,2,12.81,25,ahwe,Lebanon,snack,synthetic
+synthetic-028,3,3,7.67,328,ka3ke,Lebanon,breakfast,synthetic
+synthetic-028,3,3,15.51,386,warak enab,Lebanon,lunch,synthetic
+synthetic-028,3,3,19.99,588,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-028,3,3,14.91,426,knefe,Lebanon,snack,synthetic
+synthetic-028,3,3,16.26,133,maamoul,Lebanon,snack,synthetic
+synthetic-028,4,4,13.7,605,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-028,4,4,20.65,219,fattoush,Lebanon,dinner,synthetic
+synthetic-028,4,4,12.43,252,chocolate,Lebanon,snack,synthetic
+synthetic-028,5,5,7.76,259,ka3ke,Lebanon,breakfast,synthetic
+synthetic-028,5,5,14.69,626,mjadra; fattoush,Lebanon,lunch,synthetic
+synthetic-028,5,5,22.31,669,shawarma djej,Lebanon,dinner,synthetic
+synthetic-028,6,6,9.26,35,ahwe,Lebanon,breakfast,synthetic
+synthetic-028,6,6,15.29,698,riz w djej,Lebanon,lunch,synthetic
+synthetic-028,6,6,22.14,655,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-028,6,6,18.41,188,chocolate,Lebanon,snack,synthetic
+synthetic-028,7,0,15.71,558,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-028,7,0,20.78,1160,fattoush; pizza,Lebanon,dinner,synthetic
+synthetic-028,7,0,19.45,68,tfeha,Lebanon,snack,synthetic
+synthetic-028,8,1,8.13,680,labneh w khebez; foul,Lebanon,breakfast,synthetic
+synthetic-028,8,1,14.51,657,fattoush; kousa mehshi,Lebanon,lunch,synthetic
+synthetic-028,8,1,20.61,495,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-028,8,1,22.57,226,chocolate,Lebanon,snack,synthetic
+synthetic-028,9,2,9.28,376,ka3ke,Lebanon,breakfast,synthetic
+synthetic-028,9,2,13.7,256,fattoush,Lebanon,lunch,synthetic
+synthetic-028,9,2,21.86,364,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-028,9,2,19.6,281,nuts,Lebanon,snack,synthetic
+synthetic-028,10,3,15.35,1248,mloukhieh w riz; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-028,10,3,20.02,310,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-028,11,4,14.51,152,fattoush,Lebanon,lunch,synthetic
+synthetic-028,11,4,21.19,995,shawarma djej; labneh w khebez,Lebanon,dinner,synthetic
+synthetic-028,12,5,8.61,720,bayd w khebez; foul,Lebanon,breakfast,synthetic
+synthetic-028,12,5,14.4,641,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-028,12,5,14.95,275,nuts,Lebanon,snack,synthetic
+synthetic-028,13,6,13.95,565,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-028,13,6,21.24,169,tabbouleh,Lebanon,dinner,synthetic
+synthetic-028,13,6,21.63,245,chocolate,Lebanon,snack,synthetic
+synthetic-028,14,0,13.29,1038,kousa mehshi; mjadra,Lebanon,lunch,synthetic
+synthetic-028,14,0,21.77,1267,pizza; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-028,15,1,7.79,350,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-028,15,1,15.8,607,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-028,15,1,20.75,549,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-028,16,2,15.08,857,fattoush; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-028,16,2,23.5,1289,shawarma djej; tawook sandwich,Lebanon,dinner,synthetic
+synthetic-028,16,2,19.53,217,nuts,Lebanon,snack,synthetic
+synthetic-028,16,2,16.33,288,chocolate,Lebanon,snack,synthetic
+synthetic-028,17,3,7.68,375,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-028,17,3,13.96,1036,warak enab; bamia w riz,Lebanon,lunch,synthetic
+synthetic-028,17,3,22.22,678,burger,Lebanon,dinner,synthetic
+synthetic-028,18,4,6.69,365,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-028,18,4,13.37,726,shish barak,Lebanon,lunch,synthetic
+synthetic-028,18,4,20.02,1435,shawarma djej; burger,Lebanon,dinner,synthetic
+synthetic-028,18,4,13.8,353,knefe,Lebanon,snack,synthetic
+synthetic-028,19,5,9.35,846,fatteh; ka3ke,Lebanon,breakfast,synthetic
+synthetic-028,19,5,13.37,739,shish barak,Lebanon,lunch,synthetic
+synthetic-028,19,5,21.53,375,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-028,20,6,14.0,636,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-028,20,6,21.66,837,pizza,Lebanon,dinner,synthetic
+synthetic-028,20,6,15.53,389,knefe,Lebanon,snack,synthetic
+synthetic-028,21,0,14.3,1090,riz w djej; warak enab,Lebanon,lunch,synthetic
+synthetic-028,21,0,21.91,188,fattoush,Lebanon,dinner,synthetic
+synthetic-028,21,0,15.15,205,chocolate,Lebanon,snack,synthetic
+synthetic-028,22,1,14.47,1297,fasolia w riz; mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-028,22,1,21.46,1453,pizza; burger,Lebanon,dinner,synthetic
+synthetic-028,22,1,12.14,520,knefe,Lebanon,snack,synthetic
+synthetic-028,23,2,14.53,1375,fasolia w riz; riz w djej,Lebanon,lunch,synthetic
+synthetic-028,23,2,19.53,405,knefe,Lebanon,snack,synthetic
+synthetic-028,24,3,8.18,487,fatteh,Lebanon,breakfast,synthetic
+synthetic-028,24,3,22.36,688,man2oushe zaatar; fattoush,Lebanon,dinner,synthetic
+synthetic-028,24,3,15.79,366,knefe,Lebanon,snack,synthetic
+synthetic-028,24,3,11.64,88,tfeha,Lebanon,snack,synthetic
+synthetic-028,25,4,13.83,642,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-028,25,4,20.11,349,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-028,25,4,18.56,232,chocolate,Lebanon,snack,synthetic
+synthetic-028,26,5,8.89,769,man2oushe jebne; foul,Lebanon,breakfast,synthetic
+synthetic-028,26,5,13.98,575,bamia w riz,Lebanon,lunch,synthetic
+synthetic-028,26,5,22.04,267,labneh w khebez,Lebanon,dinner,synthetic
+synthetic-028,26,5,16.34,449,knefe,Lebanon,snack,synthetic
+synthetic-028,26,5,10.26,220,nuts,Lebanon,snack,synthetic
+synthetic-028,27,6,8.66,373,ka3ke,Lebanon,breakfast,synthetic
+synthetic-028,27,6,14.42,1337,riz w djej; fasolia w riz,Lebanon,lunch,synthetic
+synthetic-028,27,6,21.92,151,salata,Lebanon,dinner,synthetic
+synthetic-029,0,0,9.14,452,fatteh,Lebanon,breakfast,synthetic
+synthetic-029,0,0,14.07,506,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-029,0,0,22.08,590,burger,Lebanon,dinner,synthetic
+synthetic-029,1,1,8.26,352,ahwe; bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-029,1,1,13.97,691,shish barak,Lebanon,lunch,synthetic
+synthetic-029,1,1,22.12,745,pizza,Lebanon,dinner,synthetic
+synthetic-029,2,2,15.62,966,warak enab; bamia w riz,Lebanon,lunch,synthetic
+synthetic-029,2,2,22.88,401,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-029,2,2,16.44,233,chocolate,Lebanon,snack,synthetic
+synthetic-029,2,2,11.91,78,tfeha,Lebanon,snack,synthetic
+synthetic-029,3,3,13.5,687,mjadra,Lebanon,lunch,synthetic
+synthetic-029,4,4,14.53,555,mjadra,Lebanon,lunch,synthetic
+synthetic-029,4,4,22.37,576,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-029,4,4,23.13,135,maamoul,Lebanon,snack,synthetic
+synthetic-029,5,5,10.28,279,labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-029,5,5,15.85,622,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-029,5,5,23.27,106,salata,Lebanon,dinner,synthetic
+synthetic-029,6,6,15.59,806,riz w djej,Lebanon,lunch,synthetic
+synthetic-029,6,6,22.32,399,man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-029,7,0,9.05,450,foul,Lebanon,breakfast,synthetic
+synthetic-029,7,0,13.8,617,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-029,7,0,17.43,351,knefe,Lebanon,snack,synthetic
+synthetic-029,8,1,7.66,887,fatteh; labneh w khebez,Lebanon,breakfast,synthetic
+synthetic-029,8,1,14.54,1216,warak enab; riz w djej,Lebanon,lunch,synthetic
+synthetic-029,8,1,21.57,683,labneh w khebez; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-029,9,2,9.21,399,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-029,9,2,13.89,602,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-029,9,2,22.12,569,labneh w khebez; tabbouleh,Lebanon,dinner,synthetic
+synthetic-029,9,2,20.4,363,knefe,Lebanon,snack,synthetic
+synthetic-029,9,2,12.76,295,nuts,Lebanon,snack,synthetic
+synthetic-029,10,3,9.08,383,bayd w khebez,Lebanon,breakfast,synthetic
+synthetic-029,10,3,14.63,504,warak enab,Lebanon,lunch,synthetic
+synthetic-029,10,3,22.56,845,pizza,Lebanon,dinner,synthetic
+synthetic-029,11,4,7.75,302,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-029,11,4,14.95,655,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-029,11,4,21.48,840,burger,Lebanon,dinner,synthetic
+synthetic-029,11,4,11.45,174,chocolate,Lebanon,snack,synthetic
+synthetic-029,11,4,10.0,83,tfeha,Lebanon,snack,synthetic
+synthetic-029,12,5,15.31,561,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-029,12,5,22.0,217,fattoush,Lebanon,dinner,synthetic
+synthetic-029,12,5,18.82,402,knefe,Lebanon,snack,synthetic
+synthetic-029,13,6,15.5,635,mjadra,Lebanon,lunch,synthetic
+synthetic-029,13,6,20.8,896,pizza,Lebanon,dinner,synthetic
+synthetic-029,13,6,12.36,319,ka3ke,Lebanon,snack,synthetic
+synthetic-029,14,0,14.44,754,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-029,14,0,19.15,239,maamoul,Lebanon,snack,synthetic
+synthetic-029,15,1,8.52,474,ahwe; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-029,15,1,14.86,746,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-029,15,1,21.96,264,tabbouleh,Lebanon,dinner,synthetic
+synthetic-029,15,1,19.58,62,tfeha,Lebanon,snack,synthetic
+synthetic-029,16,2,9.75,272,ka3ke,Lebanon,breakfast,synthetic
+synthetic-029,16,2,14.37,1401,kousa mehshi; shish barak,Lebanon,lunch,synthetic
+synthetic-029,16,2,22.05,686,fattoush; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-029,17,3,10.32,437,fatteh,Lebanon,breakfast,synthetic
+synthetic-029,17,3,13.85,1300,shish barak; bamia w riz,Lebanon,lunch,synthetic
+synthetic-029,17,3,22.4,604,tawook sandwich,Lebanon,dinner,synthetic
+synthetic-029,17,3,16.31,285,ka3ke,Lebanon,snack,synthetic
+synthetic-029,18,4,14.65,529,kousa mehshi,Lebanon,lunch,synthetic
+synthetic-029,18,4,20.5,628,fattoush; man2oushe zaatar,Lebanon,dinner,synthetic
+synthetic-029,19,5,10.82,873,man2oushe zaatar; fatteh,Lebanon,breakfast,synthetic
+synthetic-029,19,5,13.85,739,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-029,19,5,21.16,510,fattoush; tabbouleh,Lebanon,dinner,synthetic
+synthetic-029,20,6,15.9,526,warak enab,Lebanon,lunch,synthetic
+synthetic-029,20,6,21.52,266,tabbouleh,Lebanon,dinner,synthetic
+synthetic-029,20,6,12.96,198,chocolate,Lebanon,snack,synthetic
+synthetic-029,21,0,8.76,1046,fatteh; man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-029,21,0,14.87,777,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-029,21,0,21.12,610,tawook sandwich; tabbouleh,Lebanon,dinner,synthetic
+synthetic-029,22,1,14.66,591,warak enab,Lebanon,lunch,synthetic
+synthetic-029,22,1,21.63,555,burger,Lebanon,dinner,synthetic
+synthetic-029,22,1,16.11,337,ka3ke,Lebanon,snack,synthetic
+synthetic-029,23,2,8.3,339,ka3ke,Lebanon,breakfast,synthetic
+synthetic-029,23,2,14.19,679,fasolia w riz,Lebanon,lunch,synthetic
+synthetic-029,23,2,21.74,825,burger,Lebanon,dinner,synthetic
+synthetic-029,23,2,23.19,107,mouz,Lebanon,snack,synthetic
+synthetic-029,24,3,8.84,424,man2oushe zaatar,Lebanon,breakfast,synthetic
+synthetic-029,24,3,15.41,679,shish barak,Lebanon,lunch,synthetic
+synthetic-029,24,3,21.75,636,tawook sandwich; salata,Lebanon,dinner,synthetic
+synthetic-029,25,4,9.16,352,man2oushe jebne,Lebanon,breakfast,synthetic
+synthetic-029,25,4,14.6,1536,riz w djej; kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-029,25,4,21.45,146,salata,Lebanon,dinner,synthetic
+synthetic-029,25,4,12.92,420,knefe,Lebanon,snack,synthetic
+synthetic-029,26,5,11.6,23,ahwe,Lebanon,breakfast,synthetic
+synthetic-029,26,5,14.99,648,kebbe bel saynieh,Lebanon,lunch,synthetic
+synthetic-029,26,5,22.01,957,man2oushe zaatar; burger,Lebanon,dinner,synthetic
+synthetic-029,26,5,11.59,92,mouz,Lebanon,snack,synthetic
+synthetic-029,26,5,16.98,474,knefe,Lebanon,snack,synthetic
+synthetic-029,27,6,14.87,674,mloukhieh w riz,Lebanon,lunch,synthetic
+synthetic-029,27,6,21.84,1228,pizza; tabbouleh,Lebanon,dinner,synthetic
+synthetic-029,27,6,10.59,86,mouz,Lebanon,snack,synthetic

@@ -13,7 +13,14 @@ from app.api.deps import get_current_user, get_database
 from app.models.database import User
 from app.models.meal_schemas import DayLogOut, MealEntryOut, MealLogIn, MealUpdate
 from app.repositories.meals import MealsRepository
-from app.services.meal_log import MAX_FUTURE, build_entry, day_out, entry_out, user_zone
+from app.services.meal_log import (
+    MAX_FUTURE,
+    create_entry,
+    day_out,
+    entry_out,
+    save_label,
+    user_zone,
+)
 
 router = APIRouter(prefix="/meals", tags=["meals"])
 
@@ -24,8 +31,8 @@ async def log_meal(
     user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_database),
 ) -> MealEntryOut:
-    entry = await MealsRepository(db).add(build_entry(user, body))
-    return entry_out(entry)
+    entry = await create_entry(db, user, body)
+    return entry_out(await MealsRepository(db).get(user.id, entry.id))
 
 
 @router.get("", response_model=DayLogOut)
@@ -62,6 +69,8 @@ async def update_meal(
     if body.meal is not None:
         entry.meal, entry.meal_source, entry.meal_confidence = body.meal, "user", None
     await db.flush()
+    if entry.meal_source == "user":  # a correction, or a moved user-chosen meal
+        await save_label(db, user, entry)
     return entry_out(await MealsRepository(db).get(user.id, entry_id))
 
 
