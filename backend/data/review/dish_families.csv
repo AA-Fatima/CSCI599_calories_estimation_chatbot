@@ -9,12 +9,12 @@ fatteh,fattah,Egypt,1228,734,936,no,,yes,"Egypt dish, kept because its name over
 ful,ful medames,Egypt,444,865,865,no,,yes,"Egypt dish, kept because its name overlaps the family name"
 ful,ful with olive oil and bread,Lebanon,865,865,865,no,,yes,
 hummus,hummus with meat,Lebanon,584,584,721,no,,yes,
-hummus,hummus,Lebanon,721,584,721,no,,yes,721 kcal per serving looks like a large plate
+hummus,hummus,Lebanon,721,584,721,no,x,yes,721 kcal per serving looks like a large plate; default chosen by you (21 Dec 2026)
 kaak,kaak bil mahalabia,Lebanon,728,728,963,no,,yes,
 kaak,kaak bi halib,Lebanon,850,728,963,no,,yes,
 kaak,kaak bil sumsum,Lebanon,934,728,963,no,,yes,
 kaak,kaak bi ajweh,Lebanon,963,728,963,no,,yes,
-kafta,kafta mishwiye,Lebanon,416,416,755,yes,,yes,skewer only vs plate/sandwich
+kafta,kafta mishwiye,Lebanon,416,416,755,no,x,yes,skewer only vs plate/sandwich; default chosen by you (21 Dec 2026)
 kafta,kafta sandwich,Lebanon,669,416,755,yes,,yes,
 kafta,kafta plate,Lebanon,755,416,755,yes,,yes,
 kibbeh,carrot kibbeh,Lebanon,183,183,911,yes,,yes,
@@ -42,23 +42,23 @@ maamoul,maamoul with pistachios,Lebanon,1165,1030,1304,no,,yes,
 maamoul,maamoul with almonds,Lebanon,1304,1030,1304,no,,yes,
 mahshi (stuffed vegetables),vegetarian stuffed zucchini,Lebanon,299,299,979,yes,,yes,
 mahshi (stuffed vegetables),kousa mahshi b khodra,Lebanon,323,299,979,yes,,yes,
-mahshi (stuffed vegetables),kousa mahshi,Lebanon,572,299,979,yes,,yes,
+mahshi (stuffed vegetables),kousa mahshi,Lebanon,572,299,979,no,x,yes,default chosen by you (21 Dec 2026)
 mahshi (stuffed vegetables),hamam mahshi,Egypt,639,299,979,yes,,yes,"Egypt dish, kept because its name overlaps the family name"
 mahshi (stuffed vegetables),stuffed zucchini,Lebanon,979,299,979,yes,,yes,
 manakish / manoushe,manakish zaatar,Lebanon,359,359,806,yes,,yes,
 manakish / manoushe,manakish cheese,Lebanon,474,359,806,yes,,yes,
-manakish / manoushe,zaatar manoushe,Lebanon,507,359,806,yes,,yes,
+manakish / manoushe,zaatar manoushe,Lebanon,507,359,806,no,x,yes,default chosen by you (21 Dec 2026)
 manakish / manoushe,cheese manoushe,Lebanon,543,359,806,yes,,yes,
 manakish / manoushe,awarma manoushe,Lebanon,806,359,806,yes,,yes,
 mhalabiye,mhalabiye bil shair,Lebanon,435,435,516,no,,yes,
 mhalabiye,mhalabiye,Lebanon,485,435,516,no,,yes,
 mhalabiye,mhalabiyeh with pistachios,Lebanon,486,435,516,no,,yes,
 mhalabiye,mhalabiye bil rumm,Lebanon,516,435,516,no,,yes,
-mjadara,mujadara,Lebanon,662,662,841,no,,yes,
+mjadara,mujadara,Lebanon,662,662,841,no,x,yes,default chosen by you (21 Dec 2026)
 mjadara,mjadara hamra,Lebanon,723,662,841,no,,yes,
 mjadara,mjadara safra,Lebanon,841,662,841,no,,yes,
 molokhia,molokhia with rice,Egypt,864,867,867,no,,yes,"Egypt dish, kept because its name overlaps the family name"
-molokhia,molokhia with chicken,Lebanon,867,867,867,no,,yes,
+molokhia,molokhia with chicken,Lebanon,867,867,867,no,x,yes,default chosen by you (21 Dec 2026)
 sambousek,samboosa,Lebanon,486,486,1053,yes,,yes,
 sambousek,sambousek bi lahmeh,Lebanon,546,486,1053,yes,,yes,
 sambousek,fried cheese sambousek,Lebanon,573,486,1053,yes,,yes,

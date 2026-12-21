@@ -41,18 +41,10 @@ to the bamieh family, or list it in `possible_duplicates.csv`.
 
 ## 3. Families after the new pipeline (step 5, 21 Dec 2026)
 
-The v2 pipeline detects a family from the user's own words (exact family name, or the same
-Arabizi consonant skeleton: kebbe / kibi -> kibbeh, mlo5eye -> molokhia). With no
-`family_defaults` row for the user's country it **asks**. Families with no Lebanon default
-that showed up in dev:
-
-| family | dev cases that ask | expected in the eval |
-|---|---|---|
-| kafta | u157 `ot3et kafta` | kafta mishwiye (your earlier answer) |
-| hummus | u086 `humus` (test) | dish hummus (match, not family) |
-| mjadara, kibbeh, molokhia, manakish, mahshi | lenient (ask is accepted) | |
-
-Decide per family: a default (and ask_first yes/no) in `dish_families.csv`, or keep asking.
+Done (your decision, 21 Dec 2026): Lebanon defaults for kafta, hummus, molokhia, manakish,
+mahshi and mjadara (ask_first = no); kibbeh keeps asking (no default row). Families still
+without a Lebanon default: falafel, fatteh, ful, kaak, maamoul, mhalabiye, sambousek,
+sfiha / fatayer, shuwa, tawook. A plain family name from these asks the user.
 
 **Optional new file `data/family_aliases.csv`** (columns `family,alias`): extra spellings or
 Arabic names of a family name (e.g. `kibbeh,كبة`). The seed loads it if it exists. Arabic
