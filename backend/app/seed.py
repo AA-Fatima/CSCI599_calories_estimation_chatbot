@@ -18,7 +18,7 @@ Steps:
 6. Dish families and per-country defaults from data/review/dish_families.csv: synced
    (rows marked in_family = no are left out; a row marked x is the default for its
    dish's country, with that row's proposed_ask_first as ask_first).
-7. Reviewed aliases from data/dish_aliases.csv, data/usda_aliases.csv and
+7. Aliases from data/dish_aliases.csv (source reviewed_csv or llm_generated), data/usda_aliases.csv and
    data/family_aliases.csv (family, alias), and dish
    portions from data/dish_portions.csv, if those files exist: synced (aliases from
    other sources, e.g. pending user queries, are never touched).
@@ -56,7 +56,8 @@ MISSING_DISHES_PATH = DATA_DIR / "missing_dishes.json"
 SKIPPED_REPORT = DATA_DIR / "usda_skipped.csv"
 ATWATER_REPORT = DATA_DIR / "usda_atwater_warnings.csv"
 FAMILIES_PATH = DATA_DIR / "review" / "dish_families.csv"
-DISH_ALIASES_PATH = DATA_DIR / "dish_aliases.csv"
+DISH_ALIASES_PATH = DATA_DIR / "dish_aliases.csv"  # built by scripts/build_dish_aliases.py
+FILE_ALIAS_SOURCES = ("reviewed_csv", "llm_generated")
 USDA_ALIASES_PATH = DATA_DIR / "usda_aliases.csv"
 DISH_PORTIONS_PATH = DATA_DIR / "dish_portions.csv"
 FAMILY_ALIASES_PATH = DATA_DIR / "family_aliases.csv"
@@ -530,7 +531,11 @@ async def seed_family_aliases(db: AsyncSession) -> dict[str, int]:
 
 
 async def _sync_aliases(db: AsyncSession, model, path: Path, target_of, reembed: bool) -> dict:
-    """Sync reviewed aliases (source 'reviewed_csv') with a CSV; embed new ones."""
+    """Sync file-managed aliases with a CSV; embed new ones.
+
+    The optional ``source`` column says where an alias comes from: "reviewed_csv" (checked by
+    the user, the default) or "llm_generated" (LLM draft imported without review). Aliases
+    with other sources (e.g. confirmed user queries) are never touched here."""
     from sqlalchemy import delete
 
     if not await asyncio.to_thread(path.exists):
@@ -545,14 +550,20 @@ async def _sync_aliases(db: AsyncSession, model, path: Path, target_of, reembed:
             unknown.append(row)
             continue
         alias = row["alias"]
+        source = (row.get("source") or "reviewed_csv").strip()
+        if source not in FILE_ALIAS_SOURCES:
+            raise ValueError(f"{path.name}: unknown alias source {source!r}")
         wanted[(target, normalize(alias))] = {
             "alias": alias,
             "language": row.get("language") or None,
+            "source": source,
         }
     fk = "dish_id" if hasattr(model, "dish_id") else "fdc_id"
     existing = {
         (getattr(a, fk), a.alias_norm): a
-        for a in (await db.execute(select(model).where(model.source == "reviewed_csv"))).scalars()
+        for a in (
+            await db.execute(select(model).where(model.source.in_(FILE_ALIAS_SOURCES)))
+        ).scalars()
     }
     stale = [a.id for k, a in existing.items() if k not in wanted]
     if stale:
@@ -568,13 +579,15 @@ async def _sync_aliases(db: AsyncSession, model, path: Path, target_of, reembed:
                 alias=v["alias"],
                 language=v["language"],
                 status="approved",
-                source="reviewed_csv",
+                source=v["source"],
                 embedding=emb[k],
             )
         )
     for k, a in existing.items():
-        if k in emb and k in wanted:
-            a.embedding = emb[k]
+        if k in wanted:
+            a.source = wanted[k]["source"]
+            if k in emb:
+                a.embedding = emb[k]
     await db.commit()
     if unknown:
         logger.warning(f"Aliases ({path.name}): {len(unknown)} rows with an unknown target")

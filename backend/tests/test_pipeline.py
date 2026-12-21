@@ -115,14 +115,22 @@ def test_family_without_country_asks():
 
 
 def test_extra_words_go_to_select_by_id():
+    # not an exact name or alias, so the LLM select chooses (by id)
     p = FakeProvider(
-        _parse(_item("shawarma lahme", "shawarma")),
-        select={"shawarma lahme": "beef shawarma wrap"},
+        _parse(_item("lahme shawarma", "shawarma")),
+        select={"lahme shawarma": "beef shawarma wrap"},
     )
-    a = _run(p, "shawarma lahme")
+    a = _run(p, "lahme shawarma")
     (item,) = a.items
     assert item.method == "llm_select" and item.matched_name == "beef shawarma wrap"
     assert SELECT_SYSTEM in p.calls
+
+
+def test_alias_is_an_exact_hit():
+    p = FakeProvider(_parse(_item("shawarma lahme", "shawarma")))
+    item = _run(p, "shawarma lahme").items[0]
+    assert item.method == "exact" and item.matched_name == "beef shawarma wrap"
+    assert SELECT_SYSTEM not in p.calls
 
 
 def test_quantity_scales_servings():

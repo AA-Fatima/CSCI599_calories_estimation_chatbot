@@ -7,9 +7,14 @@ with the current data and the eval numbers improve as these get fixed.
 
 853 aliases for 220 of the 223 Lebanese dishes (858 drafted, 5 removed: see below), drafted by openai/gpt-4o with
 `scripts/draft_dish_aliases.py --country Lebanon` (the LLM saw only dish names and main
-ingredients, never the eval queries). Fill `keep (yes/no)`, then copy the kept rows
-(dish_name, country, alias, language) to `backend/data/dish_aliases.csv` and run
-`python -m app.seed`. Not imported until you do.
+ingredients, never the eval queries).
+
+**Imported (21 Dec 2026, your decision):** the 811 rows with no flag are in the DB as
+approved, source `llm_generated` (not reviewed). `scripts/build_dish_aliases.py` builds
+`data/dish_aliases.csv` from the draft. **What needs you: only the 42 flagged rows, in
+`data/review/dish_aliases_flagged.csv`.** Set `keep (yes/no)`; rows with yes are imported
+as `reviewed_csv` the next time you run `python scripts/build_dish_aliases.py` and
+`python -m app.seed`. To drop an unflagged alias, set `keep = no` in the draft and rebuild.
 
 Flags in the `notes` column:
 
