@@ -289,8 +289,58 @@ class LLMHybrid:
         )
 
 
+class PipelineV2:
+    """The new pipeline (app/matching/pipeline.py): parse -> family / exact / select ->
+    recipe fallback. Item mapping: matched dish / USDA -> its key, estimated -> estimated,
+    ask -> ask (with the family when it asks about one), error -> error."""
+
+    name = "v2"
+
+    def __init__(self, provider: str | None = None):
+        from app.config import settings
+
+        self.provider = provider or settings.llm_provider
+
+    def describe(self) -> dict:
+        from dataclasses import asdict
+
+        from app.matching.link import DEFAULT_CONFIG
+
+        return CurrentPipeline(self.provider).describe() | {"retrieval": asdict(DEFAULT_CONFIG)}
+
+    async def predict(self, query: str, country: str, db: AsyncSession) -> Prediction:
+        from app.ai.llm import get_llm_client
+        from app.matching.pipeline import Pipeline
+
+        a = await Pipeline(get_llm_client(self.provider).provider).analyze(db, query, country)
+        items = []
+        for i in a.items:
+            if i.status == "matched" and i.source == "dish":
+                items.append(PredItem("dish", dish_key(i.matched_name, i.country), label=i.text))
+            elif i.status == "matched":
+                items.append(PredItem("usda", usda_key(int(i.match_id[1:])), label=i.text))
+            elif i.status == "estimated":
+                items.append(PredItem("estimated", label=i.text))
+            elif i.status == "ask":
+                items.append(PredItem("ask", family=i.family, label=i.text))
+            else:
+                items.append(PredItem("error", label=i.text))
+        if a.status == "not_food":
+            items = [PredItem("none", label="not food")]
+        trace = a.trace | {
+            "items": [
+                {k: v for k, v in i.model_dump().items() if k not in ("ingredients", "totals")}
+                | {"kcal": i.totals.calories if i.totals else None}
+                for i in a.items
+            ],
+            "parse_failed": a.parse_failed,
+        }
+        return Prediction(items=items, candidates=a.candidates[:TOP_K], trace=trace)
+
+
 SYSTEMS = {
     "current": CurrentPipeline,
+    "v2": PipelineV2,
     "vector": VectorBaseline,
     "hybrid": HybridBaseline,
     "llm_hybrid": LLMHybrid,

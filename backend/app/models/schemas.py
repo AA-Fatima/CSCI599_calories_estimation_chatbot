@@ -67,8 +67,44 @@ class ChatRequest(BaseModel):
     country: str | None = None
 
 
+class FoodOption(BaseModel):
+    """A dish or food the user can pick ("did you mean" / "which one?")."""
+
+    id: str  # "D<dish id>" or "U<fdc id>"
+    name: str
+    country: str | None = None
+    calories: float | None = None  # per serving (dish) or per 100 g (USDA)
+
+
+class ChatItem(BaseModel):
+    """One food of the message, as the v2 pipeline linked it."""
+
+    text: str  # the user's own words
+    name: str  # plain English name from the parse step
+    status: Literal["matched", "estimated", "ask", "error"]
+    source: Literal["dish", "usda", "recipe"] | None = None
+    match_id: str | None = None  # "D<dish id>" / "U<fdc id>"
+    matched_name: str | None = None
+    country: str | None = None  # the matched dish's country
+    family: str | None = None
+    method: str | None = None  # how it was linked: family_default, exact, llm_select, ...
+    quantity: float | None = None
+    unit: str | None = None
+    servings: float | None = None
+    grams: float | None = None
+    ingredients: list[IngredientWithNutrition] = []
+    totals: NutritionTotals | None = None
+    options: list[FoodOption] = []  # choices when asking, "did you mean" otherwise
+    modifications: list[dict[str, Any]] = []  # recorded, not applied yet
+    assumptions: list[str] = []
+
+
 class ChatResponse(BaseModel):
-    """Chat message response."""
+    """Chat message response.
+
+    The first fields are the original single-dish response (the v1 pipeline and the
+    current frontend); ``status``, ``items``, ``meal`` and ``assumptions`` come from v2.
+    """
 
     session_id: str
     dish_name: str
@@ -77,6 +113,10 @@ class ChatResponse(BaseModel):
     totals: NutritionTotals
     source: Literal["dataset", "ai_estimated"]
     message: str
+    status: Literal["ok", "ask", "not_food", "error"] = "ok"
+    items: list[ChatItem] = []
+    meal: str | None = None
+    assumptions: list[str] = []
 
 
 class DishBase(BaseModel):

@@ -42,7 +42,7 @@ from app.evaluation.matching import (
 )
 from app.evaluation.systems import SYSTEMS
 
-LLM_SYSTEMS = {"current", "llm_hybrid"}
+LLM_SYSTEMS = {"current", "llm_hybrid", "v2"}
 RESULTS_DIR = EVAL_DIR / "results"
 SUMMARY_PATH = RESULTS_DIR / "summary.csv"
 METRICS = [

@@ -82,6 +82,12 @@ Systems:
 
 - `current`: the existing chat pipeline (`services/chat_service.py`), one LLM call per query.
 - `vector`: no LLM; nearest dish or USDA food to the lowercased raw query. A retrieval floor.
+- `hybrid`: no LLM; hybrid retrieval (`app/matching/link.py`) on the raw query, top-1.
+- `llm_hybrid`: the current pipeline's LLM analysis, then hybrid retrieval top-1.
+- `v2`: the new pipeline (`app/matching/pipeline.py`): parse, family / exact shortcut, LLM
+  select by id, recipe fallback. Up to 3 LLM calls per message (parse, select, recipe).
+  Family asks are scored as `ask` with the family; it writes `selection_log` rows, which
+  are rolled back like everything else.
 
 Each case runs in a database transaction that is rolled back, so a run never writes sessions,
 history or missing dishes. Results: `results/<run>.json` (every case: predicted items, LLM

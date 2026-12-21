@@ -18,7 +18,8 @@ Steps:
 6. Dish families and per-country defaults from data/review/dish_families.csv: synced
    (rows marked in_family = no are left out; a row marked x is the default for its
    dish's country, with that row's proposed_ask_first as ask_first).
-7. Reviewed aliases from data/dish_aliases.csv and data/usda_aliases.csv, and dish
+7. Reviewed aliases from data/dish_aliases.csv, data/usda_aliases.csv and
+   data/family_aliases.csv (family, alias), and dish
    portions from data/dish_portions.csv, if those files exist: synced (aliases from
    other sources, e.g. pending user queries, are never touched).
 
@@ -58,6 +59,7 @@ FAMILIES_PATH = DATA_DIR / "review" / "dish_families.csv"
 DISH_ALIASES_PATH = DATA_DIR / "dish_aliases.csv"
 USDA_ALIASES_PATH = DATA_DIR / "usda_aliases.csv"
 DISH_PORTIONS_PATH = DATA_DIR / "dish_portions.csv"
+FAMILY_ALIASES_PATH = DATA_DIR / "family_aliases.csv"
 
 INSERT_CHUNK = 500
 
@@ -496,6 +498,34 @@ async def seed_families(db: AsyncSession) -> dict[str, int]:
     }
 
 
+async def seed_family_aliases(db: AsyncSession) -> dict[str, int]:
+    """Sync family_aliases with data/family_aliases.csv (family, alias), if it exists."""
+    from sqlalchemy import delete
+
+    from app.models.database import DishFamily, FamilyAlias
+
+    if not await asyncio.to_thread(FAMILY_ALIASES_PATH.exists):
+        logger.info(f"Family aliases: {FAMILY_ALIASES_PATH.name} not found, skipping")
+        return {"family_aliases": 0}
+    rows = await asyncio.to_thread(_read_csv, FAMILY_ALIASES_PATH)
+    families = {f.name: f.id for f in (await db.execute(select(DishFamily))).scalars()}
+    await db.execute(delete(FamilyAlias))
+    seen, unknown = set(), []
+    for row in rows:
+        fam_id = families.get(row.get("family", ""))
+        key = (fam_id, normalize(row.get("alias", "")))
+        if fam_id is None or not key[1]:
+            unknown.append(row.get("family"))
+            continue
+        if key not in seen:
+            seen.add(key)
+            db.add(FamilyAlias(family_id=fam_id, alias=row["alias"]))
+    await db.commit()
+    if unknown:
+        logger.warning(f"Family aliases: {len(unknown)} rows with an unknown family or no alias")
+    return {"family_aliases": len(seen)}
+
+
 # --------------------------------------------------------------------------- aliases, portions
 
 
@@ -625,6 +655,7 @@ async def seed(overwrite_dishes: bool, reembed: bool) -> None:
             missing = await seed_missing_dishes(db)
             logger.success(f"Missing dishes: {missing}")
             logger.success(f"Families: {await seed_families(db)}")
+            logger.success(f"Family aliases: {await seed_family_aliases(db)}")
             logger.success(f"Aliases: {await seed_aliases(db, reembed)}")
             logger.success(f"Dish portions: {await seed_dish_portions(db)}")
     finally:

@@ -77,7 +77,7 @@ def fuse(
     return out
 
 
-async def _encode(q: str) -> list[float]:
+async def encode_query(q: str) -> list[float]:
     from app.services.embedding import embedding_service
 
     return await asyncio.to_thread(embedding_service.encode, q)
@@ -98,7 +98,7 @@ async def retrieve_dishes(
     q = normalize(query)
     if not q:
         return []
-    emb = _vec(embedding if embedding is not None else await _encode(q))
+    emb = _vec(embedding if embedding is not None else await encode_query(q))
     p = {"q": q, "n": cfg.pool, "t": cfg.min_trigram, "e": emb}
 
     exact = await db.execute(
@@ -171,7 +171,7 @@ async def retrieve_usda(
     q = normalize(query)
     if not q:
         return []
-    emb = _vec(embedding if embedding is not None else await _encode(q))
+    emb = _vec(embedding if embedding is not None else await encode_query(q))
     p = {"q": q, "n": cfg.pool, "t": cfg.min_trigram, "e": emb}
 
     exact = await db.execute(
@@ -238,7 +238,7 @@ async def retrieve(
     cfg: RetrievalConfig = DEFAULT_CONFIG,
 ) -> list[Candidate]:
     """Dishes and USDA foods in one list, by fused score (dishes first on ties)."""
-    emb = await _encode(normalize(query)) if normalize(query) else None
+    emb = await encode_query(normalize(query)) if normalize(query) else None
     if emb is None:
         return []
     dishes = await retrieve_dishes(db, query, country, k, cfg, emb)

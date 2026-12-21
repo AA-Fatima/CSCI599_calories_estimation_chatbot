@@ -5,7 +5,9 @@ from loguru import logger
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.deps import get_database
+from app.config import settings
 from app.models.schemas import ChatRequest, ChatResponse
+from app.services import chat_v2
 from app.services.chat_service import chat_service
 
 router = APIRouter(prefix="/chat", tags=["chat"])
@@ -23,6 +25,8 @@ async def send_message(request: ChatRequest, db: AsyncSession = Depends(get_data
     Returns:
         Chat response with nutritional breakdown
     """
+    if settings.chat_pipeline == "v2":
+        return await chat_v2.process_message(request, db)  # never raises
     try:
         response = await chat_service.process_message(request, db)
         return response

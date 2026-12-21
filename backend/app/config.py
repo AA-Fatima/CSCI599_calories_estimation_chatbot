@@ -39,6 +39,8 @@ class Settings(BaseSettings):
 
     # LLM call behaviour (shared by all providers)
     llm_provider: str = "openai"  # provider used by the chat pipeline: openai | deepseek
+    # v2 = app/matching pipeline; v1 = old services/chat_service.py (kept until the frontend step)
+    chat_pipeline: str = "v2"
     llm_temperature: float = 0.0
     llm_timeout_seconds: float = 30.0
     llm_max_retries: int = 2

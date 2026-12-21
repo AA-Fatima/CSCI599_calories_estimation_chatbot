@@ -297,6 +297,48 @@ class DishPortion(Base):
     __table_args__ = (UniqueConstraint("dish_id", "unit_norm", name="uq_dish_portion"),)
 
 
+class FamilyAlias(Base):
+    """Another name for a family's generic dish ("kebbe", "كبة" for kibbeh), from the
+    reviewed data/family_aliases.csv. Used to spot a generic name in the user's words."""
+
+    __tablename__ = "family_aliases"
+
+    id = Column(Integer, primary_key=True)
+    family_id = Column(
+        Integer, ForeignKey("dish_families.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    alias = Column(String(255), nullable=False)
+    alias_norm = Column(String(255), nullable=False, index=True)
+
+    __table_args__ = (UniqueConstraint("family_id", "alias_norm", name="uq_family_alias"),)
+
+
+class SelectionLog(Base):
+    """How each food in a message was linked: candidates, the choice and why.
+
+    One row per food item. ``method``: shortcut (unique exact/alias hit), family_default,
+    family_ask, llm (select call), fallback (no LLM). ``decision``: chosen, not_found,
+    ambiguous, ask.
+    """
+
+    __tablename__ = "selection_log"
+
+    id = Column(Integer, primary_key=True)
+    created_at = Column(DateTime(timezone=True), default=utcnow, nullable=False, index=True)
+    session_id = Column(String(36), nullable=True, index=True)
+    message = Column(Text, nullable=False)
+    country = Column(String(100), nullable=True)
+    item_text = Column(Text, nullable=True)
+    item_name = Column(Text, nullable=True)
+    method = Column(String(30), nullable=False)
+    decision = Column(String(30), nullable=False)
+    chosen_key = Column(String(300), nullable=True)
+    candidates = Column(JSON, nullable=True)  # [{key, name, score}], best first
+    reason = Column(Text, nullable=True)
+    provider = Column(String(50), nullable=True)
+    model = Column(String(100), nullable=True)
+
+
 # Keep the normalized columns in sync with the text they come from, whoever writes the
 # row (seed, admin panel, chat pipeline).
 _NORM_COLUMNS = {
@@ -306,6 +348,7 @@ _NORM_COLUMNS = {
     DishAlias: ("alias", "alias_norm"),
     USDAAlias: ("alias", "alias_norm"),
     DishPortion: ("unit", "unit_norm"),
+    FamilyAlias: ("alias", "alias_norm"),
 }
 
 

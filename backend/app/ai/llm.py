@@ -10,7 +10,7 @@ from functools import lru_cache
 from typing import Any, Literal, Protocol
 
 from loguru import logger
-from openai import AsyncOpenAI, OpenAIError
+from openai import AsyncOpenAI, BadRequestError, OpenAIError
 from pydantic import ValidationError
 
 from app.config import settings
@@ -27,20 +27,38 @@ class LLMProvider(Protocol):
 
     name: str
     model: str
+    supports_json_schema: bool
 
     async def complete_json(
-        self, system: str, prompt: str, max_tokens: int
+        self,
+        system: str,
+        prompt: str,
+        max_tokens: int,
+        json_schema: dict[str, Any] | None = None,
     ) -> dict[str, Any] | None:
-        """Return the model's JSON answer, or None if the provider is unavailable or fails."""
+        """Return the model's JSON answer, or None if the provider is unavailable or fails.
+
+        ``json_schema`` = {"name": ..., "schema": {...}}: used as a strict structured-output
+        schema by providers that support it; the others get plain JSON mode. Callers must
+        validate the answer either way.
+        """
         ...
 
 
 class OpenAICompatibleProvider:
     """Provider for any API that implements OpenAI chat completions."""
 
-    def __init__(self, name: str, api_key: str, model: str, base_url: str | None = None):
+    def __init__(
+        self,
+        name: str,
+        api_key: str,
+        model: str,
+        base_url: str | None = None,
+        supports_json_schema: bool = False,
+    ):
         self.name = name
         self.model = model
+        self.supports_json_schema = supports_json_schema
         self._client = (
             AsyncOpenAI(
                 api_key=api_key,
@@ -53,26 +71,46 @@ class OpenAICompatibleProvider:
         )
 
     async def complete_json(
-        self, system: str, prompt: str, max_tokens: int
+        self,
+        system: str,
+        prompt: str,
+        max_tokens: int,
+        json_schema: dict[str, Any] | None = None,
     ) -> dict[str, Any] | None:
         if self._client is None:
             logger.warning(f"{self.name}: no API key configured")
             return None
+        fmt: dict[str, Any] = {"type": "json_object"}
+        if json_schema and self.supports_json_schema:
+            fmt = {"type": "json_schema", "json_schema": {**json_schema, "strict": True}}
         try:
-            response = await self._client.chat.completions.create(
-                model=self.model,
-                messages=[
-                    {"role": "system", "content": system},
-                    {"role": "user", "content": prompt},
-                ],
-                temperature=settings.llm_temperature,
-                max_tokens=max_tokens,
-                response_format={"type": "json_object"},
-            )
-            return json.loads(response.choices[0].message.content)
+            return await self._create(system, prompt, max_tokens, fmt)
+        except BadRequestError as e:
+            if fmt["type"] != "json_schema":
+                logger.error(f"{self.name} request failed: {e}")
+                return None
+            logger.warning(f"{self.name}: schema rejected ({e}); retrying in JSON mode")
         except (OpenAIError, json.JSONDecodeError, TypeError) as e:
             logger.error(f"{self.name} request failed: {e}")
             return None
+        try:
+            return await self._create(system, prompt, max_tokens, {"type": "json_object"})
+        except (OpenAIError, json.JSONDecodeError, TypeError) as e:
+            logger.error(f"{self.name} request failed: {e}")
+            return None
+
+    async def _create(self, system: str, prompt: str, max_tokens: int, fmt: dict) -> dict:
+        response = await self._client.chat.completions.create(
+            model=self.model,
+            messages=[
+                {"role": "system", "content": system},
+                {"role": "user", "content": prompt},
+            ],
+            temperature=settings.llm_temperature,
+            max_tokens=max_tokens,
+            response_format=fmt,
+        )
+        return json.loads(response.choices[0].message.content)
 
 
 class LLMClient:
@@ -105,7 +143,9 @@ def _validate(data: dict[str, Any] | None, schema, provider_name: str):
 def build_provider(name: ProviderName) -> LLMProvider:
     """Create the provider configured in settings for the given name."""
     if name == "openai":
-        return OpenAICompatibleProvider("openai", settings.openai_api_key, settings.openai_model)
+        return OpenAICompatibleProvider(
+            "openai", settings.openai_api_key, settings.openai_model, supports_json_schema=True
+        )
     if name == "deepseek":
         return OpenAICompatibleProvider(
             "deepseek",
