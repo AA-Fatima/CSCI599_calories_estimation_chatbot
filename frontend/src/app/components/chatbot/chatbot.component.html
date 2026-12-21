@@ -23,9 +23,85 @@
         <img alt="logo" width="20px" src="../../../assets/mini-logo.svg">
       </div>
       <div class="message-content">
-        <span>{{ message.content }}</span>
+        <span *ngIf="showText(message)" class="message-text">{{ message.content }}</span>
 
-        <div *ngIf="message.response" class="nutrition-info">
+        <!-- v2: one card per food -->
+        <div *ngIf="hasItems(message)" class="items">
+          <div *ngFor="let item of message.response!.items" class="item-card" [class.item-ask]="item.status === 'ask'"
+            [class.item-error]="item.status === 'error'">
+
+            <ng-container *ngIf="item.status === 'matched' || item.status === 'estimated'">
+              <div class="item-head">
+                <span class="item-name">{{ itemTitle(item) }}</span>
+                <span *ngIf="item.status === 'estimated'" class="badge badge-estimated"
+                  title="Not in our database: estimated from a typical recipe">estimated</span>
+                <span class="item-kcal">{{ item.totals?.calories | number:'1.0-0' }} kcal</span>
+              </div>
+              <div class="item-sub">
+                <span class="item-said">"{{ item.text }}"</span>
+                <span *ngIf="itemAmount(item)"> · {{ itemAmount(item) }}</span>
+              </div>
+              <div *ngIf="item.modifications.length" class="item-mods">
+                <span *ngFor="let m of item.modifications" class="chip"
+                  [class.chip-off]="m.applied === false">{{ modText(m) }}</span>
+              </div>
+              <div *ngIf="item.totals" class="item-macros">
+                C {{ item.totals.carbs | number:'1.0-1' }} g · P {{ item.totals.protein | number:'1.0-1' }} g ·
+                F {{ item.totals.fat | number:'1.0-1' }} g
+              </div>
+              <div *ngIf="item.method === 'family_default' && item.options.length" class="did-you-mean">
+                <span>Not this one?</span>
+                <button *ngFor="let o of item.options.slice(0, 4)" class="option-btn" [disabled]="loading"
+                  (click)="chooseOption(item, o)">{{ o.name }}</button>
+              </div>
+              <details *ngIf="item.ingredients.length" class="item-ingredients">
+                <summary>Ingredients ({{ item.ingredients.length }})</summary>
+                <table>
+                  <tbody>
+                    <tr *ngFor="let ing of item.ingredients">
+                      <td>{{ ing.name }}</td>
+                      <td>{{ ing.weight_g | number:'1.0-1' }} g</td>
+                      <td>{{ ing.calories | number:'1.0-0' }} kcal</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </details>
+            </ng-container>
+
+            <ng-container *ngIf="item.status === 'ask'">
+              <div class="item-head">
+                <span class="item-name">Which {{ item.family || item.text }} did you mean?</span>
+              </div>
+              <div class="item-sub"><span class="item-said">"{{ item.text }}"</span></div>
+              <div class="options">
+                <button *ngFor="let o of item.options" class="option-btn" [disabled]="loading"
+                  (click)="chooseOption(item, o)">
+                  {{ o.name }}<span *ngIf="o.calories" class="option-kcal"> · {{ o.calories | number:'1.0-0' }} kcal</span>
+                </button>
+              </div>
+            </ng-container>
+
+            <ng-container *ngIf="item.status === 'error'">
+              <div class="item-head"><span class="item-name">"{{ item.text }}"</span></div>
+              <div class="item-sub">I couldn't work this one out. Please rephrase it.</div>
+            </ng-container>
+          </div>
+
+          <div *ngIf="countedItems(message).length > 1" class="items-total">
+            <span>Total</span>
+            <span class="item-kcal">{{ message.response!.totals.calories | number:'1.0-0' }} kcal</span>
+            <span class="item-macros">C {{ message.response!.totals.carbs | number:'1.0-1' }} g · P
+              {{ message.response!.totals.protein | number:'1.0-1' }} g · F {{ message.response!.totals.fat | number:'1.0-1' }} g</span>
+          </div>
+
+          <ul *ngIf="message.response!.assumptions?.length" class="assumptions">
+            <li *ngFor="let a of message.response!.assumptions">{{ a }}</li>
+          </ul>
+        </div>
+
+        <!-- old pipeline (v1) answer -->
+        
+        <div *ngIf="message.response && !hasItems(message) && message.response.ingredients.length" class="nutrition-info">
           <h4>{{ message.response.dish_name }}
             <div class="total-item">
               <span class="value">{{ message.response.totals.calories | number:'1.0-0' }} kcal</span>

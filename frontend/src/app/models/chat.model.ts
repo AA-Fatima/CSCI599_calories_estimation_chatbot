@@ -21,6 +21,45 @@ export interface ChatMessage {
   country?: string;
 }
 
+/** A dish or food the user can pick ("which one?" / "did you mean"). */
+export interface FoodOption {
+  id: string; // "D<dish id>" or "U<fdc id>"
+  name: string;
+  country?: string | null;
+  calories?: number | null;
+}
+
+export interface AppliedModification {
+  action: 'add' | 'remove' | 'extra' | 'less';
+  target: string;
+  amount?: number | null;
+  unit?: string | null;
+  applied?: boolean;
+  ingredients?: string[];
+}
+
+/** One food of the message (v2 pipeline). */
+export interface ChatItem {
+  text: string; // the user's own words
+  name: string;
+  status: 'matched' | 'estimated' | 'ask' | 'error';
+  source?: 'dish' | 'usda' | 'recipe' | null;
+  match_id?: string | null;
+  matched_name?: string | null;
+  country?: string | null;
+  family?: string | null;
+  method?: string | null;
+  quantity?: number | null;
+  unit?: string | null;
+  servings?: number | null;
+  grams?: number | null;
+  ingredients: Ingredient[];
+  totals?: NutritionTotals | null;
+  options: FoodOption[];
+  modifications: AppliedModification[];
+  assumptions: string[];
+}
+
 export interface ChatResponse {
   session_id: string;
   dish_name: string;
@@ -29,6 +68,11 @@ export interface ChatResponse {
   totals: NutritionTotals;
   source: 'dataset' | 'ai_estimated';
   message: string;
+  // v2 pipeline (absent from the old pipeline's answers)
+  status?: 'ok' | 'ask' | 'not_food' | 'error';
+  items?: ChatItem[];
+  meal?: string | null;
+  assumptions?: string[];
 }
 
 export interface Message {

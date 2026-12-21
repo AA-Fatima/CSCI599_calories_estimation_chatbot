@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ChatService } from '../../services/chat.service';
-import { Message } from '../../models/chat.model';
+import { ChatItem, FoodOption, Message } from '../../models/chat.model';
 
 @Component({
   selector: 'app-chatbot',
@@ -113,8 +113,52 @@ export class ChatbotComponent implements OnInit {
     this.router.navigate(['/']);
   }
 getTotalWeight(msg: Message): number {
-  const ingredients = msg?.response?.ingredients ?? [];
-  return ingredients.reduce((sum, ing: any) => sum + (+ing.weight_g || 0), 0);
-}
+    const ingredients = msg?.response?.ingredients ?? [];
+    return ingredients.reduce((sum, ing: any) => sum + (+ing.weight_g || 0), 0);
+  }
 
+  /** v2 answers carry items; the old pipeline's answers do not. */
+  hasItems(msg: Message): boolean {
+    return !!msg.response?.items?.length;
+  }
+
+  /** Items with nutrition (matched or estimated), for the total. */
+  countedItems(msg: Message): ChatItem[] {
+    return (msg.response?.items ?? []).filter(i => !!i.totals);
+  }
+
+  /** The text answer is shown only when there are no item cards to show it better. */
+  showText(msg: Message): boolean {
+    return msg.type === 'user' || !this.hasItems(msg);
+  }
+
+  itemTitle(item: ChatItem): string {
+    return item.matched_name || item.name;
+  }
+
+  itemAmount(item: ChatItem): string {
+    if (item.source === 'usda' && item.grams) {
+      return `${item.grams} g`;
+    }
+    if (item.servings != null) {
+      const s = Math.round(item.servings * 100) / 100;
+      const grams = item.grams ? ` · ${Math.round(item.grams)} g` : '';
+      return `${s} serving${s === 1 ? '' : 's'}${grams}`;
+    }
+    return '';
+  }
+
+  modText(m: { action: string; target: string; applied?: boolean }): string {
+    const verb = { remove: 'without', extra: 'extra', less: 'less', add: 'with' }[m.action] ?? m.action;
+    return `${verb} ${m.target}${m.applied === false ? ' (not changed)' : ''}`;
+  }
+
+  /** "Which one?" / "did you mean": send the chosen dish by name, keeping the quantity. */
+  chooseOption(item: ChatItem, option: FoodOption): void {
+    if (this.loading) return;
+    const qty = item.quantity ?? (item.unit ? 1 : null);
+    const parts = [qty && (qty !== 1 || item.unit) ? String(qty) : '', item.unit ?? '', option.name];
+    this.userInput = parts.filter(p => p).join(' ');
+    this.sendMessage();
+  }
 }
