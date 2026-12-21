@@ -1,5 +1,9 @@
 # Needs your decision (data)
 
+**Blocked, not data (21 Dec 2026):** (1) the OpenAI account has no credits (429), so no dev
+eval since the alias import; the runner now refuses to start without a working provider.
+(2) GitHub Actions did not start: "account is locked due to a billing issue".
+
 Things Claude found while working on code. Nothing here was changed; code keeps working
 with the current data and the eval numbers improve as these get fixed.
 
