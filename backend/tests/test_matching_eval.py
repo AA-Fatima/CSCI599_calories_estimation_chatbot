@@ -121,3 +121,18 @@ def test_summary_strict_excludes_estimated_cases():
     assert o["case_accuracy_strict"] == 0.0 and o["strict_cases"] == 1
     assert o["estimated_cases"] == 1 and o["estimated_accuracy_lenient"] == 1.0
     assert o["estimated_rate"] == 0.5
+
+
+def test_family_with_default_is_strict():
+    fam = {"label": "s", "outcome": "family", "family": "kibbeh"}
+    case = _case([fam]) | {"country": "Lebanon"}
+    defaults = {("kibbeh", "lebanon"): ("dish:fried kibbeh|Lebanon", False)}
+    default = Prediction([PredItem("dish", "dish:fried kibbeh|Lebanon")])
+    other_member = Prediction([PredItem("dish", "dish:kibbeh nayyeh|Lebanon")])
+    ask = Prediction([PredItem("ask", family="kibbeh")])
+    assert score_case(case, default, FAMS, defaults=defaults).case_correct
+    assert not score_case(case, other_member, FAMS, defaults=defaults).case_correct
+    assert not score_case(case, ask, FAMS, defaults=defaults).case_correct
+    ask_first = {("kibbeh", "lebanon"): ("dish:fried kibbeh|Lebanon", True)}
+    assert score_case(case, ask, FAMS, defaults=ask_first).case_correct
+    assert not score_case(case, default, FAMS, defaults=ask_first).case_correct

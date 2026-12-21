@@ -65,12 +65,35 @@ def load_families(path: Path = FAMILIES_FILE) -> dict[str, set[str]]:
     return dict(families)
 
 
-def item_correct(expected: dict, pred: PredItem, families: dict[str, set[str]]) -> bool:
+def load_family_defaults(path: Path = FAMILIES_FILE) -> dict[tuple[str, str], tuple[str, bool]]:
+    """(family, country lowercased) -> (default dish key, ask_first), from rows marked x."""
+    out: dict[tuple[str, str], tuple[str, bool]] = {}
+    with path.open(encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            if row.get("in_family (yes/no)", "").strip().lower() == "no":
+                continue
+            if row.get("default (mark one with x)", "").strip().lower() == "x":
+                ask = row.get("proposed_ask_first", "").strip().lower() == "yes"
+                out[(row["family"], row["country"].lower())] = (
+                    dish_key(row["dish_name"], row["country"]),
+                    ask,
+                )
+    return out
+
+
+def item_correct(
+    expected: dict,
+    pred: PredItem,
+    families: dict[str, set[str]],
+    defaults: dict[tuple[str, str], tuple[str, bool]] | None = None,
+    country: str | None = None,
+) -> bool:
     """Does one predicted item satisfy one expected item?
 
     - match: the predicted key is in ``accept``.
-    - family: the system asked about that family, or returned any member of it
-      (lenient until the family defaults are filled in).
+    - family: when the family has a default for the case's country, the system must
+      return that default dish (or ask, when ask_first is set); without a default
+      (lenient) asking about the family or returning any member counts.
     - estimated: the system said it is not in the database (recipe fallback).
     Modifications and grams are not scored here.
     """
@@ -79,6 +102,12 @@ def item_correct(expected: dict, pred: PredItem, families: dict[str, set[str]]) 
         return pred.kind in ("dish", "usda") and pred.key in expected["accept"]
     if outcome == "family":
         fam = expected["family"]
+        default = (defaults or {}).get((fam, (country or "").lower()))
+        if default is not None:
+            default_key, ask_first = default
+            if ask_first:
+                return pred.kind == "ask" and pred.family == fam
+            return pred.kind == "dish" and pred.key == default_key
         if pred.kind == "ask":
             return pred.family == fam
         return pred.kind == "dish" and pred.key in families.get(fam, set())
@@ -87,14 +116,16 @@ def item_correct(expected: dict, pred: PredItem, families: dict[str, set[str]]) 
     raise ValueError(f"unknown outcome {outcome!r}")
 
 
-def _align(expected: list[dict], preds: list[PredItem], families) -> list[bool]:
+def _align(
+    expected: list[dict], preds: list[PredItem], families, defaults=None, country=None
+) -> list[bool]:
     """Greedy one-to-one alignment; returns, per expected item, whether it was matched."""
     used: set[int] = set()
     hits = []
     for exp in expected:
         hit = False
         for j, p in enumerate(preds):
-            if j not in used and item_correct(exp, p, families):
+            if j not in used and item_correct(exp, p, families, defaults, country):
                 used.add(j)
                 hit = True
                 break
@@ -119,12 +150,16 @@ class CaseScore:
 
 
 def score_case(
-    case: dict, pred: Prediction, families: dict[str, set[str]], k: int = 5
+    case: dict,
+    pred: Prediction,
+    families: dict[str, set[str]],
+    k: int = 5,
+    defaults: dict[tuple[str, str], tuple[str, bool]] | None = None,
 ) -> CaseScore:
     alternatives = [case["items"], *case.get("alt_items", [])]
     best: tuple[int, bool, list[dict]] | None = None
     for items in alternatives:
-        hits = _align(items, pred.items, families)
+        hits = _align(items, pred.items, families, defaults, case.get("country"))
         exact = all(hits) and len(pred.items) == len(items)
         cand = (sum(hits) / len(items), exact, items)
         if best is None or (cand[1], cand[0]) > (best[1], best[0]):

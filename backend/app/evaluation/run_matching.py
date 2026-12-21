@@ -36,6 +36,7 @@ from app.evaluation.matching import (
     PredItem,
     load_cases,
     load_families,
+    load_family_defaults,
     score_case,
     summarize,
 )
@@ -136,6 +137,7 @@ async def run(args: argparse.Namespace) -> dict:
     if args.limit:
         cases = cases[: args.limit]
     families = load_families()
+    defaults = load_family_defaults()
     system_cls = SYSTEMS[args.system]
     uses_llm = args.system in LLM_SYSTEMS
     system = system_cls(args.provider) if uses_llm else system_cls()
@@ -149,7 +151,7 @@ async def run(args: argparse.Namespace) -> dict:
                 pred = await system.predict(case["query"], case["country"], db)
             finally:
                 await db.rollback()  # never keep what the pipeline writes
-        s = score_case(case, pred, families)
+        s = score_case(case, pred, families, defaults=defaults)
         s.trace["candidates"] = pred.candidates
         scores.append(s)
         mark = "ok " if s.case_correct else "BAD"
@@ -188,6 +190,7 @@ def rescore_all() -> None:
     data, so after a data or scoring fix all runs stay comparable."""
     current_sha = eval_data_sha()
     families = load_families()
+    defaults = load_family_defaults()
     cases_by_id = {c["id"]: c for c in load_cases()}
     results = []
     for path in sorted(RESULTS_DIR.glob("*.json")):
@@ -203,7 +206,7 @@ def rescore_all() -> None:
                 candidates=old["trace"].get("candidates", []),
                 trace=old["trace"],
             )
-            s = score_case(cases_by_id[old["id"]], pred, families)
+            s = score_case(cases_by_id[old["id"]], pred, families, defaults=defaults)
             if "candidates" not in old["trace"]:  # older runs stored only the outcome
                 s.recall_at_k = old["recall_at_k"]
             scores.append(s)
