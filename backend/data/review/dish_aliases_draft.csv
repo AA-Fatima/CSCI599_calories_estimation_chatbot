@@ -167,7 +167,6 @@ egg with cheddar and oatmeal bread,Lebanon,bayd ma3 cheddar w khobz shoufaan,en,
 egg with cheddar and oatmeal bread,Lebanon,bayd ma3 cheddar w khobz,arabizi,,
 egg with cheddar and oatmeal bread,Lebanon,بيض مع شيدر وخبز شوفان,ar,,
 eggplant dip,Lebanon,baba ghanoush,en,,"also given for: baba ghanouj, mutabbal"
-eggplant dip,Lebanon,baba ghanouj,en,,is the name of another dish (baba ghanouj|Lebanon); equals eval query u098:test
 eggplant dip,Lebanon,baba ghanoug,arabizi,,
 eggplant dip,Lebanon,بابا غنوج,ar,,also given for: baba ghanouj
 falafel burger,Lebanon,falafel sandwich,en,,also given for: falafel wrap
@@ -189,7 +188,6 @@ fatteh djaj,Lebanon,chicken fatteh,en,,
 fatteh djaj,Lebanon,fattet djaj,arabizi,,
 fatteh djaj,Lebanon,فتة دجاج,ar,,
 fatteh with chickpeas,Lebanon,fatteh hummus,en,,
-fatteh with chickpeas,Lebanon,fattet hummus,arabizi,,equals eval query u054:test
 fatteh with chickpeas,Lebanon,فتة حمص,ar,,
 fattet batinjan,Lebanon,fattet batenjan,en,,
 fattet batinjan,Lebanon,fattet betinjan,en,,
@@ -696,11 +694,9 @@ sumac kibbeh,Lebanon,kibbeh bi sumac,en,,
 sumac kibbeh,Lebanon,kibbeh b sumac,arabizi,,
 sumac kibbeh,Lebanon,كبة بالسماق,ar,,
 tabbouleh,Lebanon,tabouli,en,,
-tabbouleh,Lebanon,tabouleh,en,,equals eval query u067:test
 tabbouleh,Lebanon,tabbule,en,,
 tabbouleh,Lebanon,tabbouli,en,,
 tabbouleh,Lebanon,tabooli,arabizi,,
-tabbouleh,Lebanon,تبولة,ar,,equals eval query u072:test
 tamarind drink,Lebanon,tamarind juice,en,,
 tamarind drink,Lebanon,tamer hindi,en,,
 tamarind drink,Lebanon,tamer hindy,en,,
@@ -768,7 +764,6 @@ zaatar croissant,Lebanon,كرواسون زعتر,ar,,
 zaatar crusted chicken,Lebanon,chicken w zaatar,arabizi,,
 zaatar crusted chicken,Lebanon,دجاج بزعتر,ar,,
 zaatar manoushe,Lebanon,manoushe zaatar,en,,
-zaatar manoushe,Lebanon,man2oushe zaatar,arabizi,,equals eval query u002:test
 zaatar manoushe,Lebanon,مناقيش زعتر,ar,,also given for: manakish zaatar
 zaatar sticks,Lebanon,breadsticks zaatar,en,,
 zaatar sticks,Lebanon,zaatar breadsticks,en,,

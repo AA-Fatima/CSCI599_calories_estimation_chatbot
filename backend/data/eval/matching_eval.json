@@ -5119,6 +5119,50 @@
    ],
    "status": "draft",
    "notes": "Your notes: added by Claude"
+  },
+  {
+   "id": "u181",
+   "split": "dev",
+   "group": "shawarma",
+   "source": "user",
+   "query": "shawarma lahme",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "beef shawarma",
+   "items": [
+    {
+     "label": "beef shawarma",
+     "outcome": "match",
+     "accept": [
+      "dish:beef shawarma wrap|Lebanon"
+     ]
+    }
+   ],
+   "status": "confirmed",
+   "notes": "In Lebanon 'shawarma lahme' = beef (meat) shawarma, a sandwich by default. Added from your message of 21 Dec 2026."
+  },
+  {
+   "id": "u182",
+   "split": "dev",
+   "group": "shawarma",
+   "source": "user",
+   "query": "sahen shawarma",
+   "country": "Lebanon",
+   "language": "arabizi",
+   "tags": [],
+   "expected_text": "shawarma plate",
+   "items": [
+    {
+     "label": "shawarma plate",
+     "outcome": "match",
+     "accept": [
+      "dish:chicken shawarma plate|Lebanon"
+     ]
+    }
+   ],
+   "status": "confirmed",
+   "notes": "'sahen' here names the plate dish, not a portion unit. Added from your message of 21 Dec 2026."
   }
  ]
 }

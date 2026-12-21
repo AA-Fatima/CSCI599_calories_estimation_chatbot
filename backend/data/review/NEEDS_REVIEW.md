@@ -5,7 +5,7 @@ with the current data and the eval numbers improve as these get fixed.
 
 ## 1. Alias draft: `dish_aliases_draft.csv` (21 Dec 2026)
 
-858 aliases for 220 of the 223 Lebanese dishes, drafted by openai/gpt-4o with
+853 aliases for 220 of the 223 Lebanese dishes (858 drafted, 5 removed: see below), drafted by openai/gpt-4o with
 `scripts/draft_dish_aliases.py --country Lebanon` (the LLM saw only dish names and main
 ingredients, never the eval queries). Fill `keep (yes/no)`, then copy the kept rows
 (dish_name, country, alias, language) to `backend/data/dish_aliases.csv` and run
@@ -13,10 +13,19 @@ ingredients, never the eval queries). Fill `keep (yes/no)`, then copy the kept r
 
 Flags in the `notes` column:
 
-- **equals eval query (11 rows, 5 of them TEST)**: e.g. `tabbouleh | tabouleh` (u067 test),
-  `zaatar manoushe | man2oushe zaatar` (u002 test). They are real names, so keeping them is
-  right for the app, but they make those test cases trivially easy. Your call: keep them
-  (and say so in the paper) or drop the TEST ones for the thesis numbers.
+- **equals eval query (6 rows, all DEV)**: real names that also appear as dev queries;
+  fine to keep (dev is for tuning).
+- **Removed for now (21 Dec 2026, your decision): the 5 aliases equal to a TEST query.**
+  Add them back to `dish_aliases.csv` after the final test run:
+
+  | dish | alias | test case |
+  |---|---|---|
+  | eggplant dip | baba ghanouj | u098 |
+  | fatteh with chickpeas | fattet hummus | u054 |
+  | tabbouleh | tabouleh | u067 |
+  | tabbouleh | تبولة | u072 |
+  | zaatar manoushe | man2oushe zaatar | u002 |
+
 - **is the name of another dish (11)**: e.g. `eggplant dip | baba ghanouj`. Usually drop.
 - **also given for (25)**: the same alias for two dishes (e.g. `بامية باللحم` for both
   `bamia with beef` and `okra stew with meat`). Keep it for one dish at most, or drop it.

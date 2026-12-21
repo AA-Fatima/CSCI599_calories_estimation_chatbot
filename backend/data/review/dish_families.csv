@@ -72,7 +72,7 @@ sfiha / fatayer,sfeeha,Lebanon,729,222,729,yes,,yes,
 shawarma,chicken shawarma plate,Lebanon,826,826,915,no,,yes,
 shawarma,beef shawarma wrap,Lebanon,871,826,915,no,,yes,
 shawarma,shawarma,Egypt,885,826,915,no,,yes,"Egypt dish, kept because its name overlaps the family name"
-shawarma,chicken shawarma wrap,Lebanon,915,826,915,no,,yes,
+shawarma,chicken shawarma wrap,Lebanon,915,826,915,no,x,yes,"default chosen by you (21 Dec 2026): plain ""shawarma"" in Lebanon means chicken"
 shuwa,shuwaa,Lebanon,767,767,957,no,,yes,
 shuwa,shuwa,Lebanon,957,767,957,no,,yes,
 tawook,shish tawook,Lebanon,261,261,1018,yes,,yes,"skewer only vs plates: range is partly portion size, not variant"
