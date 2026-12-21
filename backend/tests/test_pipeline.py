@@ -178,12 +178,15 @@ def test_several_items_and_usda_portion():
     assert oil.source == "usda" and oil.grams == pytest.approx(13.5)
 
 
-def test_modifications_are_recorded_not_applied():
-    mod = {"action": "remove", "target": "garlic", "amount": None, "unit": None}
-    p = FakeProvider(_parse(_item("shawarma", mods=[mod])))
-    item = _run(p, "shawarma bala toum").items[0]
-    assert item.modifications[0]["target"] == "garlic"
-    assert any("not applied" in n for n in item.assumptions)
+def test_modifications_are_applied_to_the_dish():
+    mod = {"action": "remove", "target": "fries", "amount": None, "unit": None}
+    plain = _run(FakeProvider(_parse(_item("shawarma"))), "shawarma").items[0]
+    item = _run(FakeProvider(_parse(_item("shawarma", mods=[mod]))), "shawarma bala batata").items[
+        0
+    ]
+    assert item.modifications[0]["applied"]
+    assert item.totals.calories < plain.totals.calories
+    assert "removed fries" in item.assumptions
 
 
 def test_not_food():

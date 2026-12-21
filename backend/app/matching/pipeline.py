@@ -11,7 +11,7 @@ Per item, in this order:
 
 Every item's decision is written to ``selection_log``. The country is the user's choice and
 may be None (then nothing is boosted and no family default applies). Modifications are
-parsed and returned but not applied to recipes yet.
+applied to the linked dish's own ingredients (modify.py).
 """
 
 from __future__ import annotations
@@ -26,6 +26,7 @@ from app.ai.llm import LLMProvider
 from app.matching.compute import scale_dish, totals, usda_ingredient
 from app.matching.family import detect_family, family_options, load_families, resolve_family
 from app.matching.intent import looks_like_food
+from app.matching.modify import apply_modifications
 from app.matching.normalize import normalize
 from app.matching.parse import parse_message
 from app.matching.portion import dish_portion, usda_portion
@@ -36,7 +37,6 @@ from app.models.database import SelectionLog
 from app.models.schemas import ChatItem, FoodOption
 
 N_OPTIONS = 4
-MODS_NOTE = "changes such as {mods} are noted but not applied to the recipe yet"
 
 
 @dataclass
@@ -241,17 +241,12 @@ class Pipeline:
             options=link.options,
             modifications=mods,
         )
-        notes = (
-            [MODS_NOTE.format(mods=", ".join(f"{m.action} {m.target}" for m in item.modifications))]
-            if mods
-            else []
-        )  # noqa: E501
         if link.decision == "ask":
             return ChatItem(status="ask", **base)
         if link.decision == "error":
             return ChatItem(status="error", **base)
         if link.decision == "estimated":
-            return await self._estimated_item(db, item, base, notes, country, message)
+            return await self._estimated_item(db, item, base, country, message)
         if link.kind == "dish":
             row = (
                 await db.execute(
@@ -262,7 +257,7 @@ class Pipeline:
             name, dish_country, ings = row
             weight = sum((i.get("weight_g") or 0) for i in ings)
             p = await dish_portion(db, link.id, weight, item.quantity, item.unit)
-            ingredients = scale_dish(ings, p.servings)
+            ingredients, notes = await self._modify(db, item, base, scale_dish(ings, p.servings))
             return ChatItem(status="matched", source="dish", match_id=f"D{link.id}",
                             matched_name=name, country=dish_country, servings=round(p.servings, 2),
                             grams=round(p.grams, 1) if p.grams else None, ingredients=ingredients,
@@ -279,14 +274,21 @@ class Pipeline:
         ).one()
         p = await usda_portion(db, link.id, item.quantity, item.unit)
         ing = usda_ingredient(link.id, row[0], tuple(row[1:]), p.grams)
+        ingredients, notes = await self._modify(db, item, base, [ing])
         return ChatItem(status="matched", source="usda", match_id=f"U{link.id}",
-                        matched_name=row[0], grams=round(p.grams, 1), ingredients=[ing],
-                        totals=totals([ing]), assumptions=p.assumptions + notes,
+                        matched_name=row[0], grams=round(p.grams, 1), ingredients=ingredients,
+                        totals=totals(ingredients), assumptions=p.assumptions + notes,
                         **base)  # fmt: skip
 
-    async def _estimated_item(
-        self, db, item: ParsedItem, base: dict, notes: list[str], country, message
-    ) -> ChatItem:
+    async def _modify(self, db, item: ParsedItem, base: dict, ingredients: list):
+        """Apply the item's modifications; records what was done in base["modifications"]."""
+        if not item.modifications:
+            return ingredients, []
+        ingredients, done, notes = await apply_modifications(db, ingredients, item.modifications)
+        base["modifications"] = done
+        return ingredients, notes
+
+    async def _estimated_item(self, db, item: ParsedItem, base: dict, country, message) -> ChatItem:
         from app.repositories.missing_dishes import MissingDishesRepository
 
         recipe = await estimate_recipe(db, self.provider, item, country)
@@ -299,6 +301,7 @@ class Pipeline:
                                  for k in ("weight_g", "calories", "carbs", "protein", "fat")})
             for i in recipe.ingredients
         ]  # fmt: skip
+        ingredients, notes = await self._modify(db, item, base, ingredients)
         assumptions = ["not in our database: estimated from a typical recipe"]
         if recipe.missing:
             assumptions.append(f"not counted (no match): {', '.join(recipe.missing)}")
